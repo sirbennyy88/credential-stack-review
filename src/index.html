@@ -1445,6 +1445,7 @@
   }
 
   .warn-mark { cursor: help; font-size: 12px; }
+  .new-mark { display:inline-block; font-size:10px; font-weight:700; padding:1px 5px; border-radius:8px; background:var(--accent,#2563eb); color:#fff; vertical-align:middle; letter-spacing:.03em; }
   .detail-warning {
     background: var(--warning-soft);
     border-left: 3px solid var(--warning);
@@ -2676,6 +2677,15 @@
             <option value="all">All</option>
             <option value="yes">Yes</option>
             <option value="no">No</option>
+          </select>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">Segment</span>
+          <select id="filter-segment">
+            <option value="all">All</option>
+            <option value="new">🆕 New in Nov 2026 (28)</option>
+            <option value="personal">Personal &amp; family</option>
+            <option value="builtin">Built-in browser/OS</option>
           </select>
         </div>
         <div class="toolbar-group">

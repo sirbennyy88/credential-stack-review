@@ -705,7 +705,7 @@ function renderCell(col, p) {
     return `
       <div class="product-cell">
         <div class="product-info">
-          <div class="product-name">${badge}${esc(p.name)}${p.warning ? ` <span class="warn-mark" role="img" aria-label="Warning" title="${esc(p.warning)}">⚠️</span>` : ''}${p.product_url ? ` <a href="${esc(p.product_url)}" target="_blank" rel="noopener" class="product-link" title="Visit product page" onclick="event.stopPropagation()">↗</a>` : ''}</div>
+          <div class="product-name">${badge}${esc(p.name)}${NEW_V19.has(p.id) ? ' <span class="new-mark" title="Added in the Nov 2026 sweep">NEW</span>' : ''}${p.warning ? ` <span class="warn-mark" role="img" aria-label="Warning" title="${esc(p.warning)}">⚠️</span>` : ''}${p.product_url ? ` <a href="${esc(p.product_url)}" target="_blank" rel="noopener" class="product-link" title="Visit product page" onclick="event.stopPropagation()">↗</a>` : ''}</div>
           <div class="product-vendor">${p.vendor_url ? `<a href="${esc(p.vendor_url)}" target="_blank" rel="noopener" class="vendor-link" onclick="event.stopPropagation()">${esc(p.vendor || '')}</a>` : esc(p.vendor || '')}</div>
           <div class="row-controls">
             <button class="row-btn row-btn-details" onclick="event.stopPropagation(); toggleRow('${p.id}')" title="Open full detail card">Details</button>
@@ -820,12 +820,23 @@ function isTopPick(pid) {
 }
 
 // ============ FILTER LOGIC ============
+// v19.1: segments + "new in Nov 2026" classification
+const NEW_V19 = new Set(["aliasvault", "builtin_apple", "builtin_edge", "builtin_firefox", "builtin_google", "builtin_samsung", "bw_families", "certkit", "dashlane_friends_family", "dashlane_premium", "descope_ciam", "enpass_personal", "gitlab_secrets_manager", "keepass2", "keepassdx", "keepassium", "lastpass_personal", "nordpass_enterprise", "nordpass_family", "nordpass_premium", "openbao", "proton_pass_family", "proton_pass_free", "proton_pass_plus", "roboform_family", "roboform_premium", "segura_pam", "strongbox"]);
+const BUILTIN_IDS = new Set(["builtin_google","builtin_apple","builtin_edge","builtin_firefox","builtin_samsung"]);
+const PERSONAL_IDS = new Set(["bw_free","bw_families","proton_pass_free","proton_pass_plus","proton_pass_family","nordpass_premium","nordpass_family","dashlane_premium","dashlane_friends_family","roboform_premium","roboform_family","enpass_personal","lastpass_personal","strongbox","keepassium","keepassdx","aliasvault","keepass2","keepassxc","vaultwarden"]);
+function inSegment(p, seg) {
+  if (seg === "new") return NEW_V19.has(p.id);
+  if (seg === "builtin") return BUILTIN_IDS.has(p.id);
+  if (seg === "personal") return PERSONAL_IDS.has(p.id) || BUILTIN_IDS.has(p.id);
+  return true;
+}
 function passesFilters(p) {
   const f = state.filters;
   if (f.layer !== "all" && p.layer !== f.layer) return false;
   if (f.free  !== "all" && p.free  !== f.free)  return false;
   if (f.selfhost !== "all" && p.self_host !== f.selfhost) return false;
   if (f.canada !== "all" && p.canada_region !== f.canada) return false;
+  if (f.segment && f.segment !== "all" && !inSegment(p, f.segment)) return false;
   if (f.search) {
     const q = f.search.toLowerCase();
     const hay = `${p.name} ${p.vendor || ''} ${p.type || ''} ${p.use_case || ''}`.toLowerCase();
@@ -982,9 +993,9 @@ function applyColumnPreset(preset) {
 // v10: Reset to recommended defaults (used by "Reset view" button)
 function resetView() {
   applyColumnPreset('recommended');
-  state.filters = { layer: 'all', free: 'all', selfhost: 'all', canada: 'all', search: '' };
+  state.filters = { layer: 'all', free: 'all', selfhost: 'all', canada: 'all', segment: 'all', search: '' };
   // Re-sync filter dropdowns to reset state
-  ['filter-layer','filter-free','filter-selfhost','filter-canada'].forEach(id => {
+  ['filter-layer','filter-free','filter-selfhost','filter-canada','filter-segment'].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.value = 'all';
   });
@@ -2344,6 +2355,8 @@ function wireToolbar() {
   document.getElementById("filter-free").value = state.filters.free;
   document.getElementById("filter-selfhost").value = state.filters.selfhost;
   document.getElementById("filter-canada").value = state.filters.canada;
+  document.getElementById("filter-segment").value = state.filters.segment || "all";
+  document.getElementById("filter-segment").addEventListener("change", e => setFilter("segment", e.target.value));
   document.getElementById("filter-search").value = state.filters.search;
   document.getElementById("filter-layer").addEventListener("change", e => setFilter("layer", e.target.value));
   document.getElementById("filter-free").addEventListener("change", e => setFilter("free", e.target.value));
