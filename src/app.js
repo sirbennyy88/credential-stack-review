@@ -143,6 +143,14 @@ const LS = {
   colFilters:"pwm-research-v10:colFilters",  // v10 inline per-column filters
 };
 
+// v19.1: one-time reset of persisted row-hiding state (stale filters made rows look missing)
+try {
+  if (localStorage.getItem("pwm-research-v19:reset") !== "1") {
+    [LS.hidden, LS.filters, LS.colFilters, LS.viewmode].forEach(k => localStorage.removeItem(k));
+    localStorage.setItem("pwm-research-v19:reset", "1");
+  }
+} catch (e) {}
+
 const state = {
   hidden:    new Set(JSON.parse(localStorage.getItem(LS.hidden)    || "[]")),
   pinned:    new Set(JSON.parse(localStorage.getItem(LS.pinned)    || "[]")),
@@ -820,6 +828,24 @@ function isTopPick(pid) {
 }
 
 // ============ FILTER LOGIC ============
+// v19.1: normalise free-text values so toolbar filters match "yes (Docker)", "no (SaaS)", etc.
+function normFree(v) {
+  const s = String(v == null ? "" : v).trim().toLowerCase();
+  if (s === "yes_limited" || s.startsWith("limited")) return "yes_limited";
+  if (s.startsWith("yes")) return "yes";
+  return "no";
+}
+function normSelfHost(v) {
+  const s = String(v == null ? "" : v).trim().toLowerCase();
+  if (s.startsWith("yes") || s.startsWith("n/a")) return "yes"; // n/a = local file you hold yourself
+  return "no";
+}
+function normCanada(v) {
+  const s = String(v == null ? "" : v).trim().toLowerCase();
+  if (s.startsWith("no")) return "no";
+  if (/^(yes|via|self-host|local|your choice|globally|cloud: yes|ibm|oracle|limited)/.test(s)) return "yes";
+  return "no";
+}
 // v19.1: segments + "new in Nov 2026" classification
 const NEW_V19 = new Set(["aliasvault", "builtin_apple", "builtin_edge", "builtin_firefox", "builtin_google", "builtin_samsung", "bw_families", "certkit", "dashlane_friends_family", "dashlane_premium", "descope_ciam", "enpass_personal", "gitlab_secrets_manager", "keepass2", "keepassdx", "keepassium", "lastpass_personal", "nordpass_enterprise", "nordpass_family", "nordpass_premium", "openbao", "proton_pass_family", "proton_pass_free", "proton_pass_plus", "roboform_family", "roboform_premium", "segura_pam", "strongbox"]);
 const BUILTIN_IDS = new Set(["builtin_google","builtin_apple","builtin_edge","builtin_firefox","builtin_samsung"]);
@@ -833,9 +859,9 @@ function inSegment(p, seg) {
 function passesFilters(p) {
   const f = state.filters;
   if (f.layer !== "all" && p.layer !== f.layer) return false;
-  if (f.free  !== "all" && p.free  !== f.free)  return false;
-  if (f.selfhost !== "all" && p.self_host !== f.selfhost) return false;
-  if (f.canada !== "all" && p.canada_region !== f.canada) return false;
+  if (f.free  !== "all" && normFree(p.free) !== f.free)  return false;
+  if (f.selfhost !== "all" && normSelfHost(p.self_host) !== f.selfhost) return false;
+  if (f.canada !== "all" && normCanada(p.canada_region) !== f.canada) return false;
   if (f.segment && f.segment !== "all" && !inSegment(p, f.segment)) return false;
   if (f.search) {
     const q = f.search.toLowerCase();
@@ -991,6 +1017,15 @@ function applyColumnPreset(preset) {
 }
 
 // v10: Reset to recommended defaults (used by "Reset view" button)
+function clearAllRowFilters() {
+  state.filters = { layer: 'all', free: 'all', selfhost: 'all', canada: 'all', segment: 'all', search: '' };
+  state.colFilters = {};
+  state.hidden = new Set();
+  state.viewmode = "full";
+  try { [LS.hidden, LS.filters, LS.colFilters, LS.viewmode].forEach(k => localStorage.removeItem(k)); } catch (e) {}
+  location.reload();
+}
+
 function resetView() {
   applyColumnPreset('recommended');
   state.filters = { layer: 'all', free: 'all', selfhost: 'all', canada: 'all', segment: 'all', search: '' };
@@ -1077,7 +1112,15 @@ function renderTable() {
   }
   const rl = document.getElementById("rubric-legend");
   if (rl && typeof RUBRIC_SUMMARY !== 'undefined') rl.textContent = RUBRIC_SUMMARY[currentLang()] || RUBRIC_SUMMARY.en;
-  document.getElementById("visible-count").textContent = `${visibleCount} visible · ${state.hidden.size} hidden · ${state.pinned.size} pinned`;
+  const vc = document.getElementById("visible-count");
+  vc.textContent = `${visibleCount} of ${PRODUCTS.length} visible · ${state.hidden.size} hidden · ${state.pinned.size} pinned`;
+  if (visibleCount < PRODUCTS.length) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "show-all-btn"; b.textContent = "Show all " + PRODUCTS.length;
+    b.style.cssText = "margin-left:10px;padding:2px 10px;border-radius:12px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;font-size:12px";
+    b.onclick = clearAllRowFilters;
+    vc.appendChild(b);
+  }
   document.getElementById("hero-products").textContent = PRODUCTS.length;
   renderHiddenTray();
   renderProductVisibility();
