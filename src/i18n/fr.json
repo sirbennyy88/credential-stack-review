@@ -3,11 +3,11 @@
     "lang": "fr",
     "lang_name": "Français (Québec)",
     "last_updated": "2026-05-24",
-    "translation_status": "draft, review needed"
+    "translation_status": "draft — review needed"
   },
   "site": {
-    "title": "Revue des 9 couches de gestion d'identifiants",
-    "subtitle": "Une référence d'opinion 2026 couvrant neuf couches de sécurité des identifiants, du gestionnaire de mots de passe en entreprise jusqu'à la gestion du cycle de vie des certificats. Indépendance éditoriale.",
+    "title": "Revue des 5 couches de gestion d'identifiants",
+    "subtitle": "Une référence d'opinion 2026 couvrant six couches de sécurité des identifiants — du gestionnaire de mots de passe en entreprise jusqu'à la gestion du cycle de vie des certificats. Indépendance éditoriale.",
     "brand_short": "Revue des 5 couches",
     "brand_short_html": "Revue des <span class=\"accent\">5 couches</span>"
   },
@@ -23,7 +23,7 @@
     "layers_label": "couches",
     "tiers_label": "tailles d'organisation",
     "law25_label": "conforme à la Loi 25",
-    "freshness_label": "Novembre 2026"
+    "freshness_label": "Mai 2026"
   },
   "banner": {
     "open_source_prefix": "Code source ouvert",
@@ -33,11 +33,11 @@
   },
   "sections": {
     "intro": "À propos de ce rapport",
-    "legend": "Les neuf couches",
+    "legend": "Les six couches",
     "shortlist": "Sélection de l'architecte",
     "shortlist_subtitle": "Meilleurs choix par couche pour les scénarios courants",
     "table": "Tableau de comparaison complet",
-    "table_subtitle": "166 produits répartis sur 9 couches, filtrer, épingler, déployer",
+    "table_subtitle": "97 produits répartis sur 6 couches — filtrer, épingler, déployer",
     "compare": "Comparer les produits épinglés",
     "deepdives": "Analyses approfondies",
     "methodology": "Méthodologie",
@@ -88,7 +88,7 @@
   "columns": {
     "product": "Produit",
     "editor_score": "Éditeur ★",
-    "editor_score_title": "Note de l'éditeur, note composite d'opinion",
+    "editor_score_title": "Note de l'éditeur — note composite d'opinion",
     "layer": "Couche",
     "type": "Type",
     "vendor_loc": "Siège fournisseur",
@@ -110,7 +110,7 @@
     "rto": "DMR",
     "rpo": "PRO",
     "backup": "Sauvegarde",
-    "canada_region": "CA CD",
+    "canada_region": "🇨🇦 CD",
     "zero_knowledge_arch": "Connaissance nulle",
     "kdf_algorithm": "KDF",
     "post_quantum_ready": "Post-quantique",
@@ -138,8 +138,8 @@
     "secops": "Opérations de sécurité"
   },
   "row": {
-    "details_show": "Details",
-    "details_hide": "Hide",
+    "details_show": "▼ Détails",
+    "details_hide": "▲ Masquer",
     "pin": "📌 Épingler",
     "pinned": "📌 Épinglé",
     "unpin_title": "Désépingler",
@@ -186,8 +186,8 @@
     "print": "Imprimer"
   },
   "footer": {
-    "tagline_strong": "Revue des 9 couches de gestion d'identifiants",
-    "tagline": "Novembre 2026 · Indépendance éditoriale · Aucune commandite de fournisseur.",
+    "tagline_strong": "Revue des 5 couches de gestion d'identifiants",
+    "tagline": "Mai 2026 · Indépendance éditoriale · Aucune commandite de fournisseur.",
     "code_license_prefix": "Code :",
     "code_license_name": "Licence MIT",
     "content_license_prefix": "Contenu et données :",
@@ -198,23 +198,23 @@
   "suggest_tool": {
     "intro": "Ce rapport est à code source ouvert. Aidez-nous à l'améliorer :",
     "tool_suggestion_label": "Suggérer un outil",
-    "tool_suggestion_blurb": ", un produit manquant à évaluer ?",
+    "tool_suggestion_blurb": "— un produit manquant à évaluer ?",
     "correction_label": "Signaler une correction",
-    "correction_blurb": ", prix modifiés, faille divulguée, fournisseur renommé ?",
+    "correction_blurb": "— prix modifiés, faille divulguée, fournisseur renommé ?",
     "translation_label": "Soumettre une amélioration de traduction",
-    "translation_blurb": ", les améliorations de traduction française sont bienvenues.",
+    "translation_blurb": "— les améliorations de traduction française sont bienvenues.",
     "bug_label": "Signaler un bogue",
-    "bug_blurb": ", problème de site ou d'affichage ?",
+    "bug_blurb": "— problème de site ou d'affichage ?",
     "no_github_prefix": "Pas de compte GitHub ? Courriel à",
     "no_github_email": "research@peries.ca",
-    "no_github_suffix": ", les réponses peuvent prendre plus de temps que les enjeux GitHub."
+    "no_github_suffix": "— les réponses peuvent prendre plus de temps que les enjeux GitHub."
   },
   "common": {
     "yes": "Oui",
     "no": "Non",
     "partial": "Partiel",
     "n_a": "s.o.",
-    "unknown": "n/a",
+    "unknown": "—",
     "loading": "Chargement…",
     "error": "Erreur",
     "retry": "Réessayer"
