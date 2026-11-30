@@ -1,0 +1,78 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node (for JS syntax validation)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install markdown
+
+      - name: Validate JS syntax
+        run: |
+          node --check src/data.js
+          node --check src/enrich.js
+          node --check src/app.js
+
+      - name: Validate JSON
+        run: |
+          python -c "import json; json.load(open('src/i18n/en.json'))"
+          python -c "import json; json.load(open('src/i18n/fr.json'))"
+
+      - name: Verify i18n key parity (EN/FR)
+        run: |
+          python -c "
+          import json
+          en = json.load(open('src/i18n/en.json'))
+          fr = json.load(open('src/i18n/fr.json'))
+          def keys(d, prefix=''):
+              out = set()
+              for k, v in d.items():
+                  if k.startswith('_'): continue
+                  path = prefix + k
+                  if isinstance(v, dict):
+                      out |= keys(v, path + '.')
+                  else:
+                      out.add(path)
+              return out
+          en_keys, fr_keys = keys(en), keys(fr)
+          missing = en_keys - fr_keys
+          extra = fr_keys - en_keys
+          if missing or extra:
+              print(f'Missing in FR: {sorted(missing)}')
+              print(f'Extra in FR: {sorted(extra)}')
+              exit(1)
+          print(f'OK — {len(en_keys)} keys, parity confirmed')
+          "
+
+      - name: Build site
+        run: |
+          cd src/
+          python3 build.py
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          retention-days: 14
