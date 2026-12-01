@@ -2922,6 +2922,3692 @@ const ENRICHMENT = {
     },
     score_watch: { en: [], fr: [] }
   },
+  teampass: {
+    "editor_score": 2.5,
+    "editor_reasoning": {
+      "en": "Established and actively released self-hosted team vault under GPL-3.0, but a run of critical advisories in 2026 (unauthenticated RCE fixed in 3.2.3.1, role escalation in 3.2.3.0, critical XSS in 3.1.5.24), server-side-managed keys and no independent audit hold the score down.",
+      "fr": "Coffre d'équipe auto-hébergé établi et activement publié sous GPL-3.0, mais une série d'avis critiques en 2026 (exécution de code à distance sans authentification corrigée en 3.2.3.1, élévation de rôle en 3.2.3.0, XSS critique en 3.1.5.24), des clés gérées côté serveur et l'absence d'audit indépendant limitent la note."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://teampass.net",
+    "product_url": "https://teampass.net",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; self-hosted open source",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not stated",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified (security advisories published on GitHub)",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Web app",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Not verified",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "No: PHP web app with server-side-managed keys",
+    "kdf_algorithm": "Not verified",
+    "source_availability": "Full source on GitHub (GPL-3.0)",
+    "score_tooltip": {
+      "en": "2.5/5: established self-hosted team vault, but critical 2026 advisories, server-side keys and no independent audit.",
+      "fr": "2,5/5 : coffre d'équipe auto-hébergé établi, mais avis critiques en 2026, clés côté serveur et aucun audit indépendant."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (GPL-3.0), self-hosted",
+        "Actively released: 3.2.3.2, repo last pushed 2026-11-27",
+        "Passkey support added in 3.2.3.0"
+      ],
+      "fr": [
+        "Gratuit et libre (GPL-3.0), auto-hébergé",
+        "Publication active : 3.2.3.2, dernier push du dépôt le 2026-11-27",
+        "Prise en charge des passkeys ajoutée en 3.2.3.0"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Critical unauthenticated RCE fixed in 3.2.3.1; critical XSS (CVE-2026-3106, CVE-2026-3107) fixed in 3.1.5.24",
+        "Server-side-managed keys, not zero-knowledge",
+        "No independent security audit found",
+        "Release year of 3.2.3.2 not shown on the page read"
+      ],
+      "fr": [
+        "Exécution de code à distance critique sans authentification corrigée en 3.2.3.1; XSS critique (CVE-2026-3106, CVE-2026-3107) corrigée en 3.1.5.24",
+        "Clés gérées côté serveur, pas de zero-knowledge",
+        "Aucun audit de sécurité indépendant trouvé",
+        "Année de publication de 3.2.3.2 non indiquée sur la page lue"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  passwork: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Established self-hosted workforce vault (7.5 released 2026-02-18) with LDAP, SSO and a desktop app per the research comparison, but closed source and unverified audit and ISO claims. Watchlist: revisit once certifications and an auditor are confirmed.",
+      "fr": "Coffre d'entreprise auto-hébergé établi (7.5 publiée le 2026-02-18) avec LDAP, SSO et une application de bureau selon la comparaison de la recherche, mais code fermé et affirmations d'audit et d'ISO non vérifiées. À surveiller : à réévaluer quand les certifications et l'auditeur seront confirmés."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://passwork.pro",
+    "product_url": "https://passwork.pro",
+    "cost_5u": null,
+    "cost_30u": null,
+    "cost_infra_5u": null,
+    "cost_infra_30u": null,
+    "cost_note": "Pricing not stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Not verified",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Not verified",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Not verified",
+    "kdf_algorithm": "Not verified",
+    "source_availability": "Closed source (proprietary)",
+    "score_tooltip": {
+      "en": "3/5: established self-hosted business vault, but closed source and audit and ISO claims not verified.",
+      "fr": "3/5 : coffre d'entreprise auto-hébergé établi, mais code fermé et affirmations d'audit et d'ISO non vérifiées."
+    },
+    "score_earned": {
+      "en": [
+        "Established self-hosted vault, 7.5 released 2026-02-18",
+        "LDAP, SSO and desktop app per the research comparison",
+        "Vendor patched PHP CVEs for Docker users in an Oct 2026 product update"
+      ],
+      "fr": [
+        "Coffre auto-hébergé établi, 7.5 publiée le 2026-02-18",
+        "LDAP, SSO et application de bureau selon la comparaison de la recherche",
+        "Le fournisseur a corrigé des CVE PHP pour les utilisateurs Docker dans une mise à jour d'octobre 2026"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Closed source, cannot be independently reviewed",
+        "Audit and ISO 27001 claims without a named auditor or date",
+        "Pricing and Entra ID SSO not verified",
+        "No community sentiment found beyond review listings"
+      ],
+      "fr": [
+        "Code fermé, ne peut pas être révisé de façon indépendante",
+        "Affirmations d'audit et d'ISO 27001 sans auditeur ni date nommés",
+        "Tarification et SSO Entra ID non vérifiés",
+        "Aucune opinion de la communauté trouvée en dehors de listes d'avis"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Confirm ISO 27001 and the named auditor with dates",
+        "Verify the Oct 2026 PHP CVE identifiers"
+      ],
+      "fr": [
+        "Confirmer ISO 27001 et l'auditeur nommé avec les dates",
+        "Vérifier les identifiants des CVE PHP d'octobre 2026"
+      ]
+    }
+  },
+  sesame: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Active, openly licensed (AGPL-3.0-or-later) local-first vault with optional self-hosted sync, but pre-1.0 beta, unaudited, anonymous maintainers, no mobile apps and a large dependency tree. Watchlist: revisit at 1.0 with an audit.",
+      "fr": "Coffre local-first actif et sous licence ouverte (AGPL-3.0-or-later) avec synchronisation auto-hébergée optionnelle, mais bêta pré-1.0, non audité, mainteneurs anonymes, aucune application mobile et grand arbre de dépendances. À surveiller : à réévaluer à la 1.0 avec un audit."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://usesesame.app/",
+    "product_url": "https://usesesame.app/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": true,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Sesame desktop (Windows, Linux) and browser extension",
+    "mfa_methods": "2FA and recovery vault (details not verified)",
+    "vault_item_types": "Not verified",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Local-first design; end-to-end details not verified",
+    "kdf_algorithm": "Not verified",
+    "source_availability": "Full source on GitHub (AGPL-3.0-or-later)",
+    "score_tooltip": {
+      "en": "2/5: active open source local-first vault, but pre-1.0 beta, unaudited, anonymous maintainers and no mobile apps.",
+      "fr": "2/5 : coffre libre local-first actif, mais bêta pré-1.0, non audité, mainteneurs anonymes et aucune application mobile."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (AGPL-3.0-or-later)",
+        "Local-first with optional self-hosted sync server",
+        "Active: 0.6.0 on 2026-11-21, repos updated 2026-11-30"
+      ],
+      "fr": [
+        "Gratuit et libre (AGPL-3.0-or-later)",
+        "Local-first avec serveur de synchronisation auto-hébergé optionnel",
+        "Actif : 0.6.0 le 2026-11-21, dépôts mis à jour le 2026-11-30"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 beta, no independent audit",
+        "Anonymous maintainers; early licensing confusion",
+        "Windows and Linux desktop only; hosted sync not yet available",
+        "Large dependency tree (about 880 npm and Rust packages per one HN reader); small traction (21 stars on the desktop repo)"
+      ],
+      "fr": [
+        "Bêta pré-1.0, aucun audit indépendant",
+        "Mainteneurs anonymes; confusion initiale sur la licence",
+        "Bureau Windows et Linux seulement; synchronisation hébergée pas encore disponible",
+        "Grand arbre de dépendances (environ 880 paquets npm et Rust selon un lecteur de HN); faible traction (21 étoiles sur le dépôt de bureau)"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Reaching 1.0",
+        "An independent audit",
+        "Mobile apps"
+      ],
+      "fr": [
+        "Atteinte de la 1.0",
+        "Un audit indépendant",
+        "Applications mobiles"
+      ]
+    }
+  },
+  keeforge: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Credible new KDBX4 client for iOS and macOS (GPL-3.0, v1.18.0, repo pushed 2026-11-30) with KeePassXC compatibility tests, but public beta, unaudited, anonymous maintainer and two mature incumbents. Release year of v1.18.0 was not shown on the page read. Watchlist.",
+      "fr": "Nouveau client KDBX4 crédible pour iOS et macOS (GPL-3.0, v1.18.0, dépôt mis à jour le 2026-11-30) avec des tests de compatibilité KeePassXC, mais bêta publique, non audité, mainteneur anonyme et deux concurrents établis. L'année de publication de la v1.18.0 n'était pas indiquée sur la page lue. À surveiller."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/KeeForge/KeeForge",
+    "product_url": "https://github.com/KeeForge/KeeForge",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source",
+    "mobile_ios": true,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": true,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "KDBX4 (tested against KeePassXC read/write compatibility)",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "KDBX4 entries (details not verified)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Local KDBX file; no vendor server",
+    "kdf_algorithm": "Not verified",
+    "source_availability": "Full source on GitHub (GPL-3.0)",
+    "score_tooltip": {
+      "en": "2/5: credible KDBX4 client for Apple platforms, but public beta, unaudited and anonymous maintainer.",
+      "fr": "2/5 : client KDBX4 crédible pour les plateformes Apple, mais bêta publique, non audité et mainteneur anonyme."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (GPL-3.0)",
+        "KDBX4 with KeePassXC read/write compatibility tests",
+        "Fast cadence: v1.18.0, repo last pushed 2026-11-30 (1146 commits)"
+      ],
+      "fr": [
+        "Gratuit et libre (GPL-3.0)",
+        "KDBX4 avec tests de compatibilité de lecture et d'écriture KeePassXC",
+        "Cadence rapide : v1.18.0, dernier push du dépôt le 2026-11-30 (1146 commits)"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Public beta (TestFlight), no independent audit",
+        "Anonymous maintainer; AGENTS.md suggests AI-assisted development",
+        "Apple platforms only (iOS 18+, macOS 15+)",
+        "No community discussion found; year of the v1.18.0 date not shown"
+      ],
+      "fr": [
+        "Bêta publique (TestFlight), aucun audit indépendant",
+        "Mainteneur anonyme; AGENTS.md suggère un développement assisté par IA",
+        "Plateformes Apple seulement (iOS 18+, macOS 15+)",
+        "Aucune discussion communautaire trouvée; année de la date de la v1.18.0 non indiquée"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "A stable release out of beta",
+        "An independent audit"
+      ],
+      "fr": [
+        "Une version stable hors bêta",
+        "Un audit indépendant"
+      ]
+    }
+  },
+  phase: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Active (v2.82.0 on 2026-11-26), E2EE, self-hostable and SOC 2 Type II attested, a direct peer to Infisical and Doppler. Unnamed auditors, open core (ee directory), 2026 breaking changes and a smaller community hold it at 3.",
+      "fr": "Actif (v2.82.0 le 2026-11-26), E2EE, auto-hébergeable et attesté SOC 2 Type II, un pair direct d'Infisical et de Doppler. Auditeurs non nommés, modèle open core (répertoire ee), changements incompatibles en 2026 et communauté plus petite le gardent à 3."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://phase.dev",
+    "product_url": "https://phase.dev",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Core free to self-host; ee features and cloud pricing not verified",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Phase CLI (details not verified)",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 1,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "Annual external penetration test (firm not named)",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "Not verified (research notes less depth than Infisical, not verified)",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Web console, CLI, CI and Kubernetes syncs",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Secrets and environment variables (details not verified)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "E2EE per research; details not verified",
+    "kdf_algorithm": "Not verified",
+    "source_availability": "Source on GitHub (MIT, except ee directory)",
+    "score_tooltip": {
+      "en": "3/5: active E2EE open core secrets platform with SOC 2 Type II, but unnamed auditors and a smaller ecosystem.",
+      "fr": "3/5 : plateforme de secrets open core E2EE active avec SOC 2 Type II, mais auditeurs non nommés et écosystème plus petit."
+    },
+    "score_earned": {
+      "en": [
+        "E2EE and self-hostable; core MIT licensed",
+        "SOC 2 Type II attested plus annual external pentest",
+        "Very active: v2.82.0 on 2026-11-26, K8s operator and new integrations"
+      ],
+      "fr": [
+        "E2EE et auto-hébergeable; noyau sous licence MIT",
+        "Attestation SOC 2 Type II et test d'intrusion externe annuel",
+        "Très actif : v2.82.0 le 2026-11-26, opérateur K8s et nouvelles intégrations"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Open core: ee directory needs a Phase license",
+        "Auditor and pentest firm not named; no named code audit",
+        "2026 breaking changes (legacy tokens and KMS retired) for self-hosters",
+        "Smaller community than Infisical (957 stars); funding not found"
+      ],
+      "fr": [
+        "Open core : le répertoire ee exige une licence Phase",
+        "Auditeur et firme de test d'intrusion non nommés; aucun audit de code nommé",
+        "Changements incompatibles en 2026 (anciens tokens et KMS retirés) pour les auto-hébergeurs",
+        "Communauté plus petite qu'Infisical (957 étoiles); financement introuvable"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  external_secrets_operator: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Established Apache-2.0 project (v2.15.0 on 2026-11-10, 6934 stars) and the common bridge from the stores in this review into Kubernetes. It stores nothing, secrets land as plain K8s Secrets, there is no third party audit and critical CVE-2026-22822 was published (fixed in 1.2.0; the source page is flagged as AI generated with conflicting dates).",
+      "fr": "Projet Apache-2.0 établi (v2.15.0 le 2026-11-10, 6934 étoiles) et pont courant entre les coffres de cette revue et Kubernetes. Il ne stocke rien, les secrets arrivent en Secrets K8s en clair, aucun audit tiers et la CVE critique CVE-2026-22822 a été publiée (corrigée en 1.2.0; la page source est signalée comme générée par IA avec des dates contradictoires)."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://external-secrets.io",
+    "product_url": "https://external-secrets.io",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source; needs a backend store",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "n/a (Kubernetes operator)",
+    "public_api": "Kubernetes API (custom resources)",
+    "audit_log_retention": "n/a (delegated to backend and cluster)",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "no (sync layer only, per research)",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Kubernetes plus supported backends such as Vault, OpenBao and cloud stores",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Kubernetes Secrets synced from external stores",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (sync layer; secrets become plain Kubernetes Secrets)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "3/5: established Apache-2.0 bridge into Kubernetes, but it stores nothing, has no third party audit and had a critical CVE.",
+      "fr": "3/5 : pont Apache-2.0 établi vers Kubernetes, mais il ne stocke rien, n'a pas d'audit tiers et a eu une CVE critique."
+    },
+    "score_earned": {
+      "en": [
+        "Apache-2.0, 6934 stars, v2.15.0 on 2026-11-10",
+        "De facto GitOps bridge from Vault, OpenBao and cloud stores into Kubernetes",
+        "Red Hat published an OpenShift ESO introduction on 2025-11-11"
+      ],
+      "fr": [
+        "Apache-2.0, 6934 étoiles, v2.15.0 le 2026-11-10",
+        "Pont GitOps courant de Vault, OpenBao et des coffres cloud vers Kubernetes",
+        "Red Hat a publié une introduction à ESO pour OpenShift le 2025-11-11"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Critical CVE-2026-22822 (cross namespace secret read), fixed in 1.2.0",
+        "No third party audit; CNCF self assessment is not an audit",
+        "Stores nothing, no rotation or dynamic secrets",
+        "Secrets land as plain Kubernetes Secrets"
+      ],
+      "fr": [
+        "CVE critique CVE-2026-22822 (lecture de secrets entre espaces de noms), corrigée en 1.2.0",
+        "Aucun audit tiers; l'auto-évaluation CNCF n'est pas un audit",
+        "Ne stocke rien, aucune rotation ni secret dynamique",
+        "Les secrets arrivent en Secrets Kubernetes en clair"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  varlock: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Popular (5017 stars) and actively shipped (varlock@1.25.0 on 2026-11-13) but it is a schema, loader and leak scanner over other stores, unaudited, with disputed redaction guarantees and an unclear business model. Watchlist.",
+      "fr": "Populaire (5017 étoiles) et activement publié (varlock@1.25.0 le 2026-11-13), mais c'est un schéma, un chargeur et un détecteur de fuites par-dessus d'autres coffres, non audité, avec des garanties de masquage contestées et un modèle d'affaires flou. À surveiller."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://varlock.dev",
+    "product_url": "https://varlock.dev",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "varlock CLI (details not verified)",
+    "public_api": "n/a",
+    "audit_log_retention": "n/a (no store)",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Backends such as 1Password, Infisical, Vault and cloud stores",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Typed env variables and secrets via backends",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (loader over other backends)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "2/5: popular, active developer workflow layer, but unaudited and not a secrets store.",
+      "fr": "2/5 : couche de flux de travail développeur populaire et active, mais non auditée et pas un coffre de secrets."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT), 5017 stars",
+        "Typed schema replacing a drifting example env file, liked on HN",
+        "Active: varlock@1.25.0 on 2026-11-13"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT), 5017 étoiles",
+        "Schéma typé remplaçant un fichier d'exemple env qui dérive, apprécié sur HN",
+        "Actif : varlock@1.25.0 le 2026-11-13"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Not a secret store; no central access control, audit trail or rotation",
+        "Unaudited",
+        "Redaction guarantees for external programs disputed",
+        "Business model unclear; landing page found unclear by readers"
+      ],
+      "fr": [
+        "Pas un coffre de secrets; aucun contrôle d'accès central, journal d'audit ni rotation",
+        "Non audité",
+        "Garanties de masquage pour les programmes externes contestées",
+        "Modèle d'affaires flou; page d'accueil jugée peu claire par des lecteurs"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "An independent audit",
+        "A clearer business model"
+      ],
+      "fr": [
+        "Un audit indépendant",
+        "Un modèle d'affaires plus clair"
+      ]
+    }
+  },
+  secretspec: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Strong cadence and vendor neutral design from an established company (Cachix, v0.21.1 on 2026-09-27, 1634 stars), but pre-1.0, unaudited and a thin abstraction that enforces no central policy. Watchlist: revisit at 1.0.",
+      "fr": "Cadence soutenue et conception neutre envers les fournisseurs par une entreprise établie (Cachix, v0.21.1 le 2026-09-27, 1634 étoiles), mais pré-1.0, non auditée et une abstraction mince qui n'impose aucune politique centrale. À surveiller : à réévaluer à la 1.0."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://secretspec.dev",
+    "product_url": "https://secretspec.dev",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "secretspec CLI (details not verified)",
+    "public_api": "n/a",
+    "audit_log_retention": "Local access audit log only",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "35 providers including several already in the review",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Declared secrets via providers",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (abstraction over providers)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "2/5: vendor neutral abstraction from an established company, but pre-1.0, unaudited and no central policy.",
+      "fr": "2/5 : abstraction neutre de la part d'une entreprise établie, mais pré-1.0, non auditée et sans politique centrale."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (Apache-2.0), 1634 stars",
+        "Vendor neutral over 35 providers; avoids lock in",
+        "Fast cadence from an established company (Cachix)"
+      ],
+      "fr": [
+        "Gratuit et libre (Apache-2.0), 1634 étoiles",
+        "Neutre envers les fournisseurs sur 35 fournisseurs; évite l'enfermement",
+        "Cadence rapide par une entreprise établie (Cachix)"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0, breaking changes (0.12 to 0.21 in about 3.5 months)",
+        "Unaudited",
+        "Not a store; scopes are not an authorization boundary",
+        "Heuristic agent detection; no rotation or central policy"
+      ],
+      "fr": [
+        "Pré-1.0, changements incompatibles (0.12 à 0.21 en environ 3,5 mois)",
+        "Non auditée",
+        "Pas un coffre; les portées ne sont pas une frontière d'autorisation",
+        "Détection d'agent heuristique; aucune rotation ni politique centrale"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Reaching 1.0",
+        "An independent audit"
+      ],
+      "fr": [
+        "Atteinte de la 1.0",
+        "Un audit indépendant"
+      ]
+    }
+  },
+  kloak: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Novel and relevant for AI agent workloads (eBPF placeholder swap keeps the secret out of the workload), with fresh releases (v0.3.0 on 2026-11-02), but pre-1.0, unaudited, AGPL, unnamed maintainers, a TLS interception component and an unproven threat model. Watchlist.",
+      "fr": "Approche novatrice et pertinente pour les charges de travail d'agents IA (l'échange de valeurs de remplacement par eBPF garde le secret hors de la charge), avec des versions récentes (v0.3.0 le 2026-11-02), mais pré-1.0, non auditée, AGPL, mainteneurs non nommés, composant d'interception TLS et modèle de menace non éprouvé. À surveiller."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://getkloak.io",
+    "product_url": "https://getkloak.io",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free; open source",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "Not verified",
+    "guest_accounts": "Not verified",
+    "dark_web_monitoring": "Not verified",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "Not verified",
+    "pam_capable": "Not verified",
+    "apps_compat": "Kubernetes (EKS and DigitalOcean tested; GCP and AKS planned)",
+    "mfa_methods": "Not verified",
+    "vault_item_types": "Secrets injected at the network layer",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (secrets swapped at the network layer; apps never hold the real secret)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (AGPL-3.0)",
+    "score_tooltip": {
+      "en": "2/5: novel eBPF design for agent workloads, but pre-1.0, unaudited and with an unproven threat model.",
+      "fr": "2/5 : conception eBPF novatrice pour les charges d'agents, mais pré-1.0, non auditée et avec un modèle de menace non éprouvé."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (AGPL-3.0), 296 stars",
+        "Apps never hold the real secret: eBPF swaps placeholders at the network layer",
+        "Fresh releases: v0.3.0 on 2026-11-02"
+      ],
+      "fr": [
+        "Gratuit et libre (AGPL-3.0), 296 étoiles",
+        "Les applications ne détiennent jamais le vrai secret : eBPF échange les valeurs de remplacement au niveau réseau",
+        "Versions récentes : v0.3.0 le 2026-11-02"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 and unaudited",
+        "TLS interception is a high trust component; threat model unproven",
+        "No store integrations, no request signing yet",
+        "Early cloud coverage (EKS, DigitalOcean); maintainers unnamed"
+      ],
+      "fr": [
+        "Pré-1.0 et non auditée",
+        "L'interception TLS est un composant à haute confiance; modèle de menace non éprouvé",
+        "Aucune intégration de coffre, aucune signature de requêtes pour l'instant",
+        "Couverture cloud précoce (EKS, DigitalOcean); mainteneurs non nommés"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Reaching 1.0",
+        "An independent audit",
+        "GCP and AKS support"
+      ],
+      "fr": [
+        "Atteinte de la 1.0",
+        "Un audit indépendant",
+        "Prise en charge de GCP et AKS"
+      ]
+    }
+  },
+  pocket_id: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Apps with native OIDC; others need a proxy component",
+    "mfa_methods": "Passkeys only",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (BSD-2-Clause)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://pocket-id.org",
+    "product_url": "https://pocket-id.org",
+    "cost_note": "Free, self-hosted (BSD-2-Clause); infra cost not stated, counted as 0",
+    "idp_type": "Self-hosted OIDC (passkey-only)",
+    "editor_reasoning": {
+      "en": "OIDC certified, widely recommended simple passkey-only IdP with a model no other listed product covers, but unaudited, v2.19.0 fixed an access control issue, and it has no SAML or password option. Score held at 3.",
+      "fr": "IdP simple à passkeys seulement, certifié OIDC et largement recommandé, avec un modèle qu'aucun autre produit listé ne couvre, mais sans audit, la v2.19.0 a corrigé un problème de contrôle d'accès, et il n'offre ni SAML ni mot de passe. Note maintenue à 3."
+    },
+    "score_tooltip": {
+      "en": "3/5: simple, OIDC certified passkey-only IdP, but unaudited, recent access control fix and no SAML.",
+      "fr": "3/5 : IdP à passkeys seulement simple et certifié OIDC, mais sans audit, avec un récent correctif de contrôle d'accès et sans SAML."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (BSD-2-Clause), simple Docker setup",
+        "README describes it as OpenID Connect Certified",
+        "Very active releases (v2.19.1 on 2026-10-22), 9.8k GitHub stars"
+      ],
+      "fr": [
+        "Gratuit et libre (BSD-2-Clause), installation Docker simple",
+        "Le README le décrit comme certifié OpenID Connect",
+        "Versions très actives (v2.19.1 le 2026-10-22), 9,8k étoiles GitHub"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "v2.19.0 fixed an access control issue (DN collisions), email enumeration and cross-origin handling",
+        "Passkey-only: no password, no SAML, no forward auth",
+        "Apps without native OIDC need an extra proxy"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "La v2.19.0 a corrigé un problème de contrôle d'accès (collisions DN), l'énumération de courriels et la gestion des requêtes cross-origin",
+        "Passkeys seulement : pas de mot de passe, pas de SAML, pas de forward auth",
+        "Les applications sans OIDC natif nécessitent un proxy supplémentaire"
+      ]
+    }
+  },
+  kanidm: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "yes (CLI oriented workflow)",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": true,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "LDAP and OIDC apps; AD sync for migration",
+    "mfa_methods": "Passkeys; other methods not verified",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MPL-2.0)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://kanidm.github.io/kanidm/stable/",
+    "product_url": "https://kanidm.github.io/kanidm/stable/",
+    "cost_note": "Free, self-hosted (MPL-2.0); infra cost not stated, counted as 0",
+    "idp_type": "Self-hosted directory plus OIDC (Rust)",
+    "editor_reasoning": {
+      "en": "Most complete lightweight directory plus OIDC option with active monthly releases and a credible FreeIPA alternative profile, but no independent audit, recent LDAP issues and CVE-2026-46689, and no SAML confirmed. Score held at 3.",
+      "fr": "Option d'annuaire léger avec OIDC la plus complète, versions mensuelles actives et profil d'alternative crédible à FreeIPA, mais sans audit indépendant, avec des problèmes LDAP récents et la CVE-2026-46689, et sans SAML confirmé. Note maintenue à 3."
+    },
+    "score_tooltip": {
+      "en": "3/5: complete light directory and OIDC, but unaudited with recent LDAP and SCIM vulnerabilities.",
+      "fr": "3/5 : annuaire léger et OIDC complet, mais sans audit et avec des vulnérabilités LDAP et SCIM récentes."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MPL-2.0), single light Rust service",
+        "LDAP, OIDC, RBAC, passkeys and AD sync in one product",
+        "Active monthly releases (v1.12.0 on 2026-11-01), 5.4k GitHub stars"
+      ],
+      "fr": [
+        "Gratuit et libre (MPL-2.0), un seul service Rust léger",
+        "LDAP, OIDC, RBAC, passkeys et synchronisation AD dans un seul produit",
+        "Versions mensuelles actives (v1.12.0 le 2026-11-01), 5,4k étoiles GitHub"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "Recent LDAP fixes (v1.11.1, v1.11.2, v1.12.0) and CVE-2026-46689",
+        "Heavier setup, steeper learning curve, thin docs",
+        "No SAML provider confirmed"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "Correctifs LDAP récents (v1.11.1, v1.11.2, v1.12.0) et CVE-2026-46689",
+        "Installation plus lourde, courbe d'apprentissage plus raide, documentation mince",
+        "Aucun fournisseur SAML confirmé"
+      ]
+    }
+  },
+  rauthy: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "One independent audit (v0.32, report date not stated)",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "OIDC apps; PAM login",
+    "mfa_methods": "Passkeys; other methods not verified",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://sebadob.github.io/rauthy/",
+    "product_url": "https://sebadob.github.io/rauthy/",
+    "cost_note": "Free, self-hosted (Apache-2.0); infra cost not stated, counted as 0",
+    "idp_type": "Self-hosted OIDC (Rust, pre-1.0)",
+    "editor_reasoning": {
+      "en": "Rare independent audit (Radically Open Security) for a pre-1.0 IdP, with passkeys, SCIM v2 and HA, but solo maintainer, audit covers the older v0.32, and recent SSRF, open redirect and DoS fixes. Watchlist: revisit at 1.0 with a fresh audit.",
+      "fr": "Audit indépendant rare (Radically Open Security) pour un IdP pré-1.0, avec passkeys, SCIM v2 et HA, mais mainteneur solo, audit qui couvre l'ancienne v0.32, et correctifs récents de SSRF, de redirection ouverte et de DoS. À surveiller : à réévaluer à la 1.0 avec un nouvel audit."
+    },
+    "score_tooltip": {
+      "en": "3/5: audited once and light, but pre-1.0, solo-maintained and the audit is several releases old.",
+      "fr": "3/5 : audité une fois et léger, mais pré-1.0, maintenu par une seule personne et audit vieux de plusieurs versions."
+    },
+    "score_earned": {
+      "en": [
+        "Independent audit by Radically Open Security, findings fixed in v0.32.1",
+        "Free and open source (Apache-2.0), single binary with admin UI",
+        "Passkeys, SCIM v2, PAM login and built-in HA"
+      ],
+      "fr": [
+        "Audit indépendant par Radically Open Security, constats corrigés dans la v0.32.1",
+        "Gratuit et libre (Apache-2.0), binaire unique avec interface d'administration",
+        "Passkeys, SCIM v2, connexion PAM et HA intégrée"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 (0.37.x) and solo maintainer",
+        "Audit covers v0.32, several releases old",
+        "Recent SSRF, open redirect and DoS fixes",
+        "No LDAP server; rolling HA upgrades unsafe at v0.37.0"
+      ],
+      "fr": [
+        "Pré-1.0 (0.37.x) et mainteneur solo",
+        "L'audit couvre la v0.32, vieille de plusieurs versions",
+        "Correctifs récents de SSRF, de redirection ouverte et de DoS",
+        "Aucun serveur LDAP; mises à niveau HA progressives non sécuritaires à la v0.37.0"
+      ]
+    }
+  },
+  zitadel: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": null,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "At least annually per vendor (reports in Trust Center, not opened)",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "OIDC, SAML and SCIM apps",
+    "mfa_methods": "Passkeys, MFA/OTP; full list not verified",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Source on GitHub (AGPL-3.0, Apache 2.0 and MIT exceptions for some directories); earlier license history not verified",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://zitadel.com",
+    "product_url": "https://zitadel.com",
+    "cost_note": "Free to self-host (AGPL-3.0); infra cost not stated, counted as 0; cloud pricing not verified",
+    "idp_type": "Open source IdP (multi-tenant, event sourced)",
+    "editor_reasoning": {
+      "en": "Established company backed IdP with vendor-stated annual pentests, OIDC, SAML and SCIM, and also serving customer identity (L9). Score capped at 3 by the October 2026 cluster of critical auth bypass CVEs (reported fixed in 4.17.3, not verified on a primary source), frequent security releases, AGPL and the forced 3.x migration.",
+      "fr": "IdP établi, soutenu par une entreprise, avec tests d'intrusion annuels déclarés par le fournisseur, OIDC, SAML et SCIM, et qui sert aussi l'identité client (L9). Note plafonnée à 3 par la série de CVE critiques de contournement d'authentification d'octobre 2026 (correctifs rapportés dans la 4.17.3, non vérifiés sur une source primaire), les versions de sécurité fréquentes, l'AGPL et la migration forcée de la 3.x."
+    },
+    "score_tooltip": {
+      "en": "3/5: mature company backed IdP, but capped by the October 2026 critical auth bypass cluster and frequent breaking changes.",
+      "fr": "3/5 : IdP mature soutenu par une entreprise, mais plafonné par la série de contournements d'authentification critiques d'octobre 2026 et les changements incompatibles fréquents."
+    },
+    "score_earned": {
+      "en": [
+        "Company backed, very active releases (v4.20.7 on 2026-11-30), 15.5k GitHub stars",
+        "Vendor-stated external pentests at least annually",
+        "Multi-tenant, event sourced, OIDC, SAML and SCIM, self-host or cloud"
+      ],
+      "fr": [
+        "Soutenu par une entreprise, versions très actives (v4.20.7 le 2026-11-30), 15,5k étoiles GitHub",
+        "Tests d'intrusion externes au moins annuels déclarés par le fournisseur",
+        "Multi-tenant, basé sur les événements, OIDC, SAML et SCIM, auto-hébergé ou cloud"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "October 2026 cluster: about 10 to 11 CVEs, 7 critical, fixed in 4.17.3 per one article only",
+        "Pentest reports and auditor names not verified",
+        "AGPL-3.0 obligations and 3.x end of life (forced migration)",
+        "Frequent breaking changes and security releases"
+      ],
+      "fr": [
+        "Série d'octobre 2026 : environ 10 à 11 CVE, dont 7 critiques, corrigées dans la 4.17.3 selon un seul article",
+        "Rapports de tests d'intrusion et noms des auditeurs non vérifiés",
+        "Obligations de l'AGPL-3.0 et fin de vie de la 3.x (migration forcée)",
+        "Changements incompatibles et versions de sécurité fréquents"
+      ]
+    }
+  },
+  voidauth: {
+    "editor_score": 2,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "OIDC apps and ProxyAuth",
+    "mfa_methods": "Passkeys, TOTP",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (AGPL-3.0)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://github.com/voidauth/voidauth",
+    "product_url": "https://github.com/voidauth/voidauth",
+    "cost_note": "Free, self-hosted (AGPL-3.0); infra cost not stated, counted as 0",
+    "idp_type": "Self-hosted SSO (homelab)",
+    "editor_reasoning": {
+      "en": "Active and growing (2.8k stars, v1.17.1 dated 2026-10-26 with the year inferred from the release sequence), but self-declared unaudited with a young stream of auth fixes (proxy auth bypass, TOTP key rotation) and a tiny team. Watchlist only, score 2.",
+      "fr": "Actif et en croissance (2,8k étoiles, v1.17.1 datée du 2026-10-26, année déduite de la séquence des versions), mais déclaré non audité par son auteur, avec une série récente de correctifs d'authentification (contournement du proxy, rotation de clé TOTP) et une très petite équipe. À surveiller seulement, note 2."
+    },
+    "score_tooltip": {
+      "en": "2/5: active and easy SSO for homelabs, but self-declared unaudited with a stream of auth fixes.",
+      "fr": "2/5 : SSO actif et simple pour homelab, mais non audité de l'aveu de l'auteur et avec une série de correctifs d'authentification."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (AGPL-3.0), 2.8k GitHub stars",
+        "User management, ProxyAuth and OIDC in one self-hosted app",
+        "Active releases and 4 named sponsors"
+      ],
+      "fr": [
+        "Gratuit et libre (AGPL-3.0), 2,8k étoiles GitHub",
+        "Gestion des utilisateurs, ProxyAuth et OIDC dans une seule application auto-hébergée",
+        "Versions actives et 4 commanditaires nommés"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Self-declared unaudited",
+        "Proxy auth bypass (v1.15.1) and TOTP key rotation (v1.17.1) fixes",
+        "Solo or tiny team, maintainer not named",
+        "No independent review read"
+      ],
+      "fr": [
+        "Non audité de l'aveu de l'auteur",
+        "Correctifs de contournement du proxy (v1.15.1) et de rotation de clé TOTP (v1.17.1)",
+        "Mainteneur solo ou très petite équipe, non nommé",
+        "Aucune revue indépendante lue"
+      ]
+    }
+  },
+  better_auth: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "yes (library API)",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "TypeScript applications",
+    "mfa_methods": "Not verified (no adaptive MFA per comparison article)",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://better-auth.com",
+    "product_url": "https://better-auth.com",
+    "cost_note": "Free (MIT); runs in your own database, infra cost not stated, counted as 0",
+    "idp_type": "Open source CIAM library (TypeScript)",
+    "editor_reasoning": {
+      "en": "Dominant open source TypeScript auth library (30.7k stars, weekly releases) with no per-user fees, but unaudited, and the 2026-11-03 coordinated release fixed 12 advisories including a critical zero-click Expo account takeover. It is a library, not a standalone IdP, and now Vercel affiliated. Score held at 3.",
+      "fr": "Bibliothèque d'authentification TypeScript libre dominante (30,7k étoiles, versions hebdomadaires) sans frais par utilisateur, mais non auditée, et la version coordonnée du 2026-11-03 a corrigé 12 avis, dont une prise de contrôle de compte Expo critique sans clic. C'est une bibliothèque, pas un IdP autonome, et maintenant affiliée à Vercel. Note maintenue à 3."
+    },
+    "score_tooltip": {
+      "en": "3/5: dominant TypeScript auth library with no per-user fees, but unaudited and a critical advisory cluster in Nov 2026.",
+      "fr": "3/5 : bibliothèque d'authentification TypeScript dominante sans frais par utilisateur, mais non auditée et avec une série d'avis critiques en novembre 2026."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT), in your own database, no per-user fee",
+        "40+ social providers, SAML, SCIM and plugin system",
+        "Weekly releases, 30.7k GitHub stars"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT), dans votre propre base de données, sans frais par utilisateur",
+        "40+ fournisseurs sociaux, SAML, SCIM et système de plugiciels",
+        "Versions hebdomadaires, 30,7k étoiles GitHub"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "12 advisories on 2026-11-03 including 1 critical Expo account takeover; CVE-2025-61928 in 2025",
+        "TypeScript only, not a standalone IdP",
+        "No adaptive MFA or dedicated lockout; Vercel affiliation"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "12 avis le 2026-11-03, dont 1 prise de contrôle de compte Expo critique; CVE-2025-61928 en 2025",
+        "TypeScript seulement, pas un IdP autonome",
+        "Pas de MFA adaptatif ni de verrouillage dédié; affiliation à Vercel"
+      ]
+    }
+  },
+  logto: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 1,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web and app SDKs (list not verified)",
+    "mfa_methods": "MFA included; adaptive MFA not shipped",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MPL-2.0)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://logto.io",
+    "product_url": "https://logto.io",
+    "cost_note": "Free (MPL-2.0); infra cost not stated, counted as 0; hosted pricing not verified",
+    "idp_type": "Open source CIAM",
+    "editor_reasoning": {
+      "en": "Monthly releases, MPL-2.0 with no paywalled core features and a claimed SOC 2 Type II (auditor and report date not stated) make it the best documented open CIAM option here. No independent code audit found, recent SSRF hardening fixes, and the newest release read is v1.43.0 from 2026-08-31, so a newer tag should be verified. Score held at 3.",
+      "fr": "Versions mensuelles, MPL-2.0 sans fonctions de base payantes et un SOC 2 Type II déclaré (auditeur et date du rapport non indiqués) en font l'option CIAM libre la mieux documentée ici. Aucun audit de code indépendant trouvé, correctifs récents de renforcement contre la SSRF, et la version la plus récente lue est la v1.43.0 du 2026-08-31, donc une version plus récente est à vérifier. Note maintenue à 3."
+    },
+    "score_tooltip": {
+      "en": "3/5: well documented open CIAM with a claimed SOC 2 Type II, but no code audit and an unnamed auditor.",
+      "fr": "3/5 : CIAM libre bien documenté avec un SOC 2 Type II déclaré, mais sans audit de code et avec un auditeur non nommé."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MPL-2.0), no paywalled SSO, RBAC, orgs or MFA",
+        "SOC 2 Type II claimed",
+        "Monthly releases, 14.5k GitHub stars, v1.0.0 since 2023-03-26"
+      ],
+      "fr": [
+        "Gratuit et libre (MPL-2.0), SSO, RBAC, organisations et MFA sans frais",
+        "SOC 2 Type II déclaré",
+        "Versions mensuelles, 14,5k étoiles GitHub, v1.0.0 depuis le 2023-03-26"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "SOC 2 auditor and report date not stated",
+        "No independent code audit found",
+        "Several SSRF and token exchange hardening fixes in 1.42 to 1.43",
+        "PostgreSQL only; adaptive MFA not shipped; newest release seen is 2026-08-31"
+      ],
+      "fr": [
+        "Auditeur et date du rapport SOC 2 non indiqués",
+        "Aucun audit de code indépendant trouvé",
+        "Plusieurs correctifs de renforcement SSRF et échange de jetons dans les versions 1.42 à 1.43",
+        "PostgreSQL seulement; MFA adaptatif non livré; version la plus récente vue : 2026-08-31"
+      ]
+    }
+  },
+  hanko: {
+    "editor_score": 2,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web via hanko-elements; mobile SDKs proof-of-concept",
+    "mfa_methods": "Passkeys, TOTP",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Source on GitHub (AGPL-3.0 backend, MIT frontend)",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://www.hanko.io",
+    "product_url": "https://www.hanko.io",
+    "cost_note": "Free (AGPL-3.0 backend); infra cost not stated, counted as 0; hosted pricing not verified",
+    "idp_type": "Passkey-first open source CIAM",
+    "editor_reasoning": {
+      "en": "Passkey first and actively released (backend v3.2.0 on 2026-11-20, 9.0k stars), but multi-tenancy and orgs are months old, no audit found, and v3.2.0 fixed six security issues including cross-tenant SAML provider deletion. Watchlist only, score 2.",
+      "fr": "Axé sur les passkeys et activement publié (backend v3.2.0 le 2026-11-20, 9,0k étoiles), mais le multi-tenant et les organisations ont quelques mois, aucun audit trouvé, et la v3.2.0 a corrigé six problèmes de sécurité dont la suppression de fournisseur SAML entre locataires. À surveiller seulement, note 2."
+    },
+    "score_tooltip": {
+      "en": "2/5: passkey-first and active, but young multi-tenancy, no audit and six security fixes in v3.2.0.",
+      "fr": "2/5 : axé passkeys et actif, mais multi-tenant récent, sans audit et six correctifs de sécurité dans la v3.2.0."
+    },
+    "score_earned": {
+      "en": [
+        "Passkey first, free and open source (AGPL-3.0 backend, MIT frontend)",
+        "EU hosting and self-host options",
+        "Active releases, 9.0k GitHub stars"
+      ],
+      "fr": [
+        "Axé passkeys, gratuit et libre (backend AGPL-3.0, frontend MIT)",
+        "Options d'hébergement UE et d'auto-hébergement",
+        "Versions actives, 9,0k étoiles GitHub"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "v3.2.0 fixed six security issues (cross-tenant SAML deletion, redirect allowlist bypass, TOTP double accept)",
+        "Multi-tenancy only since v3.0 (2026-07-27); orgs and roles incomplete",
+        "No native webhooks; mobile SDKs proof-of-concept"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "La v3.2.0 a corrigé six problèmes de sécurité (suppression SAML entre locataires, contournement de la liste de redirection, double acceptation TOTP)",
+        "Multi-tenant seulement depuis la v3.0 (2026-07-27); organisations et rôles incomplets",
+        "Pas de webhooks natifs; SDK mobiles de type preuve de concept"
+      ]
+    }
+  },
+  supertokens: {
+    "editor_score": 3,
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "Not verified",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not verified",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": null,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Backend SDKs (list not verified)",
+    "mfa_methods": "Paid add-on; methods not verified",
+    "vault_item_types": "n/a (identity provider)",
+    "data_export": "Not verified",
+    "hibp_integration": "Not verified",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity provider)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Core on GitHub (Apache-2.0); ee/ directory under separate license",
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "vendor_url": "https://supertokens.com",
+    "product_url": "https://supertokens.com",
+    "cost_note": "Core free (Apache-2.0); paid add-ons not priced in sources read; infra cost not stated, counted as 0",
+    "idp_type": "Open core CIAM",
+    "editor_reasoning": {
+      "en": "Established and actively released (core v12.5.1 on 2026-11-27, 15.3k stars) with the most rigorous session design in one comparison, but no audit found, open core with paid MFA and tenancy, and little fresh community traction, so it adds little over Logto and Better Auth. Watchlist, score held at 3.",
+      "fr": "Établi et activement publié (noyau v12.5.1 le 2026-11-27, 15,3k étoiles) avec la conception de sessions la plus rigoureuse d'une comparaison, mais sans audit trouvé, en modèle open core avec MFA et multi-tenant payants, et peu de traction communautaire récente, donc il apporte peu face à Logto et Better Auth. À surveiller, note maintenue à 3."
+    },
+    "score_tooltip": {
+      "en": "3/5: established with rigorous sessions, but unaudited, open core with paid MFA and tenancy.",
+      "fr": "3/5 : établi avec des sessions rigoureuses, mais non audité, open core avec MFA et multi-tenant payants."
+    },
+    "score_earned": {
+      "en": [
+        "Apache-2.0 core, 15.3k GitHub stars",
+        "Session rotation with theft detection rated most rigorous in one comparison",
+        "Active releases (core v12.5.1 on 2026-11-27)"
+      ],
+      "fr": [
+        "Noyau Apache-2.0, 15,3k étoiles GitHub",
+        "Rotation de sessions avec détection de vol jugée la plus rigoureuse dans une comparaison",
+        "Versions actives (noyau v12.5.1 le 2026-11-27)"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "MFA, multi-tenancy and account linking are paid add-ons",
+        "Open core with ee/ directory under a separate license",
+        "Java core plus SDK split; PostgreSQL or MySQL only"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "MFA, multi-tenant et liaison de comptes sont des modules payants",
+        "Open core avec répertoire ee/ sous licence distincte",
+        "Noyau Java et SDK séparés; PostgreSQL ou MySQL seulement"
+      ]
+    }
+  },
+  ltb_ssp: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Best-known open source SSPR for LDAP and AD, actively released (v1.8.2, 30 Sep, year inferred as 2026 with medium confidence) and it fills the empty open source slot in L4. Conservative 3/5: no independent audit, 1.8.2 fixed missing rate limiting on security-answer and SMS token attempts, advisories still pending, AD changes need LDAPS and there is no native Entra support.",
+      "fr": "SSPR open source le plus connu pour LDAP et AD, publié activement (v1.8.2, 30 sept., année inférée comme 2026 avec une confiance moyenne), et il comble la case open source vide du L4. Note prudente de 3/5 : aucun audit indépendant, la 1.8.2 a corrigé l'absence de limitation de débit sur les réponses de sécurité et les jetons SMS, avis de sécurité encore en attente, changements AD via LDAPS et aucun support Entra natif."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://ltb-project.org/documentation/self-service-password/latest/",
+    "product_url": "https://ltb-project.org/documentation/self-service-password/latest/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified (security advisories announced as pending at 1.8.2)",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "n/a",
+    "mfa_methods": "Security answers and SMS token (per release notes)",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (GPL-3.0)",
+    "score_tooltip": {
+      "en": "3/5: best-known open source SSPR for LDAP and AD, actively released; no audit, rate-limiting fix in 1.8.2, no native Entra.",
+      "fr": "3/5 : SSPR open source le plus connu pour LDAP et AD, publié activement; aucun audit, correctif de limitation de débit en 1.8.2, aucun Entra natif."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (GPL-3.0), self-hosted",
+        "Active releases (v1.8.2, year inferred) and 1.3k stars, 351 forks",
+        "OW2Con'25 Technology Award for Service Desk"
+      ],
+      "fr": [
+        "Gratuit et libre (GPL-3.0), auto-hébergé",
+        "Versions actives (v1.8.2, année inférée) et 1,3 k étoiles, 351 forks",
+        "Prix technologique OW2Con'25 pour Service Desk"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "1.8.2 fixed missing rate limiting on security-answer and SMS token attempts",
+        "Security advisories announced as pending",
+        "No native Entra support; no built-in breached-password check (not confirmed)"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "La 1.8.2 a corrigé l'absence de limitation de débit sur les réponses de sécurité et les jetons SMS",
+        "Avis de sécurité annoncés comme en attente",
+        "Aucun support Entra natif; aucune vérification de mots de passe compromis intégrée (non confirmé)"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  lithnet_pp: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Strongest open source breached-password filter for AD (MIT, 580 stars, ADMIN Magazine coverage), watchlist because the last release (v1.1.120, 04 Jul, year inferred as 2026) is outside the 90 day window. Conservative 3/5: no independent audit, and it runs as a password filter DLL in LSASS on domain controllers, so a bug is high impact.",
+      "fr": "Meilleur filtre open source de mots de passe compromis pour AD (MIT, 580 étoiles, article dans ADMIN Magazine), à surveiller parce que la dernière version (v1.1.120, 4 juil., année inférée comme 2026) est hors de la fenêtre d'activité de 90 jours. Note prudente de 3/5 : aucun audit indépendant, et le filtre s'exécute comme DLL dans LSASS sur les contrôleurs de domaine, donc un bogue a un impact élevé."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://docs.lithnet.io/password-protection",
+    "product_url": "https://docs.lithnet.io/password-protection",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Yes (blocks breached passwords at change time)",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "n/a",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "n/a",
+    "hibp_integration": "yes (offline HIBP store with sync cmdlet)",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "3/5: strong free AD breached-password filter; last release outside the 90 day window, unaudited, runs in LSASS on DCs.",
+      "fr": "3/5 : bon filtre gratuit de mots de passe compromis pour AD; dernière version hors de la fenêtre de 90 jours, non audité, exécuté dans LSASS sur les DC."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT)",
+        "Offline HIBP store, no internet needed",
+        "580 stars, 304 commits, covered by ADMIN Magazine"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT)",
+        "Base HIBP hors ligne, aucun accès Internet requis",
+        "580 étoiles, 304 commits, couvert par ADMIN Magazine"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Last release outside the 90 day activity window (year inferred)",
+        "No independent security audit found",
+        "Password filter DLL in LSASS on domain controllers, high impact if buggy",
+        "Latest release was a bug fix for the HIBP sync cmdlet"
+      ],
+      "fr": [
+        "Dernière version hors de la fenêtre d'activité de 90 jours (année inférée)",
+        "Aucun audit de sécurité indépendant trouvé",
+        "DLL de filtre de mots de passe dans LSASS sur les contrôleurs de domaine, impact élevé en cas de bogue",
+        "La dernière version corrigeait le cmdlet de synchronisation HIBP"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Recheck release activity before promotion to the main list"
+      ],
+      "fr": [
+        "Revérifier l'activité des versions avant la promotion à la liste principale"
+      ]
+    }
+  },
+  pwm_project: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Established LDAP and AD SSPR (981 stars, 2,902 commits) on the watchlist because the latest release (v2.0.8, 22 Feb, year not shown) is outside the 90 day window, the license is unverified and there was a long gap between v2.0.6 (2023) and v2.0.7. Conservative 2/5: no audit, and LTB SSP looks more active.",
+      "fr": "SSPR LDAP et AD établi (981 étoiles, 2 902 commits) à surveiller parce que la dernière version (v2.0.8, 22 févr., année non indiquée) est hors de la fenêtre de 90 jours, que la licence n'est pas vérifiée et qu'il y a eu un long écart entre la v2.0.6 (2023) et la v2.0.7. Note prudente de 2/5 : aucun audit, et LTB SSP semble plus actif."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/pwm-project/pwm",
+    "product_url": "https://github.com/pwm-project/pwm",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "n/a",
+    "mfa_methods": "Token, security questions, helpdesk modes",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (license not confirmed)",
+    "score_tooltip": {
+      "en": "2/5: established LDAP and AD SSPR, but license unverified, activity unclear and no audit.",
+      "fr": "2/5 : SSPR LDAP et AD établi, mais licence non vérifiée, activité incertaine et aucun audit."
+    },
+    "score_earned": {
+      "en": [
+        "Free and self-hosted",
+        "981 stars, 262 forks, 2,902 commits",
+        "Token, security-question and helpdesk modes"
+      ],
+      "fr": [
+        "Gratuit et auto-hébergé",
+        "981 étoiles, 262 forks, 2 902 commits",
+        "Modes jeton, questions de sécurité et helpdesk"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "License not confirmed from the repository page",
+        "Latest release outside the 90 day window; activity unclear",
+        "Long gap between v2.0.6 (2023) and v2.0.7",
+        "No independent security audit found"
+      ],
+      "fr": [
+        "Licence non confirmée par la page du dépôt",
+        "Dernière version hors de la fenêtre de 90 jours; activité incertaine",
+        "Long écart entre la v2.0.6 (2023) et la v2.0.7",
+        "Aucun audit de sécurité indépendant trouvé"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Confirm the license and recent activity before promotion"
+      ],
+      "fr": [
+        "Confirmer la licence et l'activité récente avant la promotion"
+      ]
+    }
+  },
+  ad_passreset_portal: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Credible new AD reset portal (MIT, .NET 10 with React, HIBP blocking) on the watchlist: solo maintainer, unaudited, 7 stars, and the latest release (v2.0.5, 02 Jun, year not shown, likely 2026) is about six months old. Conservative 2/5. First release v2.0.0-alpha exists with no date shown.",
+      "fr": "Nouveau portail de réinitialisation AD crédible (MIT, .NET 10 avec React, blocage HIBP) à surveiller : mainteneur solo, non audité, 7 étoiles, et la dernière version (v2.0.5, 2 juin, année non indiquée, probablement 2026) date d'environ six mois. Note prudente de 2/5. Une v2.0.0-alpha existe sans date affichée."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/phibu/AD-Passreset-Portal",
+    "product_url": "https://github.com/phibu/AD-Passreset-Portal",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "n/a",
+    "mfa_methods": "None mentioned",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "yes (HIBP breached-password check)",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "2/5: credible AD reset portal with HIBP blocking, but solo, unaudited, 7 stars and a stale last release.",
+      "fr": "2/5 : portail de réinitialisation AD crédible avec blocage HIBP, mais solo, non audité, 7 étoiles et dernière version ancienne."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT)",
+        "HIBP breached-password check",
+        "Modern stack: .NET 10 with React"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT)",
+        "Vérification de mots de passe compromis HIBP",
+        "Pile moderne : .NET 10 avec React"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Solo maintainer and unaudited",
+        "Latest release outside the 90 day window (year not shown)",
+        "Only 7 stars and no third-party discussion found",
+        "No Entra support; no MFA mentioned"
+      ],
+      "fr": [
+        "Mainteneur solo et non audité",
+        "Dernière version hors de la fenêtre de 90 jours (année non indiquée)",
+        "Seulement 7 étoiles et aucune discussion tierce trouvée",
+        "Aucun support Entra; aucune MFA mentionnée"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Revisit when releases resume and an audit or wider adoption appears"
+      ],
+      "fr": [
+        "Réévaluer quand les versions reprennent et qu'un audit ou une adoption plus large apparaît"
+      ]
+    }
+  },
+  spiffe_spire: {
+    "editor_score": 4,
+    "editor_reasoning": {
+      "en": "Established workload identity project, audited by Cure53 (2021, no Severe or Critical flaws, two CVEs found) and actively released (v1.16.0, 2026-11-05). Fills the missing workload identity slot at L6. Conservative 4/5: the audit is about five years old, it does not do public TLS or certificate inventory, and the Apache-2.0 license and CNCF status were not confirmed in the pages read.",
+      "fr": "Projet d'identité de charge de travail établi, audité par Cure53 (2021, aucune faille grave ou critique, deux CVE trouvées) et publié activement (v1.16.0, 2026-11-05). Comble l'absence d'une entrée d'identité de charge de travail au L6. Note prudente de 4/5 : l'audit date d'environ cinq ans, il ne gère ni le TLS public ni l'inventaire de certificats, et la licence Apache-2.0 et le statut CNCF n'ont pas été confirmés dans les pages lues."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://spiffe.io",
+    "product_url": "https://spiffe.io",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "One third-party audit (Cure53, completed early 2021); nothing newer found",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Workload identity for VM and Kubernetes workloads",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "n/a",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0, not confirmed in the pages read)",
+    "score_tooltip": {
+      "en": "4/5: audited (Cure53, 2021) and actively released workload identity; audit is old and it is not a certificate inventory.",
+      "fr": "4/5 : identité de charge de travail auditée (Cure53, 2021) et publiée activement; audit ancien et ce n'est pas un inventaire de certificats."
+    },
+    "score_earned": {
+      "en": [
+        "Cure53 audit with no Severe or Critical flaws",
+        "Active releases: v1.16.0 (2026-11-05) and v1.15.5 (2026-10-20)",
+        "Short-lived X.509 and JWT SVIDs with attestation across VM and Kubernetes fleets"
+      ],
+      "fr": [
+        "Audit Cure53 sans faille grave ou critique",
+        "Versions actives : v1.16.0 (2026-11-05) et v1.15.5 (2026-10-20)",
+        "SVID X.509 et JWT de courte durée avec attestation pour les parcs VM et Kubernetes"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Audit is from 2021; nothing newer found",
+        "Two CVEs found in the audit (CVE-2021-27099 medium, CVE-2021-27098 high)",
+        "Not a general certificate inventory or public TLS tool",
+        "License and CNCF status not confirmed in the pages read"
+      ],
+      "fr": [
+        "L'audit date de 2021; rien de plus récent trouvé",
+        "Deux CVE trouvées lors de l'audit (CVE-2021-27099 moyenne, CVE-2021-27098 élevée)",
+        "Pas un inventaire général de certificats ni un outil TLS public",
+        "Licence et statut CNCF non confirmés dans les pages lues"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  certimate: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Very popular (9.3k stars, v0.4.38 on 2026-11-16) GUI ACME issuance and deployment tool, on the watchlist because it is pre-1.0 with weekly releases, unaudited, and the only independent comment found (Sept 2025) doubted production reliability and called it a wrapper around the lego ACME client. Conservative 3/5.",
+      "fr": "Outil GUI d'émission et de déploiement ACME très populaire (9,3 k étoiles, v0.4.38 le 2026-11-16), à surveiller parce qu'il est pré-1.0 avec des versions hebdomadaires, non audité, et que le seul commentaire indépendant trouvé (sept. 2025) doutait de la fiabilité en production et le décrivait comme une enveloppe autour du client ACME lego. Note prudente de 3/5."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://docs-8q0.pages.dev/en/docs/introduction",
+    "product_url": "https://docs-8q0.pages.dev/en/docs/introduction",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "ACME with DNS-01 and many deployment targets (README claim)",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "3/5: popular GUI ACME tool, but pre-1.0, unaudited and with reliability doubts.",
+      "fr": "3/5 : outil ACME GUI populaire, mais pré-1.0, non audité et avec des doutes de fiabilité."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT)",
+        "9.3k stars; v0.4.38 released 2026-11-16",
+        "README claims 70+ DNS providers and 160+ deployment targets"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT)",
+        "9,3 k étoiles; v0.4.38 publiée le 2026-11-16",
+        "Le README annonce 70+ fournisseurs DNS et 160+ cibles de déploiement"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 (0.4.x) with weekly releases and migration guides",
+        "No independent audit",
+        "Default admin account must be changed",
+        "Docs and support partly Chinese-only; maintainers not clearly identified"
+      ],
+      "fr": [
+        "Pré-1.0 (0.4.x) avec versions hebdomadaires et guides de migration",
+        "Aucun audit indépendant",
+        "Le compte administrateur par défaut doit être changé",
+        "Documentation et soutien en partie en chinois seulement; mainteneurs non clairement identifiés"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Revisit at 1.0 with an audit and clearer maintainer information"
+      ],
+      "fr": [
+        "Réévaluer à la 1.0 avec un audit et des informations plus claires sur les mainteneurs"
+      ]
+    }
+  },
+  certctl: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Broadest feature set of the new entrants (ACME, EST, SCEP, discovery, CRL/OCSP) on the watchlist: BSL 1.1 (source available, not open source by the OSI definition), likely solo, unaudited, no independent feedback found, and release dates could not be verified (v2.1.0 referenced in the README). Product Hunt launch in 2026 per its page. Conservative 2/5.",
+      "fr": "Ensemble de fonctions le plus large des nouveaux venus (ACME, EST, SCEP, découverte, CRL/OCSP), à surveiller : BSL 1.1 (code disponible, pas open source selon la définition de l'OSI), probablement solo, non audité, aucun commentaire indépendant trouvé et dates de versions impossibles à vérifier (v2.1.0 mentionnée dans le README). Lancement sur Product Hunt en 2026 selon sa page. Note prudente de 2/5."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/certctl-io/certctl",
+    "product_url": "https://github.com/certctl-io/certctl",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "ACME, EST and SCEP servers with built-in CA (README claim)",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Source available on GitHub (BSL 1.1, not open source by the OSI definition)",
+    "score_tooltip": {
+      "en": "2/5: broad feature claims, but BSL license, likely solo, unaudited and no verified use or release dates.",
+      "fr": "2/5 : fonctions annoncées étendues, mais licence BSL, probablement solo, non audité, sans usage ni dates de versions vérifiés."
+    },
+    "score_earned": {
+      "en": [
+        "Broadest feature claims of the new entrants: ACME, EST, SCEP, discovery, CRL/OCSP",
+        "Free to run (BSL 1.1)",
+        "README maps to SOC 2, PCI-DSS and NIST guidance (documentation only)"
+      ],
+      "fr": [
+        "Fonctions annoncées les plus larges des nouveaux venus : ACME, EST, SCEP, découverte, CRL/OCSP",
+        "Gratuit à exécuter (BSL 1.1)",
+        "Le README fait correspondre SOC 2, PCI-DSS et les lignes directrices NIST (documentation seulement)"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "BSL 1.1: source available, not open source by the OSI definition",
+        "Likely solo maintainer; unaudited",
+        "No independent user feedback; release dates not verified",
+        "Marketing claims such as Venafi-grade not verified"
+      ],
+      "fr": [
+        "BSL 1.1 : code disponible, pas open source selon la définition de l'OSI",
+        "Mainteneur probablement solo; non audité",
+        "Aucun commentaire d'utilisateur indépendant; dates de versions non vérifiées",
+        "Allégations marketing comme Venafi-grade non vérifiées"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Revisit when dated releases, independent feedback and an audit appear"
+      ],
+      "fr": [
+        "Réévaluer quand des versions datées, des commentaires indépendants et un audit apparaissent"
+      ]
+    }
+  },
+  vaultls: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Active, well-liked solo project (1.2k stars, v1.4.1 on 2026-10-26 with the year inferred from GitHub's display rule) that fills the small mTLS client certificate gap, on the watchlist because it is unaudited, solo, has no ACME support and is aimed at home and small scale. Conservative 2/5.",
+      "fr": "Projet solo actif et apprécié (1,2 k étoiles, v1.4.1 le 2026-10-26, année inférée selon la règle d'affichage de GitHub) qui comble le petit créneau des certificats clients mTLS, à surveiller parce qu'il est non audité, solo, sans support ACME et destiné à la maison et aux petites échelles. Note prudente de 2/5."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/7ritn/VaulTLS",
+    "product_url": "https://github.com/7ritn/VaulTLS",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": true,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "mTLS client certificates (used for Vaultwarden and 802.1x per launch post commenters)",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (GPL-3.0)",
+    "score_tooltip": {
+      "en": "2/5: active, liked solo mTLS manager, but unaudited, no ACME and small-scale scope.",
+      "fr": "2/5 : gestionnaire mTLS solo actif et apprécié, mais non audité, sans ACME et à portée de petite échelle."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (GPL-3.0)",
+        "Active releases (v1.4.1, 2026-10-26, year inferred); 1.2k stars",
+        "OIDC login and expiry mail for mTLS client certificates"
+      ],
+      "fr": [
+        "Gratuit et libre (GPL-3.0)",
+        "Versions actives (v1.4.1, 2026-10-26, année inférée); 1,2 k étoiles",
+        "Connexion OIDC et courriel d'expiration pour les certificats clients mTLS"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Solo maintainer and unaudited",
+        "No ACME server",
+        "Home and small scale scope",
+        "Mixed community feedback: one commenter doubted container-based tooling and developer care"
+      ],
+      "fr": [
+        "Mainteneur solo et non audité",
+        "Aucun serveur ACME",
+        "Portée maison et petite échelle",
+        "Commentaires de la communauté partagés : un commentateur doutait des outils en conteneur et du soin du développeur"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Revisit if an audit appears or the project grows beyond a solo maintainer"
+      ],
+      "fr": [
+        "Réévaluer si un audit apparaît ou si le projet dépasse un mainteneur unique"
+      ]
+    }
+  },
+  omnitrust_ilm: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Only open Apache-2.0 enterprise style CLM found (public development since 2021 as CZERTAINLY, 12 listed maintainers, CNCF sandbox application filed 2026-11-28), on the watchlist because activity and adoption are unverified: no release or commit date was read, no GitHub releases are listed, and the main repo has 26 stars. No audit, rename pending trademark approval. Conservative 3/5.",
+      "fr": "Seule plateforme CLM de type entreprise sous Apache-2.0 trouvée (développement public depuis 2021 sous le nom CZERTAINLY, 12 mainteneurs listés, candidature au CNCF sandbox déposée le 2026-11-28), à surveiller parce que l'activité et l'adoption ne sont pas vérifiées : aucune date de version ou de commit lue, aucune version listée sur GitHub et 26 étoiles sur le dépôt principal. Aucun audit, renommage en attente d'approbation de la marque. Note prudente de 3/5."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://omnitrust.com",
+    "product_url": "https://omnitrust.com",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free self-hosted; no infrastructure cost stated in the research",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "none",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "none",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "Not verified",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "Not verified",
+    "hsm_key_custody": "Not verified",
+    "pentest_cadence": "None named (Trivy and CodeQL only)",
+    "bug_bounty": "Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Connector-based (certificates, keys, secrets, signing)",
+    "mfa_methods": "n/a",
+    "vault_item_types": "n/a",
+    "data_export": "Not verified",
+    "hibp_integration": "no",
+    "languages": null,
+    "browser_count": 0,
+    "zero_knowledge_arch": "n/a",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "3/5: open Apache-2.0 enterprise CLM with 12 maintainers; activity, adoption and audit unverified.",
+      "fr": "3/5 : CLM d'entreprise open source Apache-2.0 avec 12 mainteneurs; activité, adoption et audit non vérifiés."
+    },
+    "score_earned": {
+      "en": [
+        "Open source (Apache-2.0) across all 36 in-scope repos",
+        "12 listed maintainers, two outside the company",
+        "Certificates, keys, secrets and signing through connectors"
+      ],
+      "fr": [
+        "Open source (Apache-2.0) pour les 36 dépôts visés",
+        "12 mainteneurs listés, dont deux hors de l'entreprise",
+        "Certificats, clés, secrets et signature via des connecteurs"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Activity within 90 days not confirmed; no GitHub releases listed",
+        "No third party audit (Trivy and CodeQL only)",
+        "Low star count (26); rename pending trademark approval",
+        "Kubernetes-native, heavy to run; adopters not named"
+      ],
+      "fr": [
+        "Activité des 90 derniers jours non confirmée; aucune version listée sur GitHub",
+        "Aucun audit par un tiers (Trivy et CodeQL seulement)",
+        "Peu d'étoiles (26); renommage en attente d'approbation de la marque",
+        "Natif Kubernetes, lourd à exploiter; adopteurs non nommés"
+      ]
+    },
+    "score_watch": {
+      "en": [
+        "Wait for the CNCF decision and a dated 3.0 release"
+      ],
+      "fr": [
+        "Attendre la décision du CNCF et une version 3.0 datée"
+      ]
+    }
+  },
+  crypt_fyi: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Most feature-rich new one-time share entrant (ML-KEM post-quantum, burn after n failed reads, IP/CIDR allow-list, webhooks, files, CLI, Chrome extension) with active releases. Watchlist: pre-1.0 (0.3.0), unaudited, and the ML-KEM scheme is novel and unreviewed. Revisit at 1.0 with an audit.",
+      "fr": "Nouvel entrant le plus riche en fonctions pour le partage à usage unique (ML-KEM post-quantique, destruction après n lectures échouées, liste d'autorisation IP/CIDR, webhooks, fichiers, CLI, extension Chrome) avec des versions fréquentes. À surveiller : pré-1.0 (0.3.0), sans audit, et le schéma ML-KEM est inédit et non révisé. À réévaluer à la 1.0 avec un audit."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://crypt.fyi",
+    "product_url": "https://crypt.fyi",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0); no paid tier found",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "yes (npm CLI)",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": true,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "yes (ML-KEM, novel and unreviewed)",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web, Chrome extension, CLI, npm core package",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "n/a (ephemeral secrets)",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Client-side encryption by design (details Not verified); key delivery to the recipient relies on ordinary channels",
+    "kdf_algorithm": "Not stated",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "3/5: richest new one-time share (ML-KEM, allow-lists, webhooks, CLI) but pre-1.0, unaudited and with an unreviewed post-quantum scheme.",
+      "fr": "3/5 : partage à usage unique le plus riche parmi les nouveaux (ML-KEM, listes d'autorisation, webhooks, CLI), mais pré-1.0, sans audit et avec un schéma post-quantique non révisé."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (Apache-2.0), hosted or self-hosted",
+        "Burn after n failed reads, IP/CIDR allow-list, webhooks and file sharing",
+        "Active releases, CLI and Chrome extension; 145 stars and 457 commits"
+      ],
+      "fr": [
+        "Gratuit et libre (Apache-2.0), hébergé ou auto-hébergé",
+        "Destruction après n lectures échouées, liste d'autorisation IP/CIDR, webhooks et partage de fichiers",
+        "Versions fréquentes, CLI et extension Chrome; 145 étoiles et 457 commits"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 (0.3.0) and no independent security audit",
+        "ML-KEM post-quantum scheme is novel and unreviewed",
+        "Key delivery to the recipient still relies on ordinary channels",
+        "Release year inferred as 2026; SECURITY.md contents not read"
+      ],
+      "fr": [
+        "Pré-1.0 (0.3.0) et aucun audit de sécurité indépendant",
+        "Le schéma post-quantique ML-KEM est inédit et non révisé",
+        "La remise de la clé au destinataire passe encore par des canaux ordinaires",
+        "Année de la version déduite (2026); contenu de SECURITY.md non lu"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  ots_fyi: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Established (repo created 2017-08-03, about 815 stars) and steadily released (v1.24.0 on 2026-11-20, 10+ releases in 2026). Browser-side AES-256 with fragment key, ots-cli with file attach and Redis or in-memory backends. Capped at 3: solo maintainer, no audit, advisory GO-2026-5413 (fixed) and no default expiry.",
+      "fr": "Projet établi (dépôt créé le 2017-08-03, environ 815 étoiles) et publié régulièrement (v1.24.0 le 2026-11-20, plus de 10 versions en 2026). AES-256 côté navigateur avec clé dans le fragment d'URL, ots-cli avec pièces jointes et stockage Redis ou en mémoire. Plafonné à 3 : mainteneur solo, aucun audit, avis GO-2026-5413 (corrigé) et aucune expiration par défaut."
+    },
+    "year_founded": 2017,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/Luzifer/ots",
+    "product_url": "https://ots.fyi",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0 per GitHub metadata); self-host infra cost not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "yes (ots-cli, file attach)",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web, ots-cli",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "n/a (ephemeral secrets)",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Browser-side AES-256, key in the URL fragment so the server never sees it",
+    "kdf_algorithm": "Not stated",
+    "source_availability": "Full source on GitHub (Apache-2.0 per GitHub search metadata)",
+    "score_tooltip": {
+      "en": "3/5: established browser-side AES-256 one-time share with a CLI and steady releases, but solo, unaudited and no default expiry.",
+      "fr": "3/5 : partage à usage unique établi (AES-256 côté navigateur) avec CLI et versions régulières, mais mainteneur solo, sans audit et sans expiration par défaut."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source; browser-side AES-256 with the key in the URL fragment",
+        "ots-cli with file attach, Redis or in-memory backends and i18n",
+        "Established project: about 815 stars, 1,357 commits, 10+ releases in 2026"
+      ],
+      "fr": [
+        "Gratuit et libre; AES-256 côté navigateur avec la clé dans le fragment d'URL",
+        "ots-cli avec pièces jointes, stockage Redis ou en mémoire et i18n",
+        "Projet établi : environ 815 étoiles, 1 357 commits, plus de 10 versions en 2026"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Solo maintainer and no independent security audit",
+        "Advisory GO-2026-5413 (retention bypass, v1.21.4 and earlier, fixed later)",
+        "Secrets do not expire by default",
+        "Smaller feature set than crypt.fyi; no community discussion found"
+      ],
+      "fr": [
+        "Mainteneur solo et aucun audit de sécurité indépendant",
+        "Avis GO-2026-5413 (contournement de la rétention, v1.21.4 et antérieures, corrigé depuis)",
+        "Les secrets n'expirent pas par défaut",
+        "Moins de fonctions que crypt.fyi; aucune discussion communautaire trouvée"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  onetime_io: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Active and well scoped (MIT, file sharing, Docker Compose with arm64, CLI, Chrome extension, password generators), but solo, unaudited, a young 1.0.x line and no independent community signal (the launch post has no comments). Watchlist. Release and launch years are inferred.",
+      "fr": "Actif et bien ciblé (MIT, partage de fichiers, Docker Compose avec arm64, CLI, extension Chrome, générateurs de mots de passe), mais mainteneur solo, sans audit, branche 1.0.x récente et aucun signal communautaire indépendant (la publication de lancement n'a aucun commentaire). À surveiller. Les années de version et de lancement sont déduites."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/shingrus/1time.io",
+    "product_url": "https://1time.io",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (MIT); hosted app pricing not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "yes (@1time/cli 0.7.0 on npm, 2026-09-26)",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "no (vulnerability reports by email to the maintainer, no bounty stated)",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web, CLI, Chrome extension, Docker Compose",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "n/a (ephemeral secrets)",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "End-to-end one-time model (details Not verified)",
+    "kdf_algorithm": "Not stated",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "2/5: well-scoped MIT one-time share with files and a CLI, but solo, unaudited and with almost no independent community signal.",
+      "fr": "2/5 : partage à usage unique MIT bien ciblé avec fichiers et CLI, mais mainteneur solo, sans audit et presque aucun signal communautaire indépendant."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT), with Docker Compose and arm64 images",
+        "File sharing, CLI, Chrome extension and password generators",
+        "Active: v1.0.1 and repo pushes through November"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT), avec Docker Compose et images arm64",
+        "Partage de fichiers, CLI, extension Chrome et générateurs de mots de passe",
+        "Actif : v1.0.1 et mises à jour du dépôt jusqu'en novembre"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Solo maintainer and no independent security audit",
+        "Young 1.0.x release line; 84 stars (114 per search metadata)",
+        "No community feedback (launch post has no comments)",
+        "Release and launch years inferred; vulnerability reports by email only"
+      ],
+      "fr": [
+        "Mainteneur solo et aucun audit de sécurité indépendant",
+        "Branche 1.0.x récente; 84 étoiles (114 selon les métadonnées de recherche)",
+        "Aucun retour communautaire (la publication de lancement n'a aucun commentaire)",
+        "Années de version et de lancement déduites; signalement des failles par courriel seulement"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  hakanai: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Unusually rich access restrictions (IP/CIDR/country/ASN, token auth), Rust with client-side AES-256-GCM, ZIP multi-file and OpenTelemetry, with very active releases (3.1.2 on 2026-11-26). Watchlist: 13 stars, solo, unaudited, and v3 broke old URLs.",
+      "fr": "Restrictions d'accès particulièrement riches (IP/CIDR/pays/ASN, authentification par jeton), Rust avec AES-256-GCM côté client, ZIP multifichier et OpenTelemetry, avec des versions très fréquentes (3.1.2 le 2026-11-26). À surveiller : 13 étoiles, mainteneur solo, sans audit, et la v3 a brisé les anciens liens."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://github.com/czerwonk/hakanai",
+    "product_url": "https://hakanai.link",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0); no paid tier found",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Web",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "n/a (ephemeral secrets)",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "Client-side AES-256-GCM",
+    "kdf_algorithm": "Not stated",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "2/5: strong access limits and client-side AES-256-GCM, but 13 stars, a solo unaudited maintainer and breaking major versions.",
+      "fr": "2/5 : fortes restrictions d'accès et AES-256-GCM côté client, mais 13 étoiles, mainteneur solo sans audit et versions majeures avec ruptures."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (Apache-2.0), client-side AES-256-GCM",
+        "IP, CIDR, country and ASN limits plus token auth",
+        "ZIP multi-file sharing, OpenTelemetry and very active releases"
+      ],
+      "fr": [
+        "Gratuit et libre (Apache-2.0), AES-256-GCM côté client",
+        "Restrictions par IP, CIDR, pays et ASN avec authentification par jeton",
+        "Partage ZIP multifichier, OpenTelemetry et versions très fréquentes"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Solo maintainer and no independent security audit",
+        "Only 13 stars and 0 forks; HN post drew 2 points",
+        "v3 broke old URLs (fast major version churn)",
+        "Few user reports; CLI and API not verified"
+      ],
+      "fr": [
+        "Mainteneur solo et aucun audit de sécurité indépendant",
+        "Seulement 13 étoiles et 0 fork; la publication HN a obtenu 2 points",
+        "La v3 a brisé les anciens liens (changements de version majeure rapides)",
+        "Peu de retours d'utilisateurs; CLI et API non vérifiés"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    }
+  },
+  warpgate: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Fills the open source gap beside Teleport and Boundary: Apache-2.0, single Rust binary, SSH, K8s, MySQL, Postgres, RDP and VNC with session recording and approvals, 8.3k stars. Capped at 3: pre-1.0 (0.29.2), no independent audit, 4 advisories fixed in v0.29.0, small team and weaker enterprise RBAC. Release years inferred.",
+      "fr": "Comble le vide du code source ouvert à côté de Teleport et Boundary : Apache-2.0, binaire Rust unique, SSH, K8s, MySQL, Postgres, RDP et VNC avec enregistrement de sessions et approbations, 8,3 k étoiles. Plafonné à 3 : pré-1.0 (0.29.2), aucun audit indépendant, 4 avis de sécurité corrigés dans la v0.29.0, petite équipe et RBAC d'entreprise plus limité. Années des versions déduites."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://warpgate.null.page/",
+    "product_url": "https://warpgate.null.page/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0); infra cost not stated, single binary",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "yes",
+    "pam_capable": "Yes (open source bastion with recording and approvals)",
+    "apps_compat": "SSH, Kubernetes, MySQL, Postgres, RDP, VNC",
+    "mfa_methods": "Central MFA stated (methods not listed)",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (access tool)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "3/5: only free Apache-2.0 bastion with recording and approvals, but pre-1.0, unaudited, 4 advisories fixed in v0.29.0 and a small team.",
+      "fr": "3/5 : seul bastion Apache-2.0 gratuit avec enregistrement et approbations, mais pré-1.0, sans audit, 4 avis corrigés dans la v0.29.0 et petite équipe."
+    },
+    "score_earned": {
+      "en": [
+        "Free Apache-2.0 with SSH, K8s, MySQL, Postgres, RDP and VNC",
+        "Session recording, approvals and central MFA/SSO",
+        "Single Rust binary, 8.3k stars and fast releases"
+      ],
+      "fr": [
+        "Apache-2.0 gratuit avec SSH, K8s, MySQL, Postgres, RDP et VNC",
+        "Enregistrement de sessions, approbations et MFA/SSO central",
+        "Binaire Rust unique, 8,3 k étoiles et versions rapides"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Pre-1.0 (0.29.2) and no independent security audit",
+        "4 advisories fixed in v0.29.0 (stale sessions, error detail leakage)",
+        "Small team; weaker on enterprise RBAC, certificate auth and ecosystem",
+        "Direct connections not blocked (firewall needed); release years inferred"
+      ],
+      "fr": [
+        "Pré-1.0 (0.29.2) et aucun audit de sécurité indépendant",
+        "4 avis corrigés dans la v0.29.0 (sessions périmées, fuite de détails d'erreur)",
+        "Petite équipe; RBAC d'entreprise, authentification par certificat et écosystème plus limités",
+        "Connexions directes non bloquées (pare-feu requis); années des versions déduites"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open source bastion (Apache-2.0)"
+  },
+  jumpserver: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Most feature-complete and most starred (31.9k) open source PAM, active within 6 weeks (v5.1.1 on 20 Oct 2026, year inferred). Capped at 3: no independent audit found, EE gated features create an open-core split, frequent 2026 hardening fixes, a China-based vendor to review for supply chain policy, a heavy stack and a young v5 major version.",
+      "fr": "PAM libre le plus complet et le plus populaire (31,9 k étoiles), actif depuis moins de 6 semaines (v5.1.1 le 20 oct. 2026, année déduite). Plafonné à 3 : aucun audit indépendant trouvé, fonctions EE qui créent un modèle open-core, nombreux correctifs de durcissement en 2026, fournisseur basé en Chine à évaluer selon votre politique de chaîne d'approvisionnement, pile lourde et version majeure 5 récente."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://www.jumpserver.com/",
+    "product_url": "https://www.jumpserver.com/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Community free (GPL-3.0); some features EE, pricing not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "yes",
+    "pam_capable": "Yes (full PAM with account vaulting)",
+    "apps_compat": "SSH, RDP, Kubernetes, databases, web apps",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (access tool)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Community source on GitHub (GPL-3.0); some features marked EE",
+    "score_tooltip": {
+      "en": "3/5: most complete and most starred open source PAM, but open-core EE gating, no audit found, frequent 2026 hardening fixes and a China-based vendor to vet.",
+      "fr": "3/5 : PAM libre le plus complet et le plus populaire, mais fonctions EE (open-core), aucun audit trouvé, nombreux correctifs de durcissement en 2026 et fournisseur basé en Chine à évaluer."
+    },
+    "score_earned": {
+      "en": [
+        "Free community edition (GPL-3.0), fully self-hosted",
+        "SSH, RDP, K8s, databases, web, session recording and account vaulting",
+        "31.9k stars and releases within 6 weeks, with LTS branches"
+      ],
+      "fr": [
+        "Édition communautaire gratuite (GPL-3.0), entièrement auto-hébergée",
+        "SSH, RDP, K8s, bases de données, web, enregistrement de sessions et coffre de comptes",
+        "31,9 k étoiles et versions dans les 6 dernières semaines, avec branches LTS"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No independent security audit found",
+        "Open-core: some features gated to EE",
+        "Frequent 2026 hardening fixes (token validation, permission checks, login callbacks)",
+        "China-based vendor, heavy stack, thinner English ecosystem; release years inferred"
+      ],
+      "fr": [
+        "Aucun audit de sécurité indépendant trouvé",
+        "Open-core : certaines fonctions réservées à EE",
+        "Nombreux correctifs de durcissement en 2026 (validation de jetons, contrôles de permissions, rappels de connexion)",
+        "Fournisseur basé en Chine, pile lourde, écosystème anglophone plus mince; années des versions déduites"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open-core PAM (GPL-3.0 community / EE)"
+  },
+  infisical_pam: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Credible and well funded, with broad coverage (Postgres, MySQL, MSSQL, MongoDB, SSH, K8s, RDP, cloud roles), recording, approvals and break glass, tied to the secrets platform already in the review. Watchlist: only about 4 months old, no PAM audit, an open-core ee split, and self-hosted PAM licensing is unverified. Platform tags are 0.x.",
+      "fr": "Crédible et bien financé, avec une large couverture (Postgres, MySQL, MSSQL, MongoDB, SSH, K8s, RDP, rôles cloud), enregistrement, approbations et accès d'urgence, lié à la plateforme de secrets déjà au comparatif. À surveiller : seulement environ 4 mois d'existence, aucun audit pour PAM, séparation open-core (répertoires ee) et licence PAM auto-hébergée non vérifiée. Les versions de la plateforme sont en 0.x."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://infisical.com/platform/pam",
+    "product_url": "https://infisical.com/platform/pam",
+    "cost_5u": null,
+    "cost_30u": null,
+    "cost_infra_5u": null,
+    "cost_infra_30u": null,
+    "cost_note": "Pricing not stated; self-hosted PAM licensing unverified (MIT core, ee directories need a license)",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "yes (stated)",
+    "pam_capable": "Yes (new PAM module)",
+    "apps_compat": "Postgres, MySQL, MSSQL, MongoDB, SSH, Kubernetes, RDP, cloud roles",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (access tool)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "MIT core repo; ee directories need an Infisical license",
+    "score_tooltip": {
+      "en": "2/5: broad, well-funded PAM module with recording and approvals, but only 4 months old, no audit, open-core ee gating and unverified self-hosted licensing.",
+      "fr": "2/5 : module PAM large et bien financé avec enregistrement et approbations, mais 4 mois d'existence, aucun audit, séparation open-core ee et licence auto-hébergée non vérifiée."
+    },
+    "score_earned": {
+      "en": [
+        "Broad coverage: databases, SSH, K8s, RDP and cloud roles",
+        "Session recording, approvals and break glass",
+        "Integrates with the Infisical secrets platform; 30.6k stars on the parent repo"
+      ],
+      "fr": [
+        "Large couverture : bases de données, SSH, K8s, RDP et rôles cloud",
+        "Enregistrement de sessions, approbations et accès d'urgence",
+        "S'intègre à la plateforme de secrets Infisical; 30,6 k étoiles sur le dépôt parent"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "New product, about 4 months old; HN post drew 4 points and 0 comments",
+        "No audit found for PAM",
+        "Unclear whether self-hosted free tier includes PAM; ee license gating",
+        "Pricing not stated; platform release year inferred"
+      ],
+      "fr": [
+        "Nouveau produit, environ 4 mois; la publication HN a obtenu 4 points et 0 commentaire",
+        "Aucun audit trouvé pour PAM",
+        "Inclusion de PAM dans le palier gratuit auto-hébergé incertaine; licence ee requise",
+        "Prix non indiqué; année de la version de la plateforme déduite"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open-core PAM module (MIT core / ee)"
+  },
+  pomerium: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Good identity-aware ZTNA proxy (Apache-2.0 Core, 5.0k stars) with per-request policy for web and TCP apps. Watchlist: it is adjacent to this layer rather than a PAM (no session recording or native SSH brokering claimed, vendor self-reported), still 0.x after years, with no audit found. Release year inferred.",
+      "fr": "Bon proxy ZTNA sensible à l'identité (Core Apache-2.0, 5,0 k étoiles) avec politique par requête pour les applications web et TCP. À surveiller : il est adjacent à cette couche plutôt qu'un PAM (aucun enregistrement de sessions ni courtage SSH natif annoncé, selon le fournisseur), toujours en 0.x après des années, sans audit trouvé. Année de la version déduite."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://www.pomerium.com/",
+    "product_url": "https://www.pomerium.com/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Core free (Apache-2.0); Zero and Enterprise pricing not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "no",
+    "session_recording": "no (vendor self-reported)",
+    "pam_capable": "partial (ZTNA proxy, not full PAM)",
+    "apps_compat": "Web and TCP apps",
+    "mfa_methods": "Via identity provider (details not verified)",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (access tool)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Core on GitHub (Apache-2.0); Zero and Enterprise are paid editions",
+    "score_tooltip": {
+      "en": "3/5: solid identity-aware proxy for web and TCP apps, but not a PAM (no session recording), still 0.x and unaudited.",
+      "fr": "3/5 : proxy sensible à l'identité solide pour applications web et TCP, mais pas un PAM (aucun enregistrement de sessions), toujours 0.x et sans audit."
+    },
+    "score_earned": {
+      "en": [
+        "Free Core under Apache-2.0 with 5.0k stars",
+        "Per-request policy for web apps plus TCP tunneling and audit logs (vendor-stated)",
+        "Active releases under a company maintainer"
+      ],
+      "fr": [
+        "Core gratuit sous Apache-2.0 avec 5,0 k étoiles",
+        "Politique par requête pour applications web, tunnels TCP et journaux d'audit (selon le fournisseur)",
+        "Versions fréquentes sous un éditeur commercial"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "No session recording or native SSH brokering claimed, so not a full PAM",
+        "Still 0.x after years; v0.33.2 never published after a failed build",
+        "No independent audit; only vendor comparison pages found",
+        "Zero and Enterprise are paid; release year inferred"
+      ],
+      "fr": [
+        "Aucun enregistrement de sessions ni courtage SSH natif annoncé : pas un PAM complet",
+        "Toujours 0.x après des années; v0.33.2 jamais publiée après un échec de compilation",
+        "Aucun audit indépendant; seules des pages comparatives du fournisseur trouvées",
+        "Zero et Enterprise sont payants; année de la version déduite"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open-core identity-aware proxy (Apache-2.0 Core / paid Zero and Enterprise)"
+  },
+  hoop_dev: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Interesting MIT access gateway with data masking, session recording and review approvals, similar in scope to StrongDM. Watchlist: small adoption (831 stars), release activity could not be confirmed within 90 days, repositioning toward AI agent guardrails and no audit found.",
+      "fr": "Passerelle d'accès MIT intéressante avec masquage de données, enregistrement de sessions et approbations, de portée semblable à StrongDM. À surveiller : faible adoption (831 étoiles), activité de publication non confirmée sur 90 jours, repositionnement vers les garde-fous d'agents IA et aucun audit trouvé."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://hoop.dev/",
+    "product_url": "https://hoop.dev/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (MIT); hosted pricing not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "Not verified",
+    "session_recording": "yes (stated)",
+    "pam_capable": "Yes (protocol-aware gateway with approvals)",
+    "apps_compat": "Protocol-aware gateway (protocol list not verified)",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (access tool)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (MIT)",
+    "score_tooltip": {
+      "en": "2/5: MIT gateway with masking, recording and approvals, but small adoption, unconfirmed recent releases and no audit.",
+      "fr": "2/5 : passerelle MIT avec masquage, enregistrement et approbations, mais faible adoption, versions récentes non confirmées et aucun audit."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (MIT)",
+        "Data masking, session recording and review approvals",
+        "Protocol-aware gateway comparable in scope to StrongDM"
+      ],
+      "fr": [
+        "Gratuit et libre (MIT)",
+        "Masquage de données, enregistrement de sessions et approbations",
+        "Passerelle sensible aux protocoles, de portée comparable à StrongDM"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Release activity within 90 days could not be verified",
+        "Small adoption: 831 stars, 67 forks, 2024 HN launch only",
+        "Repositioned toward AI agent guardrails",
+        "No independent security audit found"
+      ],
+      "fr": [
+        "Activité de publication sur 90 jours non vérifiée",
+        "Faible adoption : 831 étoiles, 67 forks, lancement HN de 2024 seulement",
+        "Repositionné vers les garde-fous d'agents IA",
+        "Aucun audit de sécurité indépendant trouvé"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open source access gateway (MIT)"
+  },
+  evolveum_midpoint: {
+    "editor_score": 4,
+    "editor_reasoning": {
+      "en": "Only credible, actively released open source IGA with certification campaigns, role mining and lifecycle, plus a published third-party pentest (Radically Open Security, 2024-05-21: 3 High, 7 Elevated, 8 Low). Held at 4: recent own advisories (#27 Critical privilege escalation via audit log, #29 Groovy not disabled by default in 4.11.0 containers), Groovy as an RCE-prone core feature, gated features, a heavy footprint and narrower connectors than commercial suites.",
+      "fr": "Seul IGA libre crédible et publié activement, avec campagnes de certification, exploration de rôles et gestion du cycle de vie, plus un test d'intrusion tiers publié (Radically Open Security, 2024-05-21 : 3 critiques, 7 élevées, 8 faibles). Maintenu à 4 : avis récents (#27 élévation de privilèges critique via le journal d'audit, #29 Groovy non désactivé par défaut dans les conteneurs 4.11.0), Groovy comme fonction centrale à risque d'exécution de code, fonctions réservées aux abonnés, empreinte lourde et connecteurs moins nombreux que les suites commerciales."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://evolveum.com/midpoint/",
+    "product_url": "https://evolveum.com/midpoint/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free software (EUPL-1.2); subscription pricing not stated; 4GB+ RAM in production",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "Third-party white-box pentest published 2024-05-21 (Radically Open Security, NGI Zero Review funded); EU FOSSA2 bug bounty in 2019",
+    "bug_bounty": "EU FOSSA2 bug bounty (2019, per Evolveum post title); ongoing program Not verified",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Connector-based provisioning (breadth narrower than commercial suites)",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (IGA)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (EUPL-1.2); some features gated to subscribers",
+    "score_tooltip": {
+      "en": "4/5: only credible open source IGA with certification campaigns, role mining and a third-party pentest; held back by recent advisories, Groovy risk, gated features and a heavy footprint.",
+      "fr": "4/5 : seul IGA libre crédible avec campagnes de certification, exploration de rôles et test d'intrusion tiers; limité par des avis récents, le risque Groovy, des fonctions réservées et une empreinte lourde."
+    },
+    "score_earned": {
+      "en": [
+        "Certification campaigns, role mining and lifecycle management",
+        "Published third-party pentest (Radically Open Security, 2024) and EU bug bounty history",
+        "Active releases (4.11.1), 4.8 LTS to 2028-10-17 and 534 GitHub stars"
+      ],
+      "fr": [
+        "Campagnes de certification, exploration de rôles et gestion du cycle de vie",
+        "Test d'intrusion tiers publié (Radically Open Security, 2024) et historique de prime aux bogues de l'UE",
+        "Versions actives (4.11.1), LTS 4.8 jusqu'au 2028-10-17 et 534 étoiles GitHub"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Own advisories: #27 Critical privilege escalation via audit log, #29 Groovy enabled by default in 4.11.0 containers, #28 plaintext password hints",
+        "Groovy expressions are RCE-prone and need restricted access; some pentest items were still open at publication",
+        "Some features and the full pentest report gated to subscribers",
+        "Heavy footprint (4GB+ RAM), steep learning curve and narrower connectors than commercial suites"
+      ],
+      "fr": [
+        "Avis propres : #27 élévation de privilèges critique via le journal d'audit, #29 Groovy activé par défaut dans les conteneurs 4.11.0, #28 indices de mots de passe en clair",
+        "Les expressions Groovy présentent un risque d'exécution de code et exigent un accès restreint; certains points du test étaient encore ouverts à la publication",
+        "Certaines fonctions et le rapport complet du test réservés aux abonnés",
+        "Empreinte lourde (4 Go de RAM et plus), courbe d'apprentissage abrupte et connecteurs moins nombreux que les suites commerciales"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open source IGA (EUPL-1.2, commercial subscriptions)"
+  },
+  apache_syncope: {
+    "editor_score": 3,
+    "editor_reasoning": {
+      "en": "Active ASF project (Apache-2.0, 9,569 commits) with strong provisioning and joiner-mover-leaver. Capped at 3: three CVE batches in 2026 (Groovy sandbox RCE, BPMN JUEL RCE, JWT auth bypass, SQLi in audit search, with an incomplete fix noted) and no certification campaigns or role mining, so governance is weaker than midPoint and commercial suites.",
+      "fr": "Projet actif de l'ASF (Apache-2.0, 9 569 commits) avec un solide provisionnement et gestion des arrivées, mouvements et départs. Plafonné à 3 : trois lots de CVE en 2026 (RCE du bac à sable Groovy, RCE JUEL de BPMN, contournement d'authentification JWT, injection SQL dans la recherche d'audit, avec un correctif incomplet signalé) et aucune campagne de certification ni exploration de rôles, donc gouvernance plus faible que midPoint et les suites commerciales."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://syncope.apache.org/",
+    "product_url": "https://syncope.apache.org/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0); commercial support not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "Provisioning and sync connectors (list not verified)",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (IGA)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "3/5: active ASF provisioning and lifecycle project, but three CVE batches in 2026 and no certification campaigns cap it below midPoint.",
+      "fr": "3/5 : projet de provisionnement de l'ASF actif, mais trois lots de CVE en 2026 et aucune campagne de certification le placent sous midPoint."
+    },
+    "score_earned": {
+      "en": [
+        "Free Apache-2.0 ASF project with 9,569 commits and 342 stars",
+        "Strong provisioning, sync and joiner-mover-leaver",
+        "Active patching: 4.1.4 and 4.0.9 on 2026-11-02"
+      ],
+      "fr": [
+        "Projet ASF gratuit sous Apache-2.0, 9 569 commits et 342 étoiles",
+        "Solide provisionnement, synchronisation et gestion des arrivées, mouvements et départs",
+        "Correctifs actifs : 4.1.4 et 4.0.9 le 2026-11-02"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Three CVE batches in 2026 (Groovy sandbox RCE, BPMN JUEL RCE, JWT auth bypass, audit-search SQLi)",
+        "Incomplete fix noted for an earlier SQLi",
+        "No certification campaigns or role mining, so weak for access reviews",
+        "No independent audit found; governance lighter than midPoint"
+      ],
+      "fr": [
+        "Trois lots de CVE en 2026 (RCE du bac à sable Groovy, RCE JUEL de BPMN, contournement JWT, injection SQL dans la recherche d'audit)",
+        "Correctif incomplet signalé pour une injection SQL antérieure",
+        "Aucune campagne de certification ni exploration de rôles : faible pour les revues d'accès",
+        "Aucun audit indépendant trouvé; gouvernance plus légère que midPoint"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open source provisioning and lifecycle (Apache-2.0, ASF)"
+  },
+  soffid_iam: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Plausible open-core converged IGA, access management and PAM suite (company founded 2010, Barcelona), but activity, license and audit status could not be verified because the GitHub page was blocked, and the community is small outside Spain and Latin America. Watchlist: confirm license and release cadence.",
+      "fr": "Suite IAM open-core convergée plausible (IGA, gestion des accès et PAM; entreprise fondée en 2010, Barcelone), mais l'activité, la licence et l'état d'audit n'ont pas pu être vérifiés car la page GitHub était bloquée, et la communauté est petite hors de l'Espagne et de l'Amérique latine. À surveiller : confirmer la licence et la cadence de publication."
+    },
+    "year_founded": 2010,
+    "g2_rating": "n/a",
+    "vendor_url": "https://www.soffid.com/",
+    "product_url": "https://www.soffid.com/",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Open-core; commercial subscription pricing not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "Bundled PAM per a third party (not verified)",
+    "apps_compat": "Converged IGA, access management and SSO bundle (details not verified)",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (IGA)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Open source core (specific license not found); enterprise options",
+    "score_tooltip": {
+      "en": "2/5: plausible open-core converged IAM bundle, but license, release activity and audit status are unverified and the community is small.",
+      "fr": "2/5 : suite IAM open-core convergée plausible, mais licence, activité de publication et état d'audit non vérifiés et petite communauté."
+    },
+    "score_earned": {
+      "en": [
+        "Converged IGA, access management and PAM bundle",
+        "Open source core plus commercial subscription option",
+        "Established company (founded 2010) serving SMB and public sector"
+      ],
+      "fr": [
+        "Suite convergée IGA, gestion des accès et PAM",
+        "Noyau libre avec option d'abonnement commercial",
+        "Entreprise établie (fondée en 2010) au service des PME et du secteur public"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "License and release cadence unverified (GitHub page blocked)",
+        "No independent security audit found",
+        "Small community outside Spain and Latin America; traction not found",
+        "Open-core: enterprise options gated"
+      ],
+      "fr": [
+        "Licence et cadence de publication non vérifiées (page GitHub bloquée)",
+        "Aucun audit de sécurité indépendant trouvé",
+        "Petite communauté hors de l'Espagne et de l'Amérique latine; popularité non trouvée",
+        "Open-core : options entreprise réservées"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open-core converged IAM"
+  },
+  opena2a_aim: {
+    "editor_score": 2,
+    "editor_reasoning": {
+      "en": "Active (repo pushed 2026-10-26, 1,645 commits) and Apache-2.0, but unaudited, tiny (70 stars) and pre-1.0 or unversioned. Scope is AI agent and non-human identity lifecycle (ownership attestation, retirement), not human joiner-mover-leaver or certification, so it complements rather than replaces an IGA. Watchlist.",
+      "fr": "Actif (dépôt mis à jour le 2026-10-26, 1 645 commits) et Apache-2.0, mais sans audit, petit (70 étoiles) et pré-1.0 ou sans version. Sa portée est le cycle de vie des identités d'agents IA et non humaines (attestation de propriété, retrait), et non la gestion des arrivées, mouvements et départs ni la certification des humains : il complète un IGA sans le remplacer. À surveiller."
+    },
+    "year_founded": null,
+    "g2_rating": "n/a",
+    "vendor_url": "https://opena2a.org/nhi",
+    "product_url": "https://opena2a.org/nhi",
+    "cost_5u": 0,
+    "cost_30u": 0,
+    "cost_infra_5u": 0,
+    "cost_infra_30u": 0,
+    "cost_note": "Free (Apache-2.0); free hosted AIM Cloud plan; paid plans not stated",
+    "mobile_ios": false,
+    "mobile_android": false,
+    "mobile_bio": "n/a",
+    "cli_tool": "Not verified",
+    "public_api": "Not verified",
+    "audit_log_retention": "Not stated",
+    "travel_mode": false,
+    "free_families_perk": "n/a",
+    "emergency_access": false,
+    "offline_access": false,
+    "siem_integration": false,
+    "ad_direct": false,
+    "webhooks": false,
+    "watchtower": false,
+    "oidc": false,
+    "cm_encryption": false,
+    "org_collections": "n/a",
+    "guest_accounts": 0,
+    "dark_web_monitoring": "no",
+    "ad_policy_enforcement": "n/a",
+    "itsm_integration": "Not verified",
+    "compliance_count": 0,
+    "reviews_count": 0,
+    "post_quantum_ready": "no",
+    "hsm_key_custody": "software",
+    "pentest_cadence": "None named",
+    "bug_bounty": "Not stated",
+    "dynamic_secrets": "n/a",
+    "session_recording": "no",
+    "pam_capable": "no",
+    "apps_compat": "AI agents and non-human identities (not human IGA)",
+    "mfa_methods": "Not stated",
+    "vault_item_types": "n/a",
+    "data_export": "Not stated",
+    "hibp_integration": "n/a",
+    "languages": null,
+    "browser_count": null,
+    "zero_knowledge_arch": "n/a (identity governance for agents)",
+    "kdf_algorithm": "n/a",
+    "source_availability": "Full source on GitHub (Apache-2.0)",
+    "score_tooltip": {
+      "en": "2/5: active Apache-2.0 agent identity project, but it covers AI agent identities, not human IGA, and is unaudited, tiny and unversioned.",
+      "fr": "2/5 : projet d'identité d'agents sous Apache-2.0, actif, mais il couvre les identités d'agents IA et non l'IGA humain, et il est sans audit, petit et sans version."
+    },
+    "score_earned": {
+      "en": [
+        "Free and open source (Apache-2.0) with a free hosted plan",
+        "Ownership attestation and retirement for AI agent identities",
+        "Active repo: 1,645 commits, pushed 2026-10-26"
+      ],
+      "fr": [
+        "Gratuit et libre (Apache-2.0) avec un forfait hébergé gratuit",
+        "Attestation de propriété et retrait pour les identités d'agents IA",
+        "Dépôt actif : 1 645 commits, mis à jour le 2026-10-26"
+      ]
+    },
+    "score_missing": {
+      "en": [
+        "Covers AI agent and NHI identities only: no human joiner-mover-leaver or certification",
+        "Pre-1.0 or unversioned; 70 stars",
+        "No independent security audit found",
+        "No community feedback found; only vendor page and GitHub"
+      ],
+      "fr": [
+        "Couvre seulement les identités d'agents IA et non humaines : aucune gestion des arrivées, mouvements et départs ni certification des humains",
+        "Pré-1.0 ou sans version; 70 étoiles",
+        "Aucun audit de sécurité indépendant trouvé",
+        "Aucun retour communautaire trouvé; seulement la page du fournisseur et GitHub"
+      ]
+    },
+    "score_watch": {
+      "en": [],
+      "fr": []
+    },
+    "idp_type": "Open source agent identity management (Apache-2.0)"
+  },
   nordpass_enterprise: {
     editor_score: 3,
     editor_reasoning: {
@@ -4585,18 +8271,18 @@ const STACKS = [
     id: "stack_bootstrap",
     name: "Bootstrap · Maximum Free / Homelab",
     tier: "Personal + ≤30 users",
-    cost_5u: 1551, cost_30u: 12568,
-    cost_basis: "Computed Nov 2026 at 1 USD = 1.4247 CAD: sum of the 5-user and 30-user annual list prices of the picks that publish one, plus the self-host infrastructure estimate. Not included (quote-only or no public price): FusionAuth.",
-    description: "Mostly open-source stack runnable on a homelab; the OSS picks cost nothing in licences, while the Specops, Okta Identity Governance and Teleport Cloud picks are paid (see cost basis). Operational discipline is the price. Covers all 9 layers, perfect for learning the full stack hands-on.",
+    cost_5u: 420, cost_30u: 480,
+    cost_basis: "Computed Nov 2026 at 1 USD = 1.4247 CAD: sum of the 5-user and 30-user annual list prices of the picks that publish one, plus the self-host infrastructure estimate (60 CAD per self-hosted service per year, an editor estimate). All picks are open source or source-available with no licence fee. Not included (quote-only or no public price): FusionAuth.",
+    description: "Open-source stack runnable on a homelab. No licence fees; operational discipline is the price. Warpgate is 0.x and unaudited, LDAP Tool Box and midPoint have recent security advisories, so patch discipline matters more here than in the paid stacks.",
     picks: [
       "vaultwarden",                 // L1 PWM
       "infisical_sh",                // L2 Secrets
       "authentik",                   // L3 IdP
-      "specops_ureset",              // L4 SSPR (free for OSS use cases, closest fit)
+      "ltb_ssp",                     // L4 SSPR (LDAP Tool Box Self Service Password, GPL-3.0)
       "privatebin",                  // L5 One-time share
       "smallstep_ca_oss",            // L6 CLM (step-ca OSS)
-      "teleport",                    // L7 PAM (Teleport CE)
-      "okta_identity_governance",    // L8 IGA (placeholder, no pure-OSS IGA in scope)
+      "warpgate",                    // L7 bastion (Apache-2.0, 0.x, unaudited)
+      "evolveum_midpoint",           // L8 IGA (open source, 2024 pentest)
       "fusionauth",                  // L9 CIAM (source-available, free self-host)
     ],
   },

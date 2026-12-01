@@ -23,7 +23,7 @@
     "tiers_label": "tailles d'organisation",
     "law25_label": "conforme à la Loi 25",
     "freshness_label": "Novembre 2026",
-    "table_subtitle": "167 produits sur 9 couches : filtrer, épingler, développer"
+    "table_subtitle": "207 produits sur 9 couches : filtrer, épingler, développer"
   },
   "banner": {
     "open_source_prefix": "Code source ouvert",
@@ -37,7 +37,7 @@
     "shortlist": "Sélection de l'architecte",
     "shortlist_subtitle": "Meilleurs choix par couche pour les scénarios courants",
     "table": "Tableau de comparaison complet",
-    "table_subtitle": "167 produits répartis sur 9 couches, filtrer, épingler, déployer",
+    "table_subtitle": "207 produits répartis sur 9 couches, filtrer, épingler, déployer",
     "compare": "Comparer les produits épinglés",
     "deepdives": "Analyses approfondies",
     "methodology": "Méthodologie",

@@ -3052,5 +3052,1110 @@ const REFERENCES = {
 "url": "https://www.descope.com/",
 "date": "2026-12-01"
 }
+],
+"teampass": [
+{
+"label": "TeamPass website",
+"url": "https://teampass.net",
+"date": "2026-12-01"
+},
+{
+"label": "TeamPass GitHub repository",
+"url": "https://github.com/nilsteampassnet/TeamPass",
+"date": "2026-12-01"
+},
+{
+"label": "TeamPass releases and security advisories (RCE, role escalation)",
+"url": "https://github.com/nilsteampassnet/TeamPass/releases",
+"date": "2026-12-01"
+},
+{
+"label": "INCIBE-CERT notice on TeamPass vulnerabilities (CVE-2026-3106, CVE-2026-3107)",
+"url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-teampass",
+"date": "2026-12-01"
+}
+],
+"passwork": [
+{
+"label": "Passwork website",
+"url": "https://passwork.pro",
+"date": "2026-12-01"
+},
+{
+"label": "Passwork 7.5 release post",
+"url": "https://passwork.pro/blog/passwork-7-5/",
+"date": "2026-12-01"
+},
+{
+"label": "Passwork blog (Oct 2026 product update on PHP CVEs)",
+"url": "https://passwork.pro/blog/",
+"date": "2026-12-01"
+},
+{
+"label": "Help Net Security review of Passwork 7.0 (snippet only)",
+"url": "https://www.helpnetsecurity.com/2025/07/17/review-passwork-7-0-password-manager-for-business/",
+"date": "2026-12-01"
+},
+{
+"label": "Capterra reviews listing (content not read)",
+"url": "https://www.capterra.com/p/151018/Passwork/reviews/",
+"date": "2026-12-01"
+}
+],
+"sesame": [
+{
+"label": "Sesame website",
+"url": "https://usesesame.app/",
+"date": "2026-12-01"
+},
+{
+"label": "usesesame GitHub organization",
+"url": "https://github.com/usesesame",
+"date": "2026-12-01"
+},
+{
+"label": "sesame-desktop repository",
+"url": "https://github.com/usesesame/sesame-desktop",
+"date": "2026-12-01"
+},
+{
+"label": "Show HN discussion (skeptical readers, dependency and licence concerns)",
+"url": "https://news.ycombinator.com/item?id=49483038",
+"date": "2026-12-01"
+}
+],
+"keeforge": [
+{
+"label": "KeeForge GitHub repository",
+"url": "https://github.com/KeeForge/KeeForge",
+"date": "2026-12-01"
+},
+{
+"label": "KeeForge releases",
+"url": "https://github.com/KeeForge/KeeForge/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Alternate KeeForge repository seen in a search snippet",
+"url": "https://github.com/crazytan/KeeForge",
+"date": "2026-12-01"
+}
+],
+"phase": [
+{
+"label": "Phase website",
+"url": "https://phase.dev",
+"date": "2026-12-01"
+},
+{
+"label": "Phase console repository",
+"url": "https://github.com/phasehq/console",
+"date": "2026-12-01"
+},
+{
+"label": "Phase security documentation (SOC 2 Type II, pentest)",
+"url": "https://docs.phase.dev/security",
+"date": "2026-12-01"
+},
+{
+"label": "Phase changelog",
+"url": "https://phase.dev/changelog/",
+"date": "2026-12-01"
+},
+{
+"label": "HN search of Phase blog posts (sentiment signal)",
+"url": "https://hn.algolia.com/api/v1/search?query=phase.dev%20secrets&tags=story",
+"date": "2026-12-01"
+}
+],
+"external_secrets_operator": [
+{
+"label": "External Secrets Operator website",
+"url": "https://external-secrets.io",
+"date": "2026-12-01"
+},
+{
+"label": "External Secrets Operator repository",
+"url": "https://github.com/external-secrets/external-secrets",
+"date": "2026-12-01"
+},
+{
+"label": "ESO SECURITY.md",
+"url": "https://github.com/external-secrets/external-secrets/blob/main/SECURITY.md",
+"date": "2026-12-01"
+},
+{
+"label": "CNCF TAG Security self assessment of ESO",
+"url": "https://tag-security.cncf.io/community/assessments/projects/external-secrets/self-assessment/",
+"date": "2026-12-01"
+},
+{
+"label": "CVE-2026-22822 entry (SentinelOne, page flagged as AI generated with conflicting dates)",
+"url": "https://www.sentinelone.com/vulnerability-database/cve-2026-22822/",
+"date": "2026-12-01"
+},
+{
+"label": "Red Hat introduction to ESO for OpenShift",
+"url": "https://developers.redhat.com/articles/2025/11/11/introducing-external-secrets-operator-openshift",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison article: Sealed Secrets, ESO and Vault (search snippet)",
+"url": "https://jorijn.com/en/knowledge-base/kubernetes/security/secrets-management-sealed-secrets-eso-vault/",
+"date": "2026-12-01"
+}
+],
+"varlock": [
+{
+"label": "Varlock website",
+"url": "https://varlock.dev",
+"date": "2026-12-01"
+},
+{
+"label": "Varlock repository",
+"url": "https://github.com/dmno-dev/varlock",
+"date": "2026-12-01"
+},
+{
+"label": "HN launch discussion (fans and critics)",
+"url": "https://hn.algolia.com/api/v1/items/44519596",
+"date": "2026-12-01"
+}
+],
+"secretspec": [
+{
+"label": "SecretSpec website",
+"url": "https://secretspec.dev",
+"date": "2026-12-01"
+},
+{
+"label": "SecretSpec repository",
+"url": "https://github.com/cachix/secretspec",
+"date": "2026-12-01"
+},
+{
+"label": "HN announcement discussion (supporters and critics)",
+"url": "https://hn.algolia.com/api/v1/items/44636691",
+"date": "2026-12-01"
+}
+],
+"kloak": [
+{
+"label": "Kloak website",
+"url": "https://getkloak.io",
+"date": "2026-12-01"
+},
+{
+"label": "Kloak repository",
+"url": "https://github.com/spinningfactory/kloak",
+"date": "2026-12-01"
+},
+{
+"label": "Show HN discussion (design praise and threat model questions)",
+"url": "https://hn.algolia.com/api/v1/items/47903690",
+"date": "2026-12-01"
+}
+],
+"pocket_id": [
+{
+"label": "Product site",
+"url": "https://pocket-id.org",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (BSD-2-Clause)",
+"url": "https://github.com/pocket-id/pocket-id",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (v2.19.0 and v2.19.1 security notes)",
+"url": "https://github.com/pocket-id/pocket-id/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Documentation",
+"url": "https://pocket-id.org/docs",
+"date": "2026-12-01"
+},
+{
+"label": "Reviewer write-up (Oct 2026, simple setup, proxy needed for non-OIDC apps)",
+"url": "https://www.virtualizationhowto.com/2026/10/i-tried-pocket-id-to-simplify-home-lab-logins-heres-what-i-found/",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search (low traction, 1 to 3 points)",
+"url": "https://hn.algolia.com/api/v1/search?query=pocket-id&tags=story",
+"date": "2026-12-01"
+},
+{
+"label": "r/selfhosted thread via Reddit mirror (go-to simple OIDC provider)",
+"url": "https://libreddit.winscloud.net/r/selfhosted/comments/1nobqgl/plain_simple_and_not_overkill_oidc_provider_for",
+"date": "2026-12-01"
+}
+],
+"kanidm": [
+{
+"label": "Documentation and product site",
+"url": "https://kanidm.github.io/kanidm/stable/",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (MPL-2.0)",
+"url": "https://github.com/kanidm/kanidm",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (v1.12.0)",
+"url": "https://github.com/kanidm/kanidm/releases",
+"date": "2026-12-01"
+},
+{
+"label": "CVE-2026-46689 (SCIM filter stack exhaustion)",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46689",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison guide: Dex vs Kanidm vs Rauthy (Apr 2026)",
+"url": "https://www.pistack.xyz/posts/2026-04-25-dex-vs-kanidm-vs-rauthy-self-hosted-oidc-sso-guide-2026/",
+"date": "2026-12-01"
+},
+{
+"label": "r/selfhosted thread via Reddit mirror (feature-rich, weaker docs)",
+"url": "https://libreddit.winscloud.net/r/selfhosted/comments/1nobqgl/plain_simple_and_not_overkill_oidc_provider_for",
+"date": "2026-12-01"
+}
+],
+"rauthy": [
+{
+"label": "Documentation and product site",
+"url": "https://sebadob.github.io/rauthy/",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (Apache-2.0)",
+"url": "https://github.com/sebadob/rauthy",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (v0.37.1)",
+"url": "https://github.com/sebadob/rauthy/releases",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub discussion (only Reddit-adjacent source found)",
+"url": "https://github.com/sebadob/rauthy/discussions/145",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison guide: Dex vs Kanidm vs Rauthy (Apr 2026)",
+"url": "https://www.pistack.xyz/posts/2026-04-25-dex-vs-kanidm-vs-rauthy-self-hosted-oidc-sso-guide-2026/",
+"date": "2026-12-01"
+}
+],
+"zitadel": [
+{
+"label": "Vendor site",
+"url": "https://zitadel.com",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (AGPL-3.0)",
+"url": "https://github.com/zitadel/zitadel",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (L3 research)",
+"url": "https://github.com/zitadel/zitadel/releases",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases API (v4.20.7, L9 research)",
+"url": "https://api.github.com/repos/zitadel/zitadel/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor help page: regular penetration testing",
+"url": "https://help.zitadel.com/do-you-do-regular-penetration-testing",
+"date": "2026-12-01"
+},
+{
+"label": "Trade press: ten CVE auth bypass cluster (single secondary source)",
+"url": "https://forkast.news/zitadels-10-cve-authentication-bypass-cluster-exposes-the-self-hosted-idp-trust-gap/",
+"date": "2026-12-01"
+},
+{
+"label": "r/selfhosted thread via Reddit mirror (listed among heavier options)",
+"url": "https://libreddit.winscloud.net/r/selfhosted/comments/1nobqgl/plain_simple_and_not_overkill_oidc_provider_for",
+"date": "2026-12-01"
+},
+{
+"label": "2025 Hacker News thread (breaking API changes, cluttered B2C mode)",
+"url": "https://hn.algolia.com/api/v1/items/45235550",
+"date": "2026-12-01"
+},
+{
+"label": "Medium post on brittle self-hosting (title only seen, could not be fetched)",
+"url": "https://medium.com/@nirajkvinit/brittle-zitadel-why-self-hosting-feels-brittle-and-what-to-do-next-70566cfc43a1",
+"date": "2026-12-01"
+}
+],
+"voidauth": [
+{
+"label": "Source repository and site (AGPL-3.0)",
+"url": "https://github.com/voidauth/voidauth",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (v1.17.1)",
+"url": "https://github.com/voidauth/voidauth/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Lemmy release post (community interest)",
+"url": "https://scribe.disroot.org/post/4178897",
+"date": "2026-12-01"
+},
+{
+"label": "OpenAlternative directory listing",
+"url": "https://openalternative.co/voidauth",
+"date": "2026-12-01"
+}
+],
+"better_auth": [
+{
+"label": "Product site",
+"url": "https://better-auth.com",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (MIT)",
+"url": "https://github.com/better-auth/better-auth",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases API",
+"url": "https://api.github.com/repos/better-auth/better-auth/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Security release advisory, 2026-11-03",
+"url": "https://better-auth.com/blog/security-release-2026-11-03",
+"date": "2026-12-01"
+},
+{
+"label": "Announcement: Better Auth joins Vercel",
+"url": "https://better-auth.com/blog/better-auth-joins-vercel",
+"date": "2026-12-01"
+},
+{
+"label": "Release post: version 1.4",
+"url": "https://better-auth.com/blog/1-4",
+"date": "2026-12-01"
+},
+{
+"label": "Strix write-up: Expo signing oracle",
+"url": "https://www.strix.ai/blog/better-auth-expo-signing-oracle",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search: Better Auth",
+"url": "https://hn.algolia.com/api/v1/search?query=better%20auth",
+"date": "2026-12-01"
+},
+{
+"label": "HN thread on val.town migration (sentiment)",
+"url": "https://hn.algolia.com/api/v1/items/48038827",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison article: self-hosted Node.js auth in 2026",
+"url": "https://dev.to/noorix1/self-hosted-nodejs-authentication-in-2026-9ao",
+"date": "2026-12-01"
+}
+],
+"logto": [
+{
+"label": "Product site",
+"url": "https://logto.io",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (MPL-2.0)",
+"url": "https://github.com/logto-io/logto",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases API",
+"url": "https://api.github.com/repos/logto-io/logto/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Blog: SOC 2 Type II (2025-02-16)",
+"url": "https://blog.logto.io/soc-2-type-ii",
+"date": "2026-12-01"
+},
+{
+"label": "Trust and security page",
+"url": "https://logto.io/trust-and-security",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search: Logto",
+"url": "https://hn.algolia.com/api/v1/search?query=logto",
+"date": "2026-12-01"
+},
+{
+"label": "HN thread on val.town migration (sentiment)",
+"url": "https://hn.algolia.com/api/v1/items/48038827",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison article: self-hosted Node.js auth in 2026",
+"url": "https://dev.to/noorix1/self-hosted-nodejs-authentication-in-2026-9ao",
+"date": "2026-12-01"
+}
+],
+"hanko": [
+{
+"label": "Product site",
+"url": "https://www.hanko.io",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (AGPL-3.0 backend)",
+"url": "https://github.com/teamhanko/hanko",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases API (v3.2.0)",
+"url": "https://api.github.com/repos/teamhanko/hanko/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Secondary review of Hanko authentication",
+"url": "https://devradar-dev.github.io/open-research/auth/hanko-authentication-review",
+"date": "2026-12-01"
+},
+{
+"label": "2025 Hacker News thread (promising but minimal)",
+"url": "https://hn.algolia.com/api/v1/items/45235550",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search: Hanko passkey",
+"url": "https://hn.algolia.com/api/v1/search?query=hanko%20passkey",
+"date": "2026-12-01"
+}
+],
+"supertokens": [
+{
+"label": "Product site",
+"url": "https://supertokens.com",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (Apache-2.0 core)",
+"url": "https://github.com/supertokens/supertokens-core",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases API",
+"url": "https://api.github.com/repos/supertokens/supertokens-core/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Comparison article: self-hosted Node.js auth in 2026",
+"url": "https://dev.to/noorix1/self-hosted-nodejs-authentication-in-2026-9ao",
+"date": "2026-12-01"
+},
+{
+"label": "2025 Hacker News thread (positioning unclear)",
+"url": "https://hn.algolia.com/api/v1/items/45235550",
+"date": "2026-12-01"
+}
+],
+"ltb_ssp": [
+{
+"label": "Product documentation",
+"url": "https://ltb-project.org/documentation/self-service-password/latest/",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (GPL-3.0)",
+"url": "https://github.com/ltb-project/self-service-password",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/ltb-project/self-service-password/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Release v1.8.2 notes",
+"url": "https://github.com/ltb-project/self-service-password/releases/tag/v1.8.2",
+"date": "2026-12-01"
+},
+{
+"label": "Release v1.8.1 on newreleases.io",
+"url": "https://newreleases.io/project/github/ltb-project/self-service-password/release/v1.8.1",
+"date": "2026-12-01"
+},
+{
+"label": "Project news and release notes",
+"url": "https://ltb-project.org/documentation/self-service-password/latest/news",
+"date": "2026-12-01"
+},
+{
+"label": "AlternativeTo listing (community sentiment)",
+"url": "https://alternativeto.net/software/ldap-tool-box-self-service-password",
+"date": "2026-12-01"
+}
+],
+"lithnet_pp": [
+{
+"label": "Product documentation",
+"url": "https://docs.lithnet.io/password-protection",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (MIT)",
+"url": "https://github.com/lithnet/ad-password-protection",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/lithnet/ad-password-protection/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Release v1.1.120 notes",
+"url": "https://github.com/lithnet/ad-password-protection/releases/tag/v1.1.120",
+"date": "2026-12-01"
+},
+{
+"label": "ADMIN Magazine feature article",
+"url": "https://www.admin-magazine.com/Articles/Lithnet-Password-Protection-for-Active-Directory",
+"date": "2026-12-01"
+}
+],
+"pwm_project": [
+{
+"label": "Source repository (license not confirmed on the page)",
+"url": "https://github.com/pwm-project/pwm",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/pwm-project/pwm/releases",
+"date": "2026-12-01"
+},
+{
+"label": "opensource.com how-to on PWM resets (2019)",
+"url": "https://opensource.com/article/19/4/automate-password-resets-pwm",
+"date": "2026-12-01"
+}
+],
+"ad_passreset_portal": [
+{
+"label": "Source repository (MIT)",
+"url": "https://github.com/phibu/AD-Passreset-Portal",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/phibu/AD-Passreset-Portal/releases",
+"date": "2026-12-01"
+}
+],
+"spiffe_spire": [
+{
+"label": "Project site",
+"url": "https://spiffe.io",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository",
+"url": "https://github.com/spiffe/spire",
+"date": "2026-12-01"
+},
+{
+"label": "Release versions on pkg.go.dev",
+"url": "https://pkg.go.dev/github.com/spiffe/spire?tab=versions",
+"date": "2026-12-01"
+},
+{
+"label": "CNCF blog: Cure53 security audit (2021)",
+"url": "https://www.cncf.io/blog/2021/08/17/open-sourcing-the-spiffe-spire-security-audit/",
+"date": "2026-12-01"
+},
+{
+"label": "Red Hat Zero Trust Workload Identity Manager (search snippet)",
+"url": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/security_and_compliance/zero-trust-workload-identity-manager",
+"date": "2026-12-01"
+}
+],
+"certimate": [
+{
+"label": "Documentation introduction",
+"url": "https://docs-8q0.pages.dev/en/docs/introduction",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (MIT)",
+"url": "https://github.com/certimate-go/certimate",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/certimate-go/certimate/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Release versions on pkg.go.dev",
+"url": "https://pkg.go.dev/github.com/certimate-go/certimate?tab=versions",
+"date": "2026-12-01"
+},
+{
+"label": "README",
+"url": "https://raw.githubusercontent.com/certimate-go/certimate/main/README.md",
+"date": "2026-12-01"
+},
+{
+"label": "Let's Encrypt community thread (only independent comment)",
+"url": "https://community.letsencrypt.org/t/looking-for-a-centralized-solution-to-manage-public-tls-certificates-across-our-organization/241200",
+"date": "2026-12-01"
+}
+],
+"certctl": [
+{
+"label": "Source repository (BSL 1.1)",
+"url": "https://github.com/certctl-io/certctl",
+"date": "2026-12-01"
+},
+{
+"label": "Mirror repository (shankar0123, no releases shown)",
+"url": "https://github.com/shankar0123/certctl",
+"date": "2026-12-01"
+},
+{
+"label": "Promotional blog post dated 2026-07-05",
+"url": "https://converter.brightcoding.dev/blog/stop-paying-100k-for-tls-automation-certctl-does-it-free",
+"date": "2026-12-01"
+},
+{
+"label": "Product Hunt reviews page (no review text)",
+"url": "https://www.producthunt.com/products/certctl/reviews",
+"date": "2026-12-01"
+}
+],
+"vaultls": [
+{
+"label": "Source repository (GPL-3.0)",
+"url": "https://github.com/7ritn/VaulTLS",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases list",
+"url": "https://github.com/7ritn/VaulTLS/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Release v1.4.1 notes",
+"url": "https://github.com/7ritn/VaulTLS/releases/tag/v1.4.1",
+"date": "2026-12-01"
+},
+{
+"label": "Release v1.4.0 on newreleases.io",
+"url": "https://newreleases.io/project/github/7ritn/VaulTLS/release/v1.4.0",
+"date": "2026-12-01"
+},
+{
+"label": "Lemmy selfhosted thread (Jan 2026)",
+"url": "https://deddit.petersanchez.com/g/selfhosted@lemmy.world/p/y598bwY35241272yS2-Is-there-a-self-hosted-mTLS-manager",
+"date": "2026-12-01"
+},
+{
+"label": "r/selfhosted launch post (mirror)",
+"url": "https://reddit.birdcat.cafe/r/selfhosted/comments/1l9mde2/i_created_an_app_to_manage_mtls_certificates",
+"date": "2026-12-01"
+}
+],
+"omnitrust_ilm": [
+{
+"label": "Vendor site",
+"url": "https://omnitrust.com",
+"date": "2026-12-01"
+},
+{
+"label": "Source repository (Apache-2.0)",
+"url": "https://github.com/OmniTrustILM/ilm",
+"date": "2026-12-01"
+},
+{
+"label": "Former CZERTAINLY repository",
+"url": "https://github.com/CZERTAINLY/CZERTAINLY",
+"date": "2026-12-01"
+},
+{
+"label": "CNCF sandbox application",
+"url": "https://github.com/cncf/sandbox/issues/530",
+"date": "2026-12-01"
+}
+],
+"crypt_fyi": [
+{
+"label": "crypt.fyi hosted instance",
+"url": "https://crypt.fyi",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (osbytes/crypt.fyi)",
+"url": "https://github.com/osbytes/crypt.fyi",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases page (day and month only, no year shown)",
+"url": "https://github.com/osbytes/crypt.fyi/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Lemmy discussion: key delivery critique and author reply",
+"url": "https://lemmy.world/comment/14802283",
+"date": "2026-12-01"
+}
+],
+"ots_fyi": [
+{
+"label": "ots.fyi public instance",
+"url": "https://ots.fyi",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (Luzifer/ots)",
+"url": "https://github.com/Luzifer/ots",
+"date": "2026-12-01"
+},
+{
+"label": "pkg.go.dev version list (v1.24.0 and advisory listing)",
+"url": "https://pkg.go.dev/github.com/Luzifer/ots?tab=versions",
+"date": "2026-12-01"
+},
+{
+"label": "Project README (raw)",
+"url": "https://raw.githubusercontent.com/Luzifer/ots/master/README.md",
+"date": "2026-12-01"
+},
+{
+"label": "Uberspace hosting guide (only third-party mention found)",
+"url": "https://lab.uberspace.de/guide_ots/",
+"date": "2026-12-01"
+}
+],
+"onetime_io": [
+{
+"label": "1time.io hosted app",
+"url": "https://1time.io",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (shingrus/1time.io)",
+"url": "https://github.com/shingrus/1time.io",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (v1.0.1, day and month only)",
+"url": "https://github.com/shingrus/1time.io/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Launch post on dev.to (no comments)",
+"url": "https://dev.to/shingrus/stop-sending-passwords-over-slack-heres-what-i-built-instead-4e29",
+"date": "2026-12-01"
+},
+{
+"label": "npm registry entry for the @1time/cli package",
+"url": "https://registry.npmjs.org/@1time%2fcli",
+"date": "2026-12-01"
+}
+],
+"hakanai": [
+{
+"label": "Hakanai hosted instance",
+"url": "https://hakanai.link",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (czerwonk/hakanai)",
+"url": "https://github.com/czerwonk/hakanai",
+"date": "2026-12-01"
+},
+{
+"label": "crates.io API entry (version 3.1.2, download count)",
+"url": "https://crates.io/api/v1/crates/hakanai",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search results (submission with 2 points)",
+"url": "https://hn.algolia.com/api/v1/search_by_date?query=one-time%20secret&tags=story&hitsPerPage=15",
+"date": "2026-12-01"
+}
+],
+"warpgate": [
+{
+"label": "Warpgate project site",
+"url": "https://warpgate.null.page/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (warp-tech/warpgate)",
+"url": "https://github.com/warp-tech/warpgate",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (day and month only, no year shown)",
+"url": "https://github.com/warp-tech/warpgate/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Home lab review on virtualizationhowto.com (October 2026)",
+"url": "https://www.virtualizationhowto.com/2026/10/i-tried-warpgate-to-secure-access-to-my-home-lab-heres-what-i-found/",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search results for Warpgate",
+"url": "https://hn.algolia.com/api/v1/search?query=warpgate%20bastion&tags=story",
+"date": "2026-12-01"
+}
+],
+"jumpserver": [
+{
+"label": "JumpServer product site",
+"url": "https://www.jumpserver.com/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (jumpserver/jumpserver)",
+"url": "https://github.com/jumpserver/jumpserver",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (day and month only, no year shown)",
+"url": "https://github.com/jumpserver/jumpserver/releases",
+"date": "2026-12-01"
+}
+],
+"infisical_pam": [
+{
+"label": "Infisical PAM product page",
+"url": "https://infisical.com/platform/pam",
+"date": "2026-12-01"
+},
+{
+"label": "Infisical blog: introducing Infisical PAM",
+"url": "https://infisical.com/blog/introducing-infisical-pam",
+"date": "2026-12-01"
+},
+{
+"label": "Infisical PAM documentation overview",
+"url": "https://infisical.com/docs/documentation/platform/pam/overview",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (Infisical/infisical, parent platform)",
+"url": "https://github.com/Infisical/infisical",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (day and month only, no year shown)",
+"url": "https://github.com/Infisical/infisical/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search results for Infisical PAM",
+"url": "https://hn.algolia.com/api/v1/search?query=infisical%20pam&tags=story",
+"date": "2026-12-01"
+}
+],
+"pomerium": [
+{
+"label": "Pomerium product site",
+"url": "https://www.pomerium.com/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (pomerium/pomerium)",
+"url": "https://github.com/pomerium/pomerium",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub releases (day and month only, no year shown)",
+"url": "https://github.com/pomerium/pomerium/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor comparison page: Pomerium vs Teleport (self-reported)",
+"url": "https://pomerium.com/comparisons/teleport",
+"date": "2026-12-01"
+}
+],
+"hoop_dev": [
+{
+"label": "hoop.dev product site",
+"url": "https://hoop.dev/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (hoophq/hoop)",
+"url": "https://github.com/hoophq/hoop",
+"date": "2026-12-01"
+},
+{
+"label": "Hacker News search results for hoop.dev (2024 launch)",
+"url": "https://hn.algolia.com/api/v1/search?query=hoop.dev&tags=story",
+"date": "2026-12-01"
+}
+],
+"evolveum_midpoint": [
+{
+"label": "Evolveum midPoint product site",
+"url": "https://evolveum.com/midpoint/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (Evolveum/midpoint)",
+"url": "https://github.com/Evolveum/midpoint",
+"date": "2026-12-01"
+},
+{
+"label": "midPoint docs: release notes overview",
+"url": "https://docs.evolveum.com/midpoint/release/",
+"date": "2026-12-01"
+},
+{
+"label": "midPoint docs: release 4.11",
+"url": "https://docs.evolveum.com/midpoint/release/4.11/",
+"date": "2026-12-01"
+},
+{
+"label": "Evolveum post: midPoint 4.11 milestone 4",
+"url": "https://evolveum.com/midpoint-4-11-m4/",
+"date": "2026-12-01"
+},
+{
+"label": "midPoint security advisories (#27, #28, #29)",
+"url": "https://docs.evolveum.com/midpoint/security/advisories",
+"date": "2026-12-01"
+},
+{
+"label": "Evolveum post: securing midPoint 4.8, collaborative pentest effort",
+"url": "https://evolveum.com/securing-midpoint-4-8-a-collaborative-effort",
+"date": "2026-12-01"
+},
+{
+"label": "Inalogy comparison of open source IGA (author is a midPoint Gold Partner)",
+"url": "https://inalogy.com/4-best-identity-management-solutions-open-source-iga/",
+"date": "2026-12-01"
+},
+{
+"label": "Zluri hands-on review of open source IGA tools",
+"url": "https://www.zluri.com/eye-on-identity/open-source-iga-tools-hands-on-training-sailpoint",
+"date": "2026-12-01"
+},
+{
+"label": "PiStack comparison: Syncope vs midPoint vs LTB (2026-05-04)",
+"url": "https://www.pistack.xyz/posts/2026-05-04-apache-syncope-vs-midpoint-vs-ltb-ldap-toolbox-self-hosted-identity-sync-guide/",
+"date": "2026-12-01"
+},
+{
+"label": "Start With Identity: top 5 open source IGA tools",
+"url": "https://startwithidentity.com/articles/top-5-open-source-iga-tools.md",
+"date": "2026-12-01"
+},
+{
+"label": "Start With Identity: top 10 open source IAM solutions",
+"url": "https://startwithidentity.com/articles/top-10-open-source-iam-solutions/",
+"date": "2026-12-01"
+}
+],
+"apache_syncope": [
+{
+"label": "Apache Syncope project site",
+"url": "https://syncope.apache.org/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (apache/syncope)",
+"url": "https://github.com/apache/syncope",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub API releases listing for apache/syncope",
+"url": "https://api.github.com/repos/apache/syncope/releases",
+"date": "2026-12-01"
+},
+{
+"label": "Apache Security Team: Syncope vulnerabilities (2026 CVE batches)",
+"url": "https://security.apache.org/projects/syncope/",
+"date": "2026-12-01"
+},
+{
+"label": "Inalogy comparison of open source IGA",
+"url": "https://inalogy.com/4-best-identity-management-solutions-open-source-iga/",
+"date": "2026-12-01"
+},
+{
+"label": "PiStack comparison: Syncope vs midPoint vs LTB (2026-05-04)",
+"url": "https://www.pistack.xyz/posts/2026-05-04-apache-syncope-vs-midpoint-vs-ltb-ldap-toolbox-self-hosted-identity-sync-guide/",
+"date": "2026-12-01"
+},
+{
+"label": "Zluri hands-on review of open source IGA tools",
+"url": "https://www.zluri.com/eye-on-identity/open-source-iga-tools-hands-on-training-sailpoint",
+"date": "2026-12-01"
+}
+],
+"soffid_iam": [
+{
+"label": "Soffid product site",
+"url": "https://www.soffid.com/",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (Soffid/iam), page blocked at research time, unverified",
+"url": "https://github.com/Soffid/iam",
+"date": "2026-12-01"
+},
+{
+"label": "Start With Identity: Soffid vendor profile",
+"url": "https://startwithidentity.com/vendors/iga/soffid/",
+"date": "2026-12-01"
+},
+{
+"label": "Inalogy comparison of open source IGA",
+"url": "https://inalogy.com/4-best-identity-management-solutions-open-source-iga/",
+"date": "2026-12-01"
+},
+{
+"label": "Start With Identity: top 5 open source IGA tools",
+"url": "https://startwithidentity.com/articles/top-5-open-source-iga-tools.md",
+"date": "2026-12-01"
+}
+],
+"opena2a_aim": [
+{
+"label": "OpenA2A non-human identity page",
+"url": "https://opena2a.org/nhi",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub repository (opena2a-org/agent-identity-management)",
+"url": "https://github.com/opena2a-org/agent-identity-management",
+"date": "2026-12-01"
+},
+{
+"label": "GitHub API metadata for the repo (push date, stars)",
+"url": "https://api.github.com/repos/opena2a-org/agent-identity-management",
+"date": "2026-12-01"
+}
 ]
 };

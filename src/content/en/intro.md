@@ -1,6 +1,6 @@
 # About this report
 
-**An opinionated 2026 reference comparing 167 credential management products across nine layers, from workforce password managers to certificate lifecycle management, for organizations from 1 user to 1000+. Editorially independent: no vendor sponsorship, no affiliate links, no kickbacks.**
+**An opinionated 2026 reference comparing 207 credential management products across nine layers, from workforce password managers to certificate lifecycle management, for organizations from 1 user to 1000+. Editorially independent: no vendor sponsorship, no affiliate links, no kickbacks.**
 
 > 👋 **Who this is for.** If you're a **small-business owner** wondering "is my Instagram safe?", an **IT director** picking the next 3-year credential stack, a **Quebec procurement officer** mapping vendors to Law 25, or a **curious individual** who just wants to stop reusing passwords, there's a section for you. Jump straight to the [Personal Stack](#personal-stack) for the 5-step checklist, or scroll down to [Architect's Shortlist](#shortlist) for vendor picks by organization size.
 
@@ -27,4 +27,4 @@ For the full methodology, scoring rubric, framework alignment (CISSP / NIST / CI
 
 ## Last refreshed
 
-November 2026 · 167 products · 9 layers · 5 organization size tiers
+November 2026 · 207 products · 9 layers · 5 organization size tiers
