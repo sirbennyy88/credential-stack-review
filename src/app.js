@@ -854,9 +854,9 @@ function normCanada(v) {
   return "no";
 }
 // v19.1: segments + "new in Nov 2026" classification
-const NEW_V19 = new Set(["aliasvault", "builtin_apple", "builtin_edge", "builtin_firefox", "builtin_google", "builtin_samsung", "bw_families", "certkit", "dashlane_friends_family", "dashlane_premium", "descope_ciam", "enpass_personal", "gitlab_secrets_manager", "keepass2", "keepassdx", "keepassium", "lastpass_personal", "nordpass_enterprise", "nordpass_family", "nordpass_premium", "openbao", "proton_pass_family", "proton_pass_free", "proton_pass_plus", "roboform_family", "roboform_premium", "segura_pam", "strongbox"]);
+const NEW_V19 = new Set(["aliasvault", "bramble", "builtin_apple", "builtin_edge", "builtin_firefox", "builtin_google", "builtin_samsung", "bw_families", "certkit", "dashlane_friends_family", "dashlane_premium", "descope_ciam", "enpass_personal", "gitlab_secrets_manager", "keepass2", "keepassdx", "keepassium", "lastpass_personal", "nordpass_enterprise", "nordpass_family", "nordpass_premium", "openbao", "proton_pass_family", "proton_pass_free", "proton_pass_plus", "roboform_family", "roboform_premium", "segura_pam", "strongbox"]);
 const BUILTIN_IDS = new Set(["builtin_google","builtin_apple","builtin_edge","builtin_firefox","builtin_samsung"]);
-const PERSONAL_IDS = new Set(["bw_free","bw_families","proton_pass_free","proton_pass_plus","proton_pass_family","nordpass_premium","nordpass_family","dashlane_premium","dashlane_friends_family","roboform_premium","roboform_family","enpass_personal","lastpass_personal","strongbox","keepassium","keepassdx","aliasvault","keepass2","keepassxc","vaultwarden"]);
+const PERSONAL_IDS = new Set(["bw_free","bw_families","proton_pass_free","proton_pass_plus","proton_pass_family","nordpass_premium","nordpass_family","dashlane_premium","dashlane_friends_family","roboform_premium","roboform_family","enpass_personal","lastpass_personal","strongbox","keepassium","keepassdx","aliasvault","bramble","keepass2","keepassxc","vaultwarden"]);
 function inSegment(p, seg) {
   if (seg === "new") return NEW_V19.has(p.id);
   if (seg === "builtin") return BUILTIN_IDS.has(p.id);

@@ -2835,6 +2835,93 @@ const ENRICHMENT = {
     },
     score_watch: { en: [], fr: [] }
   },
+  bramble: {
+    editor_score: 2,
+    editor_reasoning: {
+      en: "Credible design (no vendor server, Argon2id, AES-256-GCM, open source GPL-3.0) from a solo maintainer, but pre-1.0 with no independent audit. Watchlist: revisit at 1.0 with an audit report.",
+      fr: "TODO_FR"
+    },
+    year_founded: null,
+    g2_rating: "n/a",
+    vendor_url: "https://bramble.sh/",
+    product_url: "https://bramble.sh/",
+    cost_5u: 0,
+    cost_30u: 0,
+    cost_infra_5u: 0,
+    cost_infra_30u: 0,
+    cost_note: "Free; optional 2 USD/month mailbox service",
+    mobile_ios: true,
+    mobile_android: true,
+    mobile_bio: "both",
+    cli_tool: "no",
+    public_api: "no",
+    audit_log_retention: "n/a (personal)",
+    travel_mode: false,
+    free_families_perk: "n/a",
+    emergency_access: false,
+    offline_access: true,
+    siem_integration: false,
+    ad_direct: false,
+    webhooks: false,
+    watchtower: false,
+    oidc: false,
+    cm_encryption: false,
+    org_collections: "none",
+    guest_accounts: 0,
+    dark_web_monitoring: "no",
+    ad_policy_enforcement: "no",
+    itsm_integration: "no",
+    compliance_count: 0,
+    reviews_count: 0,
+    post_quantum_ready: "no",
+    hsm_key_custody: "software",
+    pentest_cadence: "None named",
+    bug_bounty: "no (private disclosure via GitHub Security Advisories, no paid bounty)",
+    dynamic_secrets: "n/a",
+    session_recording: "no",
+    pam_capable: "no",
+    apps_compat: "Bramble official apps",
+    mfa_methods: "Biometric unlock; emergency recovery codes",
+    vault_item_types: "Logins, passkeys",
+    data_export: "Encrypted backup and import",
+    hibp_integration: "optional k-anonymity breach check",
+    languages: null,
+    browser_count: 3,
+    zero_knowledge_arch: "Yes by design: local vault, end-to-end encrypted device sync, unreadable to Bramble",
+    kdf_algorithm: "Argon2id",
+    source_availability: "Full source on GitHub (GPL-3.0)",
+    score_tooltip: {
+      en: "2/5: promising no-server open source vault, but pre-1.0, solo-maintained and without a named independent audit.",
+      fr: "2/5 : coffre libre prometteur sans serveur, mais pré-1.0, maintenu par une seule personne et sans audit indépendant nommé."
+    },
+    score_earned: {
+      en: [
+        "Free and open source (GPL-3.0), including device sync",
+        "No vendor account or cloud; Argon2id and AES-256-GCM",
+        "Passkeys, biometrics and apps for desktop, browsers and mobile"
+      ],
+      fr: [
+        "Gratuit et libre (GPL-3.0), synchronisation d'appareils incluse",
+        "Aucun compte ni cloud du fournisseur; Argon2id et AES-256-GCM",
+        "Passkeys, biométrie et applications pour bureau, navigateurs et mobile"
+      ]
+    },
+    score_missing: {
+      en: [
+        "Pre-1.0 (0.23.0) and solo-maintained",
+        "No independent security audit named",
+        "No family sharing, emergency access or team features",
+        "Fixes only on the latest release; Android is a GitHub APK"
+      ],
+      fr: [
+        "Pré-1.0 (0.23.0) et maintenu par une seule personne",
+        "Aucun audit de sécurité indépendant nommé",
+        "Pas de partage familial, d'accès d'urgence ni de fonctions d'équipe",
+        "Correctifs seulement sur la dernière version; Android en APK sur GitHub"
+      ]
+    },
+    score_watch: { en: [], fr: [] }
+  },
   nordpass_enterprise: {
     editor_score: null,
     editor_reasoning: {

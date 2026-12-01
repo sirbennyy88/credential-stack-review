@@ -317,7 +317,7 @@ Your password manager protects your credentials. **Identity monitoring is a diff
 
 ## <a name="the-5-picks"></a>The 5 picks · Quick comparison · 12 options at a glance
 
-> 🛠️ **Tech-savvy and want to self-host?** Jump to [Advanced users only: self-hosting](#advanced-selfhost) (Vaultwarden, Bitwarden Lite, KeePassXC, Passbolt, Psono, AliasVault and a 10-point hardening checklist). **Want every personal and family option, including built-in browser managers?** See the [full 29-row table](#all-personal-options).
+> 🛠️ **Tech-savvy and want to self-host?** Jump to [Advanced users only: self-hosting](#advanced-selfhost) (Vaultwarden, Bitwarden Lite, KeePassXC, Passbolt, Psono, AliasVault and a 10-point hardening checklist). **Want every personal and family option, including built-in browser managers?** See the [full 30-row table](#all-personal-options).
 
 <div class="personal-matrix-wrap" markdown="1">
 
@@ -347,7 +347,7 @@ Your password manager protects your credentials. **Identity monitoring is a diff
 >
 > Reasonable people disagree on LastPass. Make your own call with the facts.
 
-### <a name="all-personal-options"></a>All personal and family options (29 rows, same scores as the full table)
+### <a name="all-personal-options"></a>All personal and family options (30 rows, same scores as the full table)
 
 The 12-row table above is the short list. This one lists every personal, family, built-in and self-hosted option in the review, with the same star scores as the full comparison table. Cost is the representative yearly price in CAD (family plans are the whole-household price). Built-in browser and OS managers are capped at 3 stars because they offer no audit trail, no emergency access and uneven protection against malware.
 
@@ -384,6 +384,7 @@ The 12-row table above is the short list. This one lists every personal, family,
 | KeePassDX (KeePass client, Android) | Free | ⭐⭐⭐⭐ | ✅ | ✅ | 📁 local file | Android only |
 | Strongbox (KeePass client, iOS/macOS) | 35$/yr | ⭐⭐⭐ | ✅ | ✅ | 📁 local file | Apple only; 2025 ownership change |
 | AliasVault (beta) | Free | ⭐⭐⭐ | ✅ | ✅ | ✅ | Beta: pre-1.0, no independent audit |
+| Bramble (pre-1.0) | Free | ⭐⭐ | ✅ | ✅ | 📁 local file | Pre-1.0, solo maintainer, no named audit; revisit at 1.0 |
 
 </div>
 
@@ -450,6 +451,13 @@ For most families, neither. Bitwarden Families is cheaper than the time you will
 > **Effort:** 4/5 (the built-in mail server needs port 25 and DNS work) · **Cost:** 0$ to 10$/month  
 > **Main risk:** unaudited, pre-1.0, single maintainer-led project, no emergency access yet. Revisit when 1.0 and the audit land.
 
+### Bramble (watchlist only)
+
+> **What it is:** a newer open source (GPL-3.0) password manager with no vendor server and no account. Your vault stays on your devices and syncs device to device, with encrypted backups to Dropbox, S3-compatible storage or your own WebDAV/Nextcloud. It uses Argon2id and AES-256-GCM, and has apps for macOS, Windows, Linux, Chrome, Brave, Firefox, iOS and Android.  
+> **Who it's for:** tech-savvy people who like the no-server idea and want to experiment alongside a main vault. **Do not make it the sole custodian of critical credentials.**  
+> **Effort:** 2/5 · **Cost:** 0$ (an optional 2 USD/month mailbox service funds the project)  
+> **Main risk:** pre-1.0 (0.23.0 at review time), solo volunteer project with no independent audit named, security fixes only on the latest release, and the Android app is a signed APK from GitHub rather than Google Play. Lose the master password and recovery methods and the vault is gone. Revisit when 1.0 ships with an audit report.
+
 ---
 
 ### Hardening checklist
@@ -479,6 +487,7 @@ If you self-host any of the above, do these ten things. Skipping one is how self
 | No server and no internet-facing surface | **KeePassXC + Syncthing** | Just a file; you own sync and recovery |
 | Shared folders for a small group | **Passbolt CE** or **Psono CE** | Team model, higher effort |
 | Passwords plus email aliases in one tool | **AliasVault** (watch only) | Wait for 1.0 and an audit |
+| An open source vault with no vendor server, synced between your devices | **Bramble** (watch only) | Pre-1.0 and unaudited; revisit at 1.0 |
 
 > 💡 **Rule of thumb:** self-host only the thing you are willing to patch every week. If that is not you, a good hosted vault with a hardware key beats a neglected server every time.
 

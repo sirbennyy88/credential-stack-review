@@ -73,7 +73,7 @@ This research is editorially independent. No vendor sponsorship, no affiliate re
 - v7: Specops Password Policy, HIBP/dark web fields, Entra licensing notes, content-driven architecture (May 24, 2026)
 - v8: Vaultwarden enterprise framing (OIDC SSO since 1.35.0), 3rd-party HIBP/dark web integration deep dives, per-product visibility panel (May 24, 2026)
 - v9: Sanitized for public publishing, L6 Certificate Lifecycle Management layer added, 22 new products, 10 CISSP-driven columns, 5-tier shortlists, Stripe/Linear theme with light/dark mode, bilingual structure (EN + FR placeholders), GitHub repo plumbing for community contributions (May 24, 2026)
-- v19: Line-by-line data sweep (2026-11-30), single USD to CAD rate (1.4247), built-in browser and OS password managers, personal and family plans, 28 new products (166 total)
+- v19: Line-by-line data sweep (2026-11-30), single USD to CAD rate (1.4247), built-in browser and OS password managers, personal and family plans, 29 new products (167 total)
 
 ## Contributing
 

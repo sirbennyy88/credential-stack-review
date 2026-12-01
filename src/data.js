@@ -1,5 +1,5 @@
 // PWM Research v6: Product data
-// 166 products across L1 (Workforce PWM), L2 (Secrets), L3 (IdP), L4 (SSPR), L5 (One-time secret),
+// 167 products across L1 (Workforce PWM), L2 (Secrets), L3 (IdP), L4 (SSPR), L5 (One-time secret),
 // L6 (Certificate lifecycle), L7 (PAM), L8 (IGA), L9 (CIAM). Per layer: L1 60, L2 17, L3 22, L4 7, L5 12, L6 14, L7 15, L8 8, L9 11.
 
 const PRODUCTS = [
@@ -2576,6 +2576,60 @@ const PRODUCTS = [
       owner: "Free today. Watch for 1.0, the audit and family plans."
     },
     use_case: "Privacy enthusiast or homelabber wanting passwords and email aliases in one self-hosted tool"
+  },
+  {
+    id: "bramble",
+    name: "Bramble (pre-1.0)",
+    layer: "L1",
+    type: "Local vault, device-to-device sync",
+    vendor: "Webvana Inc. (solo-maintained, GitHub: flythenimbus)",
+    vendor_loc: "Not stated",
+    cost_year_cad: 0,
+    cost_per_user_mo_usd: 0,
+    free: "yes",
+    free_note: "Free and open source, including device sync. An optional 2 USD/month mailbox service funds the project and audits.",
+    free_limitations: [
+      "Pre-1.0 (desktop 0.23.0 at review time)",
+      "No independent security audit named",
+      "No vault recovery if the master password and recovery methods are lost"
+    ],
+    free_unlock: "No paid vault tier; optional mailbox service at 2 USD/month",
+    tier_limitations: [
+      "Solo volunteer project; security fixes only on the latest release",
+      "Android build is a signed APK on GitHub, not on Google Play",
+      "No team features, SSO or SCIM"
+    ],
+    self_host: "n/a (no account or cloud; the sync relay and mailbox can be self-hosted)",
+    oss: "GPL-3.0",
+    ios: "Native app (App Store)",
+    android: "Native app (signed APK from GitHub)",
+    browsers: "Chrome, Brave, Firefox (3)",
+    mv3: "yes",
+    entra_sso: "no",
+    scim: "no",
+    leak_detect: "Optional k-anonymity breach check (off by default)",
+    one_time_share: "no",
+    canada_region: "Local file; sync is device to device, backups to your own storage",
+    compliance: "None (no audit, no certifications)",
+    breaches: "None reported",
+    passkey: "Yes (store and use)",
+    french_ui: "Not verified",
+    gartner: "n/a",
+    deploy: "1/5 (install apps, pair devices)",
+    ha_arch: "No server; each device holds the vault",
+    sla: "None (volunteer project)",
+    rto: "Not contractual",
+    rpo: "Not contractual",
+    backup: "Encrypted backups to Dropbox, S3-compatible storage or your own WebDAV/Nextcloud",
+    verdict: {
+      ciso: "Interesting no-server design with Argon2id and AES-256-GCM, but unaudited, pre-1.0 and single-maintainer. Not for sole custody of critical credentials.",
+      cloud: "No cloud account; optional self-hostable relay and mailbox.",
+      it: "Personal tool only. No admin, SSO or provisioning.",
+      infra: "Nothing to run unless you self-host the relay.",
+      sre: "No SLA. Latest release only gets fixes.",
+      owner: "Free today. Revisit when 1.0 ships with an independent audit."
+    },
+    use_case: "Privacy-minded individual wanting an open source vault that syncs between devices without any vendor server"
   },
   {
     id: "nordpass_enterprise",

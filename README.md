@@ -6,7 +6,7 @@ Live site: **[research.peries.ca/pwm](https://research.peries.ca/pwm)**
 
 ## What this is
 
-This repository hosts a comparative analysis of 166 credential management products across nine layers:
+This repository hosts a comparative analysis of 167 credential management products across nine layers:
 
 - **L1**: Workforce Password Manager (Bitwarden, 1Password, Keeper, Vaultwarden, etc.)
 - **L2**: Secrets Management / API & Machine Identity (Vault, Infisical, AWS Secrets Manager, etc.)
@@ -52,7 +52,7 @@ src/
 ├── i18n/
 │   ├── en.json            # English UI strings (178 keys)
 │   └── fr.json            # French UI strings (178 keys, Quebec French)
-├── data.js                # 166 product definitions
+├── data.js                # 167 product definitions
 ├── enrich.js              # Per-product enrichment + shortlist + stack bundles
 ├── app.js                 # Rendering and interactivity (vanilla JS, no framework)
 ├── index.html             # Page structure and CSS (Stripe/Linear style, light + dark)
@@ -101,7 +101,7 @@ The dual-license design means: the build pipeline and rendering code are freely 
 
 ## Version history
 
-- **v19** (November 2026): Line-by-line data sweep (2026-11-30), single FX rate (1 USD = 1.4247 CAD, Bank of Canada 2026-11-27), built-in browser/OS password managers with warnings, personal and family plans, 28 new products (166 total).
+- **v19** (November 2026): Line-by-line data sweep (2026-11-30), single FX rate (1 USD = 1.4247 CAD, Bank of Canada 2026-11-27), built-in browser/OS password managers with warnings, personal and family plans, 29 new products (167 total).
 - **v9** (May 2026): Sanitized for public publishing, L6 Certificate Lifecycle Management layer, 22 new products (97 total), 10 CISSP-driven evaluation dimensions, Stripe/Linear theme with light/dark mode, bilingual structure (EN + FR placeholders), GitHub repo plumbing.
 - **v8** (May 2026): Vaultwarden enterprise framing, HIBP/dark web 3rd-party integration deep dives.
 - **v7** (May 2026): Specops Password Policy, content-driven architecture.
