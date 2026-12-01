@@ -5,7 +5,7 @@
 const ENRICHMENT = {
   // ============ L1 ============
   bw_free_personal: {
-    editor_score: 4, editor_reasoning: { en: "Excellent free personal vault but missing TOTP/attachments/emergency access. Premium (19.80 USD/yr, about 28$ CAD) closes the gap. The strongest free tier in the market.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Excellent free personal vault but missing TOTP/attachments/emergency access. Premium (19.80 USD/yr, about 28$ CAD) closes the gap. The strongest free tier in the market.", fr: "Excellent vault personnel gratuit, mais sans TOTP, pièces jointes ni accès d'urgence. Premium (19.80 USD/an, environ 28 $ CAD) comble l'écart. Le meilleur palier gratuit du marché." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -48,7 +48,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_premium_individual: {
-    editor_score: 5, editor_reasoning: { en: "19.80 USD/yr (about 28$ CAD) unlocks all personal Premium features. Unbeatable value for personal vault.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "19.80 USD/yr (about 28$ CAD) unlocks all personal Premium features. Unbeatable value for personal vault.", fr: "19.80 USD/an (environ 28 $ CAD) débloque toutes les fonctionnalités Premium personnelles. Valeur imbattable pour un vault personnel." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 141, cost_30u: 846, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -81,7 +81,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_free_org: {
-    editor_score: 3, editor_reasoning: { en: "2-user cap is a sharp limit. Useful for partnerships only.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "2-user cap is a sharp limit. Useful for partnerships only.", fr: "Le plafond de 2 utilisateurs est une limite très nette. Utile seulement pour des partenariats." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free for ≤2 users only: N/A at 5 or 30",
@@ -110,7 +110,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_teams_cloud: {
-    editor_score: 5, editor_reasoning: { en: "Best balance of cost, features, vendor SOC 2, and Quebec posture. $342/yr for 5u is unbeatable. The default pick for most cases.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Best balance of cost, features, vendor SOC 2, and Quebec posture. $342/yr for 5u is unbeatable. The default pick for most cases.", fr: "Meilleur équilibre entre coût, fonctionnalités, SOC 2 du fournisseur et positionnement québécois. 342 $/an pour 5 utilisateurs est imbattable. Le choix par défaut dans la plupart des cas." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 342, cost_30u: 2052, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -143,7 +143,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_enterprise_cloud: {
-    editor_score: 5, editor_reasoning: { en: "Most complete Bitwarden tier short of self-host. Free Families perk + customer-managed encryption (Key Connector) justify the +$30/u/yr over Teams.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Most complete Bitwarden tier short of self-host. Free Families perk + customer-managed encryption (Key Connector) justify the +$30/u/yr over Teams.", fr: "Palier Bitwarden le plus complet après l'auto-hébergement. L'avantage Free Families et le chiffrement géré par le client (Key Connector) justifient les 30 $/u/an de plus par rapport à Teams." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 513, cost_30u: 3077, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -177,7 +177,7 @@ const ENRICHMENT = {
     ai_features: "AI Secrets discovery (developer-focused)",
   },
   bw_sh_teams: {
-    editor_score: 4, editor_reasoning: { en: "Same license cost as Cloud + you operate Azure VMs. Worth it only if Quebec sovereignty mandated.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Same license cost as Cloud + you operate Azure VMs. Worth it only if Quebec sovereignty mandated.", fr: "Même coût de licence que la version Cloud, en plus de la gestion de vos VM Azure. Ne vaut la peine que si la souveraineté québécoise est exigée." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 342, cost_30u: 2052, cost_infra_5u: 750, cost_infra_30u: 750,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -211,7 +211,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_sh_enterprise: {
-    editor_score: 5, editor_reasoning: { en: "Maximum sovereignty + full SSO+SCIM + Free Families perk. Premium of ~$750/yr Azure infra vs Cloud Enterprise. Quebec-defensible.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Maximum sovereignty + full SSO+SCIM + Free Families perk. Premium of ~$750/yr Azure infra vs Cloud Enterprise. Quebec-defensible.", fr: "Souveraineté maximale, SSO+SCIM complets et avantage Free Families. Surcoût d'environ 750 $/an en infrastructure Azure par rapport à Cloud Enterprise. Défendable au Québec." },
     year_founded: 2016, g2_rating: "4.6/5",
     cost_5u: 513, cost_30u: 3077, cost_infra_5u: 750, cost_infra_30u: 750,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -247,7 +247,7 @@ const ENRICHMENT = {
     ai_features: "AI Secrets discovery (developer-focused)",
   },
   bw_lite: {
-    editor_score: 3, editor_reasoning: { en: "Personal-only per vendor. Use Vaultwarden if you want OSS single-container at $0; use this if you want Bitwarden's official path for personal vault.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Personal-only per vendor. Use Vaultwarden if you want OSS single-container at $0; use this if you want Bitwarden's official path for personal vault.", fr: "Usage personnel seulement selon le fournisseur. Utilisez Vaultwarden si vous voulez une solution OSS en un seul conteneur à 0 $; utilisez celle-ci si vous voulez la voie officielle de Bitwarden pour un vault personnel." },
     year_founded: 2016, g2_rating: "4.6/5 (code base)",
     cost_5u: 60, cost_30u: 60, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "VPS only; personal use per vendor",
@@ -278,7 +278,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   vaultwarden: {
-    editor_score: 5, editor_reasoning: { en: "Now enterprise-viable: native OIDC SSO since Dec 2025 (1.35.0), works with Entra/Authentik/Keycloak/Okta. Still no SCIM, no vendor SOC 2. The patch cadence (30 advisories Feb-Oct 2026, latest fixes in 1.37.4) is the real ops ask, bring CVE discipline or buy managed service. Defensible 5-50u with care.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Now enterprise-viable: native OIDC SSO since Dec 2025 (1.35.0), works with Entra/Authentik/Keycloak/Okta. Still no SCIM, no vendor SOC 2. The patch cadence (30 advisories Feb-Oct 2026, latest fixes in 1.37.4) is the real ops ask, bring CVE discipline or buy managed service. Defensible 5-50u with care.", fr: "Maintenant viable en entreprise : SSO OIDC natif depuis décembre 2025 (1.35.0), compatible avec Entra/Authentik/Keycloak/Okta. Toujours pas de SCIM, ni de SOC 2 du fournisseur. La cadence des patch (30 avis de sécurité de février à octobre 2026, derniers correctifs dans 1.37.4) est le vrai défi d'exploitation : prévoyez une discipline CVE ou achetez un service géré. Défendable de 5 à 50 utilisateurs avec rigueur." },
     year_founded: 2018, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 license; $60/yr VPS (or homelab = $0). Managed Vaultwarden: ~$4-8K/yr.",
@@ -315,7 +315,7 @@ const ENRICHMENT = {
   op_personal: {
     editor_score: 4, editor_reasoning: {
       en: "Best mobile UX in class. Toronto-based vendor: Quebec friendly. Two-secret architecture (Master + Secret Key) is uniquely strong. Score lowered from 5 to 4 after the Nov 2026 backend incident (vaults not affected); revisit when 1Password publishes its root-cause report.",
-      fr: "TODO_FR"
+      fr: "La meilleure expérience mobile de sa catégorie. Fournisseur basé à Toronto : favorable au Québec. L'architecture à deux secrets (mot de passe maître + Secret Key) est exceptionnellement solide. Note abaissée de 5 à 4 après l'incident backend de novembre 2026 (les vaults n'ont pas été touchés); à revoir quand 1Password publiera son rapport de cause première."
     },
     year_founded: 2006, g2_rating: "4.6/5",
     cost_5u: 341, cost_30u: 2046, cost_infra_5u: 0, cost_infra_30u: 0,
@@ -349,7 +349,7 @@ const ENRICHMENT = {
     ai_features: "Watchtower password health AI",
   },
   op_teams_starter: {
-    editor_score: 4, editor_reasoning: { en: "$359 CAD/yr flat for 10u is still competitive. Cap is now 20 with paid add-on seats, so limited room to grow.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "$359 CAD/yr flat for 10u is still competitive. Cap is now 20 with paid add-on seats, so limited room to grow.", fr: "359 $ CAD/an forfaitaire pour 10 utilisateurs, ce qui reste compétitif. Le plafond est maintenant de 20 avec des sièges supplémentaires payants, donc peu de marge de croissance." },
     year_founded: 2006, g2_rating: "4.6/5",
     cost_5u: 359, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Hard cap at 10 users, not applicable at 30",
@@ -382,7 +382,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   op_business: {
-    editor_score: 5, editor_reasoning: { en: "Best UX in the market; Canadian DC; Toronto vendor for Quebec procurement. Premium pricing reflects premium positioning.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Best UX in the market; Canadian DC; Toronto vendor for Quebec procurement. Premium pricing reflects premium positioning.", fr: "Meilleure UX du marché; centre de données canadien; fournisseur de Toronto, pratique pour les achats au Québec. Le prix élevé reflète un positionnement haut de gamme." },
     year_founded: 2006, g2_rating: "4.6/5",
     cost_5u: 659, cost_30u: 3956, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -418,7 +418,7 @@ const ENRICHMENT = {
     ai_features: "Watchtower + Extended Access Management (agentic credential brokering)",
   },
   keeper_personal: {
-    editor_score: 4, editor_reasoning: { en: "1-device free tier defeats the purpose. $50/yr Personal is fine if you want Keeper's compliance story.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "1-device free tier defeats the purpose. $50/yr Personal is fine if you want Keeper's compliance story.", fr: "Le palier gratuit à 1 appareil va à l'encontre de l'objectif. Le forfait Personal à 50 $/an convient si vous tenez à l'argumentaire de conformité de Keeper." },
     year_founded: 2011, g2_rating: "4.6/5",
     cost_5u: 285, cost_30u: 1708, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -450,7 +450,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   keeper_business: {
-    editor_score: 5, editor_reasoning: { en: "Canadian DC, low price, longest-standing SOC 2. But no SSO or SCIM at this tier (Enterprise only), so it fits teams that do not need IdP integration.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Canadian DC, low price, longest-standing SOC 2. But no SSO or SCIM at this tier (Enterprise only), so it fits teams that do not need IdP integration.", fr: "Centre de données canadien, prix bas, SOC 2 le plus ancien. Mais pas de SSO ni de SCIM à ce palier (Enterprise seulement), donc convient aux équipes qui n'ont pas besoin d'intégration IdP." },
     year_founded: 2011, g2_rating: "4.6/5",
     cost_5u: 342, cost_30u: 2052, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -484,7 +484,7 @@ const ENRICHMENT = {
     ai_features: "Secure AI Agents positioning + BreachWatch ML",
   },
   keeper_enterprise: {
-    editor_score: 4, editor_reasoning: { en: "FedRAMP High overkill for civilian (non-government) deployments. Only worth it if pursuing govt contracts.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "FedRAMP High overkill for civilian (non-government) deployments. Only worth it if pursuing govt contracts.", fr: "FedRAMP High est surdimensionné pour les déploiements civils (non gouvernementaux). Ne vaut la peine que si vous visez des contrats gouvernementaux." },
     year_founded: 2011, g2_rating: "4.6/5",
     cost_5u: 598, cost_30u: 3590, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -518,7 +518,7 @@ const ENRICHMENT = {
     ai_features: "Secure AI Agents + BreachWatch ML + KeeperPAM AI workflows",
   },
   dashlane_business: {
-    editor_score: 3, editor_reasoning: { en: "Premium price, no Canadian DC, bundled VPN of marginal value. Solid but not differentiated.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Premium price, no Canadian DC, bundled VPN of marginal value. Solid but not differentiated.", fr: "Prix premium, aucun centre de données canadien, VPN inclus d'une valeur marginale. Solide, mais peu différenciant." },
     year_founded: 2009, g2_rating: "4.5/5",
     cost_5u: 684, cost_30u: 4103, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -553,7 +553,7 @@ const ENRICHMENT = {
     ai_features: "Omnix AI platform: credential risk detection, AI-powered phishing protection",
   },
   enpass_business: {
-    editor_score: 4, editor_reasoning: { en: "Unique zero-vendor-server architecture, vault sits in YOUR M365 tenant. Quebec sovereignty without running your own server.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Unique zero-vendor-server architecture, vault sits in YOUR M365 tenant. Quebec sovereignty without running your own server.", fr: "Architecture unique sans serveur du fournisseur : le vault réside dans VOTRE tenant M365. Souveraineté québécoise sans avoir à gérer votre propre serveur." },
     year_founded: 2013, g2_rating: "4.6/5",
     cost_5u: 170, cost_30u: 1021, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Uses your M365 Canadian tenant for storage. 1.99 USD/user/mo billed yearly per the vendor page, which also shows figures that do not reconcile with it; confirm at checkout",
@@ -587,7 +587,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   proton_pass_business: {
-    editor_score: 4, editor_reasoning: { en: "Swiss privacy law strongest globally. EU-only DCs = Quebec Law 25 still requires PIA. Newer entrant.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Swiss privacy law strongest globally. EU-only DCs = Quebec Law 25 still requires PIA. Newer entrant.", fr: "Le droit suisse sur la vie privée est le plus solide au monde. Centres de données en Europe seulement = la Loi 25 du Québec exige toujours une EFVP. Nouvel arrivant." },
     year_founded: 2022, g2_rating: "4.7/5",
     cost_5u: 427, cost_30u: 2559, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -620,7 +620,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   nordpass_business: {
-    editor_score: 3, editor_reasoning: { en: "SOC 2 Type 2 + ISO 27001 + HIPAA, but Entra SSO and SCIM are locked to the Enterprise tier. EU primary. Bundle play with NordVPN ecosystem.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "SOC 2 Type 2 + ISO 27001 + HIPAA, but Entra SSO and SCIM are locked to the Enterprise tier. EU primary. Bundle play with NordVPN ecosystem.", fr: "SOC 2 Type 2 + ISO 27001 + HIPAA, mais Entra SSO et SCIM sont réservés au palier Enterprise. Hébergement principal dans l'UE. Offre jumelée avec l'écosystème NordVPN." },
     year_founded: 2019, g2_rating: "4.5/5",
     cost_5u: 341, cost_30u: 2046, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -653,7 +653,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   passbolt_ce: {
-    editor_score: 4, editor_reasoning: { en: "OpenPGP per-credential encryption unique. CE limited (no SSO/SCIM). DevOps-focused.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "OpenPGP per-credential encryption unique. CE limited (no SSO/SCIM). DevOps-focused.", fr: "Chiffrement OpenPGP par identifiant, une caractéristique unique. CE limitée (pas de SSO/SCIM). Axé sur le DevOps." },
     year_founded: 2015, g2_rating: "4.3/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 license; VPS infra",
@@ -718,7 +718,7 @@ const ENRICHMENT = {
     score_watch: { en: [], fr: [] },
   },
   passbolt_pro: {
-    editor_score: 4, editor_reasoning: { en: "OpenPGP per-credential encryption + SSO/SCIM. EU only. DevOps-oriented.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "OpenPGP per-credential encryption + SSO/SCIM. EU only. DevOps-oriented.", fr: "Chiffrement OpenPGP par identifiant + SSO/SCIM. Europe seulement. Orienté DevOps." },
     year_founded: 2015, g2_rating: "4.3/5",
     cost_5u: 838, cost_30u: 2513, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Cloud or SH with license",
@@ -752,7 +752,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   padloc: {
-    editor_score: 2, editor_reasoning: { en: "Smaller community, less battle-tested. Modern UI but niche.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Smaller community, less battle-tested. Modern UI but niche.", fr: "Communauté plus petite, moins éprouvé. Interface moderne, mais de niche." },
     year_founded: 2015, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 SH; cloud Team $3.49 USD/u/mo ($34.90/yr), Business $6.99 USD/u/mo",
@@ -816,7 +816,7 @@ const ENRICHMENT = {
     score_watch: { en: [], fr: [] },
   },
   psono_ce: {
-    editor_score: 3, editor_reasoning: { en: "Audited code. CE is free and open source but lacks SSO and audit logging; the vendor says its Enterprise Edition is free for up to 10 users. Sound option for tiny shops.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Audited code. CE is free and open source but lacks SSO and audit logging; the vendor says its Enterprise Edition is free for up to 10 users. Sound option for tiny shops.", fr: "Code audité. CE est gratuit et open source, mais sans SSO ni journalisation d'audit; le fournisseur affirme que son Enterprise Edition est gratuite jusqu'à 10 utilisateurs. Option fiable pour les très petites entreprises." },
     year_founded: 2017, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: null, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "Free up to 10 users; N/A at 30 without Enterprise",
@@ -880,7 +880,7 @@ const ENRICHMENT = {
     score_watch: { en: [], fr: [] },
   },
   psono_enterprise: {
-    editor_score: 4, editor_reasoning: { en: "Audited Apache 2.0 code + full SSO/SCIM at €3/u/mo. Strong OSS-Enterprise blend.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Audited Apache 2.0 code + full SSO/SCIM at €3/u/mo. Strong OSS-Enterprise blend.", fr: "Code Apache 2.0 audité, SSO/SCIM complets à 3 €/u/mois. Solide mélange OSS et entreprise." },
     year_founded: 2017, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: 1539, cost_infra_5u: 60, cost_infra_30u: 60,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -912,7 +912,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   keepassxc: {
-    editor_score: 4, editor_reasoning: { en: "Solo-only. Strongest individual posture if disciplined. No team features.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Solo-only. Strongest individual posture if disciplined. No team features.", fr: "Usage individuel seulement. La meilleure posture de sécurité individuelle si l'utilisateur est rigoureux. Aucune fonction d'équipe." },
     year_founded: 2016, g2_rating: "4.5/5",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$0 forever; solo only (no team features)",
@@ -946,7 +946,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   lastpass_business: {
-    editor_score: 1, editor_reasoning: { en: "⛔ Disqualified: 2022 breach exposed encrypted vaults. June 2026: second customer-data exposure via vendor Klue (contact, support-case and CRM data from Salesforce; vaults not affected). Do not select.", fr: "TODO_FR" },
+    editor_score: 1, editor_reasoning: { en: "⛔ Disqualified: 2022 breach exposed encrypted vaults. June 2026: second customer-data exposure via vendor Klue (contact, support-case and CRM data from Salesforce; vaults not affected). Do not select.", fr: "⛔ Disqualifié : la brèche de 2022 a exposé des vaults chiffrés. Juin 2026 : deuxième exposition de données clients via le fournisseur Klue (coordonnées, cas de soutien et données CRM provenant de Salesforce; vaults non touchés). Ne pas sélectionner." },
     year_founded: 2008, g2_rating: "4.5/5",
     cost_5u: 598, cost_30u: 3590, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -979,7 +979,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   securden_pwm: {
-    editor_score: 4, editor_reasoning: { en: "Bundles SSPR + light PAM with vault. Unique consolidation play.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Bundles SSPR + light PAM with vault. Unique consolidation play.", fr: "Regroupe SSPR + PAM léger avec le vault. Approche de consolidation unique." },
     year_founded: 2018, g2_rating: "4.4/5",
     cost_5u: 427, cost_30u: 2564, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1012,7 +1012,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   zoho_vault: {
-    editor_score: 3, editor_reasoning: { en: "Viable team option if already on Zoho One. Price is not publicly listed, so cost cannot be compared.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Viable team option if already on Zoho One. Price is not publicly listed, so cost cannot be compared.", fr: "Option d'équipe viable si vous utilisez déjà Zoho One. Le prix n'est pas affiché publiquement, donc le coût ne peut pas être comparé." },
     year_founded: 2008, g2_rating: "4.2/5",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Price not publicly listed (verify in a browser).",
@@ -1046,7 +1046,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   manageengine_pmp: {
-    editor_score: 4, editor_reasoning: { en: "Mature PAM crossover. Bundles with ADSelfService Plus.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Mature PAM crossover. Bundles with ADSelfService Plus.", fr: "Solution PAM mature à mi-chemin entre les catégories. Offert en groupe avec ADSelfService Plus." },
     year_founded: 2005, g2_rating: "4.4/5",
     cost_5u: 200, cost_30u: 800, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Licensed per administrator: Standard $595 USD/yr for 2 admins, $795 for 5, $1,495 for 10",
@@ -1080,7 +1080,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   cyberark_workforce: {
-    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader 7 years but overkill for civilian (non-government) deployments. 3-4x cost of Bitwarden Enterprise for features you don't need. Acquired by Palo Alto Networks (completed Feb 11, 2026). On May 12, 2026 Palo Alto Networks launched the Idira identity security platform, which it describes as built on CyberArk's legacy.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader 7 years but overkill for civilian (non-government) deployments. 3-4x cost of Bitwarden Enterprise for features you don't need. Acquired by Palo Alto Networks (completed Feb 11, 2026). On May 12, 2026 Palo Alto Networks launched the Idira identity security platform, which it describes as built on CyberArk's legacy.", fr: "Leader PAM selon Gartner pendant 7 ans, mais surdimensionné pour les déploiements civils (non gouvernementaux). De 3 à 4 fois le coût de Bitwarden Enterprise pour des fonctionnalités dont vous n'avez pas besoin. Acquis par Palo Alto Networks (finalisé le 11 février 2026). Le 12 mai 2026, Palo Alto Networks a lancé la plateforme de sécurité des identités Idira, qu'elle décrit comme bâtie sur l'héritage de CyberArk." },
     year_founded: 1999, g2_rating: "4.5/5",
     cost_5u: 1282, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1114,7 +1114,7 @@ const ENRICHMENT = {
     ai_features: "AI risk-based authentication",
   },
   delinea_ss: {
-    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Lighter than CyberArk. Overkill for 30u.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Lighter than CyberArk. Overkill for 30u.", fr: "Leader Gartner en PAM. Plus léger que CyberArk. Surdimensionné pour 30 u." },
     year_founded: 2001, g2_rating: "4.4/5",
     cost_5u: 1026, cost_30u: 6155, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1147,7 +1147,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   beyondtrust_ps: {
-    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Bundles remote support. Overkill at 30u. Vendor track record: Dec 2024 stolen Remote Support SaaS API key used to breach 17 customers (incl. US Treasury); Feb 2026 CVE-2026-1731 pre-auth RCE in Remote Support / PRA, exploited (CISA KEV).", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Bundles remote support. Overkill at 30u. Vendor track record: Dec 2024 stolen Remote Support SaaS API key used to breach 17 customers (incl. US Treasury); Feb 2026 CVE-2026-1731 pre-auth RCE in Remote Support / PRA, exploited (CISA KEV).", fr: "Leader PAM selon Gartner. Inclut le soutien à distance. Surdimensionné à 30 utilisateurs. Historique du fournisseur : en déc. 2024, une clé API volée du SaaS Remote Support a servi à compromettre 17 clients (dont le Trésor américain); en février 2026, CVE-2026-1731, une RCE sans authentification dans Remote Support / PRA, exploitée (CISA KEV)." },
     year_founded: 1985, g2_rating: "4.5/5",
     cost_5u: 1282, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1184,7 +1184,7 @@ const ENRICHMENT = {
     editor_score: 2,
     editor_reasoning: {
       en: "Convenient and far better than reuse, but the default sync key sits with Google, Windows storage falls to commodity infostealers, and there is no admin, sharing or audit model. Turning on on-device encryption and a screen lock helps personal use; nothing fixes the business gaps. Capped at 2 personal, 1 business.",
-      fr: "TODO_FR"
+      fr: "Pratique et bien meilleur que la réutilisation de mots de passe, mais la clé de synchronisation par défaut est détenue par Google, le stockage sous Windows tombe devant les infostealers courants, et il n'y a aucun modèle d'administration, de partage ou d'audit. Activer le chiffrement sur l'appareil et un verrouillage d'écran aide pour un usage personnel; rien ne comble les lacunes pour l'entreprise. Plafonné à 2 pour le personnel, 1 pour l'entreprise."
     },
     year_founded: 2008,
     g2_rating: "n/a",
@@ -1276,7 +1276,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "The only built-in that is end-to-end encrypted by default with keys held on trusted devices and secrets gated by the Secure Enclave. Earns the personal cap of 3. Loses points for Apple-only reach, thin sharing, no attachments, and the complete absence of admin, audit and offboarding controls. Business capped at 2.",
-      fr: "TODO_FR"
+      fr: "Le seul gestionnaire intégré chiffré de bout en bout par défaut, avec des clés conservées sur les appareils de confiance et des secrets protégés par le Secure Enclave. Mérite le plafond de 3 pour l'usage personnel. Perd des points pour sa portée limitée à Apple, son partage minimal, l'absence de pièces jointes et l'absence totale de contrôles d'administration, d'audit et de départ des employés. Plafonné à 2 pour l'usage en entreprise."
     },
     year_founded: 1976,
     g2_rating: "n/a",
@@ -1368,7 +1368,7 @@ const ENRICHMENT = {
     editor_score: 2,
     editor_reasoning: {
       en: "Inherits Chromium's storage model and its infostealer exposure, with a documented history of holding every password in cleartext memory until build 148. Gets 2 for business only because policy control and secure password deployment exist in M365 Business Premium, E3 and E5; there is still no audit log, sharing model or offboarding.",
-      fr: "TODO_FR"
+      fr: "Hérite du modèle de stockage de Chromium et de son exposition aux infostealers, avec un historique documenté de conservation de tous les mots de passe en mémoire en clair jusqu'au build 148. Obtient 2 pour l'entreprise seulement parce que le contrôle par politiques et le déploiement sécurisé de mots de passe existent dans M365 Business Premium, E3 et E5; il n'y a toujours ni journal d'audit, ni modèle de partage, ni gestion du départ des employés."
     },
     year_founded: 1975,
     g2_rating: "n/a",
@@ -1460,7 +1460,7 @@ const ENRICHMENT = {
     editor_score: 2,
     editor_reasoning: {
       en: "End-to-end encrypted sync that Mozilla cannot decrypt is a real strength, and the code is open. But the default local store is readable by anything that can copy two profile files, the Primary Password is opt-in, there is no sharing, and passkeys are delegated to the OS. Capped at 2 personal, 1 business.",
-      fr: "TODO_FR"
+      fr: "La synchronisation chiffrée de bout en bout que Mozilla ne peut pas déchiffrer est un vrai atout, et le code est ouvert. Mais le stockage local par défaut est lisible par tout ce qui peut copier deux fichiers de profil, le Primary Password est optionnel, il n'y a aucun partage, et les passkeys sont déléguées au système d'exploitation. Plafonné à 2 en usage personnel, 1 en entreprise."
     },
     year_founded: 1998,
     g2_rating: "n/a",
@@ -1552,7 +1552,7 @@ const ENRICHMENT = {
     editor_score: 2,
     editor_reasoning: {
       en: "Device-side protection benefits from Knox and biometrics, and stealer pressure on Android is lower than on Windows. But it works only on Galaxy hardware, security claims are mostly marketing-level, and there is nothing for teams. Capped at 2 personal, 1 business.",
-      fr: "TODO_FR"
+      fr: "La protection côté appareil profite de Knox et de la biométrie, et la pression des stealers est plus faible sur Android que sur Windows. Mais il ne fonctionne que sur du matériel Galaxy, les affirmations de sécurité relèvent surtout du marketing, et rien n'est prévu pour les équipes. Plafonné à 2 en usage personnel, 1 en entreprise."
     },
     year_founded: 1969,
     g2_rating: "n/a",
@@ -1644,7 +1644,7 @@ const ENRICHMENT = {
     editor_score: 5,
     editor_reasoning: {
       en: "Six premium accounts for 47.88 USD/yr (about 68$ CAD). Open source, audited, emergency access, passkeys. The 2026 price increase does not change the ranking; it is still the cheapest full-featured family plan from a vendor with no vault breach.",
-      fr: "TODO_FR"
+      fr: "Six comptes premium pour 47.88 USD/an (environ 68 $ CAD). Code source ouvert, audité, accès d'urgence, passkeys. La hausse de prix de 2026 ne change pas le classement; c'est toujours le forfait familial complet le moins cher, offert par un fournisseur sans brèche de vault."
     },
     year_founded: 2016,
     g2_rating: "4.6/5",
@@ -1729,7 +1729,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Second strongest free tier in the market. Passkeys and unlimited devices at 0$; loses a point for no TOTP, no emergency access and the 2-vault cap.",
-      fr: "TODO_FR"
+      fr: "Deuxième meilleur forfait gratuit du marché. Passkeys et appareils illimités à 0 $; perd un point pour l'absence de TOTP, d'accès d'urgence et pour le plafond de 2 vaults."
     },
     year_founded: 2023,
     g2_rating: "n/a",
@@ -1813,7 +1813,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Feature-complete personal tier with emergency access and unlimited aliases. Costs nearly double Bitwarden Premium at renewal, so it wins only if aliases or the Proton bundle matter.",
-      fr: "TODO_FR"
+      fr: "Palier personnel complet, avec accès d'urgence et alias illimités. Coûte presque le double de Bitwarden Premium au renouvellement, donc il ne l'emporte que si les alias ou le bundle Proton comptent."
     },
     year_founded: 2023,
     g2_rating: "n/a",
@@ -1897,7 +1897,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Solid family plan with Plus features for six people. Second to Bitwarden Families on price and on self-host escape hatch; ahead on aliases.",
-      fr: "TODO_FR"
+      fr: "Bon forfait familial avec les fonctions Plus pour six personnes. Deuxième derrière Bitwarden Families pour le prix et pour la porte de sortie en auto-hébergement; devant pour les alias."
     },
     year_founded: 2023,
     g2_rating: "n/a",
@@ -1982,7 +1982,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Modern crypto and good apps, but closed source, promo-driven pricing with opaque renewals, and a free tier crippled to one device session.",
-      fr: "TODO_FR"
+      fr: "Cryptographie moderne et bonnes applications, mais code fermé, prix dictés par les promotions avec renouvellements opaques, et un forfait gratuit limité à une seule session d'appareil."
     },
     year_founded: 2019,
     g2_rating: "n/a",
@@ -2035,7 +2035,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Comparable price to Bitwarden Families on the intro term, with less transparency (closed source, promo renewals).",
-      fr: "TODO_FR"
+      fr: "Prix comparable à Bitwarden Families pour la période d'introduction, mais moins transparent (code fermé, renouvellements à tarif promotionnel)."
     },
     year_founded: 2019,
     g2_rating: "n/a",
@@ -2120,7 +2120,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Technically strong and never breached, but at about 65 USD/yr with no free tier it is hard to justify against Bitwarden Premium or Proton Pass Plus.",
-      fr: "TODO_FR"
+      fr: "Techniquement solide et jamais compromis, mais à environ 65 USD/an et sans forfait gratuit, difficile à justifier face à Bitwarden Premium ou Proton Pass Plus."
     },
     year_founded: 2009,
     g2_rating: "n/a",
@@ -2173,7 +2173,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "The 10-seat cap is unique; under 7 people Bitwarden Families is half the price.",
-      fr: "TODO_FR"
+      fr: "Le plafond de 10 places est unique; à moins de 7 personnes, Bitwarden Families coûte la moitié du prix."
     },
     year_founded: 2009,
     g2_rating: "n/a",
@@ -2227,7 +2227,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Unbeatable price and emergency access included, but closed source, a single dated audit and a one-device free tier keep it mid-pack.",
-      fr: "TODO_FR"
+      fr: "Prix imbattable et accès d'urgence inclus, mais le code fermé, un seul audit déjà ancien et un forfait gratuit limité à un appareil le maintiennent dans le milieu du peloton."
     },
     year_founded: 1999,
     g2_rating: "n/a",
@@ -2311,7 +2311,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Lowest family price found. Fewer seats and less transparency than Bitwarden Families.",
-      fr: "TODO_FR"
+      fr: "Prix familial le plus bas trouvé. Moins de postes et moins de transparence que Bitwarden Families."
     },
     year_founded: 1999,
     g2_rating: "n/a",
@@ -2394,7 +2394,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Unique data-custody model with real compliance attestations and a one-time licence. Loses a point for closed source and no emergency access.",
-      fr: "TODO_FR"
+      fr: "Modèle de garde des données unique, avec de réelles attestations de conformité et une licence unique. Perd un point pour son code fermé et l'absence d'accès d'urgence."
     },
     year_founded: 2011,
     g2_rating: "4.4/5",
@@ -2448,7 +2448,7 @@ const ENRICHMENT = {
     editor_score: 1,
     editor_reasoning: {
       en: "Disqualified: 2022 vault theft with downstream crypto losses, ICO fine in Dec 2025, and another data incident in June 2026. Priced the same as or above safer options.",
-      fr: "TODO_FR"
+      fr: "Disqualifié : vol de vaults en 2022 avec des pertes en cryptomonnaie en aval, amende de l'ICO en déc. 2025 et un autre incident de données en juin 2026. Prix identique ou supérieur à des options plus sûres."
     },
     year_founded: 2008,
     g2_rating: "3.5/5",
@@ -2502,7 +2502,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Best-featured Apple KDBX client, but the 2025 acquisition by an app-portfolio company and slower updates since make KeePassium the safer default.",
-      fr: "TODO_FR"
+      fr: "Client KDBX Apple le plus riche en fonctions, mais l'acquisition en 2025 par une société de portefeuille d'applications et des mises à jour plus lentes depuis font de KeePassium le choix par défaut le plus sûr."
     },
     year_founded: 2014,
     g2_rating: "n/a",
@@ -2586,7 +2586,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Clean, open source, independent, and the free tier already covers passkeys and sync. The recommended Apple companion to KeePassXC.",
-      fr: "TODO_FR"
+      fr: "Propre, open source, indépendant, et le forfait gratuit couvre déjà les passkeys et la synchronisation. Le compagnon Apple recommandé pour KeePassXC."
     },
     year_founded: 2018,
     g2_rating: "n/a",
@@ -2670,7 +2670,7 @@ const ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "The reference Android KDBX client: free, GPL, current passkey support. Same caveat as KeePassXC: sync and recovery are on you.",
-      fr: "TODO_FR"
+      fr: "Le client KDBX de référence pour Android : gratuit, GPL, prise en charge actuelle des passkeys. Même réserve que KeePassXC : la synchronisation et la récupération reposent sur vous."
     },
     year_founded: 2017,
     g2_rating: "n/a",
@@ -2754,7 +2754,7 @@ const ENRICHMENT = {
     editor_score: 3,
     editor_reasoning: {
       en: "Most credible newcomer of 2026 with real users and a steady release cadence. Score capped until the audit, 1.0 and family sharing ship.",
-      fr: "TODO_FR"
+      fr: "Nouveau venu le plus crédible de 2026, avec de vrais utilisateurs et un rythme de publication régulier. Score plafonné jusqu'à l'audit, la 1.0 et le partage familial."
     },
     year_founded: 2024,
     g2_rating: "n/a",
@@ -2839,7 +2839,7 @@ const ENRICHMENT = {
     editor_score: 2,
     editor_reasoning: {
       en: "Credible design (no vendor server, Argon2id, AES-256-GCM, open source GPL-3.0) from a solo maintainer, but pre-1.0 with no independent audit. Watchlist: revisit at 1.0 with an audit report.",
-      fr: "TODO_FR"
+      fr: "Conception crédible (aucun serveur de fournisseur, Argon2id, AES-256-GCM, code source ouvert GPL-3.0) par un mainteneur solo, mais pré-1.0 et sans audit indépendant. À surveiller: à réévaluer à la 1.0 avec un rapport d'audit."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -2923,10 +2923,10 @@ const ENRICHMENT = {
     score_watch: { en: [], fr: [] }
   },
   nordpass_enterprise: {
-    editor_score: null,
+    editor_score: 3,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "Closes the NordPass Business gap by adding Entra ID SSO and SCIM, and holds SOC 2 Type 2, ISO 27001 and HIPAA. There is no Canadian data region and no self-host option, so a Law 25 PIA is needed, and the source is closed.",
+      fr: "Comble l'écart de NordPass Business en ajoutant le SSO Entra ID et SCIM, et détient SOC 2 Type 2, ISO 27001 et HIPAA. Aucune région de données canadienne ni option d'auto-hébergement, donc une EFVP est requise pour la Loi 25, et le code est fermé."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -2935,7 +2935,11 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "3/5: adds Entra ID SSO and SCIM to NordPass with SOC 2 and ISO 27001; no Canadian data region, no self-host and closed source.", "fr": "3/5 : ajoute le SSO Entra ID et SCIM à NordPass avec SOC 2 et ISO 27001; pas de région de données canadienne, pas d'auto-hébergement et code fermé."},
+    score_earned: {"en": ["SOC 2 Type 2, ISO 27001 and HIPAA", "Entra ID SSO plus user and group provisioning via Entra ID and Okta", "Splunk and Microsoft Sentinel integrations, passkeys and a French interface"], "fr": ["SOC 2 Type 2, ISO 27001 et HIPAA", "SSO Entra ID et provisionnement des utilisateurs et groupes via Entra ID et Okta", "Intégrations Splunk et Microsoft Sentinel, passkeys et interface en français"]},
+    score_missing: {"en": ["No Canadian data region, so a Law 25 PIA is needed", "No self-host option and closed source", "About 3,072 CAD/yr for 30 users, close to Bitwarden Enterprise, with a 5-user minimum"], "fr": ["Aucune région de données canadienne, donc une EFVP est requise pour la Loi 25", "Aucune option d'auto-hébergement et code fermé", "Environ 3 072 CAD/an pour 30 utilisateurs, près de Bitwarden Enterprise, avec un minimum de 5 utilisateurs"]},
+    score_watch: { en: [], fr: [] }
   },
 
   // ---- v19 merge pass (L1) ----
@@ -2994,7 +2998,7 @@ const ENRICHMENT = {
 
   // ============ L2 ============
   infisical_sh: {
-    editor_score: 5, editor_reasoning: { en: "MIT core, K8s-friendly. SSO, SCIM and gateways need an Enterprise license. An established homelab default.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "MIT core, K8s-friendly. SSO, SCIM and gateways need an Enterprise license. An established homelab default.", fr: "Noyau MIT, compatible K8s. SSO, SCIM et gateways exigent une licence Enterprise. Un choix par défaut bien établi pour les homelabs." },
     year_founded: 2022, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 license; runs on existing infra",
@@ -3028,7 +3032,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   infisical_cloud: {
-    editor_score: 3, editor_reasoning: { en: "$240 USD/identity/yr is steep when the self-hosted core is free (SH needs an Enterprise license for SSO/SCIM).", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "$240 USD/identity/yr is steep when the self-hosted core is free (SH needs an Enterprise license for SSO/SCIM).", fr: "240 $ USD/identité/an, c'est cher alors que le noyau auto-hébergé est gratuit (la version SH exige une licence Enterprise pour SSO/SCIM)." },
     year_founded: 2022, g2_rating: "n/a",
     cost_5u: 1710, cost_30u: 10258, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3060,7 +3064,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   vault_oss: {
-    editor_score: 3, editor_reasoning: { en: "Enterprise-grade dynamic secrets but BSL license controversy post-IBM. Heavy ops.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Enterprise-grade dynamic secrets but BSL license controversy post-IBM. Heavy ops.", fr: "Secrets dynamiques de calibre entreprise, mais controverse sur la licence BSL après IBM. Exploitation lourde." },
     year_founded: 2015, g2_rating: "4.4/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "BSL license (not pure OSS since 2023)",
@@ -3094,7 +3098,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   hcp_vault: {
-    editor_score: 3, editor_reasoning: { en: "Managed Vault without Raft pain. Expensive at scale.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Managed Vault without Raft pain. Expensive at scale.", fr: "Vault géré sans les maux de tête de Raft. Coûteux à grande échelle." },
     year_founded: 2015, g2_rating: "4.4/5",
     cost_5u: 7693, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3126,7 +3130,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   doppler: {
-    editor_score: 3, editor_reasoning: { en: "Best developer UX. Premium price. TLS-only (not e2e).", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Best developer UX. Premium price. TLS-only (not e2e).", fr: "Meilleure expérience développeur. Prix premium. TLS seulement (pas de e2e)." },
     year_founded: 2019, g2_rating: "4.7/5",
     cost_5u: 1795, cost_30u: 10771, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3158,7 +3162,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_secrets_manager: {
-    editor_score: 5, editor_reasoning: { en: "Best L2 fit if you have Bitwarden L1. $513 to $3,077 CAD/yr (5 to 30 users, Teams) unified vendor story.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Best L2 fit if you have Bitwarden L1. $513 to $3,077 CAD/yr (5 to 30 users, Teams) unified vendor story.", fr: "Meilleur choix L2 si vous avez Bitwarden en L1. De 513 $ à 3 077 $ CAD/an (5 à 30 utilisateurs, Teams), histoire de fournisseur unifié." },
     year_founded: 2023, g2_rating: "n/a",
     cost_5u: 513, cost_30u: 3077, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3191,7 +3195,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   op_developer: {
-    editor_score: 5, editor_reasoning: { en: "Bundled with 1P Business at $0 extra. Best CLI (op) in class.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Bundled with 1P Business at $0 extra. Best CLI (op) in class.", fr: "Inclus avec 1P Business sans frais supplémentaires (0 $). Meilleur CLI (op) de sa catégorie." },
     year_founded: 2018, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with 1Password Business ($8.99/u/mo for L1)",
@@ -3225,7 +3229,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   keeper_secrets: {
-    editor_score: 4, editor_reasoning: { en: "FedRAMP High at L2, unique. Add-on cost on top of Keeper L1.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "FedRAMP High at L2, unique. Add-on cost on top of Keeper L1.", fr: "FedRAMP High au niveau L2, unique. Coût en supplément par-dessus Keeper L1." },
     year_founded: 2020, g2_rating: "n/a",
     cost_5u: 171, cost_30u: 1026, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3258,7 +3262,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   aws_sm: {
-    editor_score: 4, editor_reasoning: { en: "AWS-native architecture (NOT built on HashiCorp Vault). Uses AWS KMS for encryption, IAM for access control. Montreal region available (Law 25 friendly). AWS-only lock-in. Per-secret pricing creates a security anti-pattern at scale (incentivizes consolidating secrets).", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "AWS-native architecture (NOT built on HashiCorp Vault). Uses AWS KMS for encryption, IAM for access control. Montreal region available (Law 25 friendly). AWS-only lock-in. Per-secret pricing creates a security anti-pattern at scale (incentivizes consolidating secrets).", fr: "Architecture native AWS (NON bâtie sur HashiCorp Vault). Utilise AWS KMS pour le chiffrement et IAM pour le contrôle d'accès. Région de Montréal disponible (compatible avec la Loi 25). Dépendance exclusive à AWS. La tarification par secret crée un anti-patron de sécurité à grande échelle (incite à regrouper les secrets)." },
     year_founded: 2018, g2_rating: "4.4/5",
     cost_5u: 33, cost_30u: 200, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$0.40/secret/mo + $0.05/10k API calls",
@@ -3292,7 +3296,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   azure_kv: {
-    editor_score: 5, editor_reasoning: { en: "Azure-native architecture (NOT built on HashiCorp Vault). Uses Azure Key Vault for encryption, Entra ID for access control. Canada Central (Toronto) + Canada East available. Perfect for shops on M365 stack. Complement to Infisical/Vault, not replacement.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Azure-native architecture (NOT built on HashiCorp Vault). Uses Azure Key Vault for encryption, Entra ID for access control. Canada Central (Toronto) + Canada East available. Perfect for shops on M365 stack. Complement to Infisical/Vault, not replacement.", fr: "Architecture native Azure (PAS basée sur HashiCorp Vault). Utilise Azure Key Vault pour le chiffrement et Entra ID pour le contrôle d'accès. Canada Central (Toronto) et Canada East disponibles. Parfait pour les organisations sur la pile M365. Complément d'Infisical/Vault, pas un remplacement." },
     year_founded: 2015, g2_rating: "4.4/5",
     cost_5u: 10, cost_30u: 50, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$0.03/10k ops; free first 10k/mo",
@@ -3326,7 +3330,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   gcp_sm: {
-    editor_score: 4, editor_reasoning: { en: "GCP-native architecture (NOT built on HashiCorp Vault). Uses Google Cloud KMS for encryption, IAM for access control. Montreal + Toronto regions. GCP-only lock-in.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "GCP-native architecture (NOT built on HashiCorp Vault). Uses Google Cloud KMS for encryption, IAM for access control. Montreal + Toronto regions. GCP-only lock-in.", fr: "Architecture native GCP (PAS basée sur HashiCorp Vault). Utilise Google Cloud KMS pour le chiffrement et IAM pour le contrôle d'accès. Régions de Montréal et de Toronto. Enfermement exclusif dans GCP." },
     year_founded: 2020, g2_rating: "4.5/5",
     cost_5u: 10, cost_30u: 30, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$0.06/version/mo + $0.03/10k ops",
@@ -3360,7 +3364,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   conjur_oss: {
-    editor_score: 2, editor_reasoning: { en: "Enterprise pedigree but ops-heavy. Master/standby manual failover in CE.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Enterprise pedigree but ops-heavy. Master/standby manual failover in CE.", fr: "Pedigree d'entreprise, mais lourd à exploiter. Basculement manuel master/standby dans la CE." },
     year_founded: 2017, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -3392,7 +3396,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   conjur_ent: {
-    editor_score: 3, editor_reasoning: { en: "Pairs with CyberArk PAM. Auto failover. Quote-based pricing.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Pairs with CyberArk PAM. Auto failover. Quote-based pricing.", fr: "Se jumelle à CyberArk PAM. Basculement automatique. Prix sur soumission." },
     year_founded: 2017, g2_rating: "n/a",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
@@ -3425,7 +3429,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   akeyless: {
-    editor_score: 4, editor_reasoning: { en: "FedRAMP Class D (High) at L2 is strong. Free for 5 clients and 500 static secrets.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "FedRAMP Class D (High) at L2 is strong. Free for 5 clients and 500 static secrets.", fr: "FedRAMP Class D (High) au niveau L2, un solide atout. Gratuit pour 5 clients et 500 secrets statiques." },
     year_founded: 2018, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free: 5 clients, 500 static secrets; Enterprise quote-based",
@@ -3459,10 +3463,10 @@ const ENRICHMENT = {
   },
   // ---- v19 additions (L2) ----
   openbao: {
-    editor_score: null,
+    editor_score: 4,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "MPL 2.0 fork of Vault under Linux Foundation and OpenSSF governance, with namespaces and other former Enterprise-only features free. You run the infrastructure, support is community only, and 2.7 introduced breaking changes that need a planned upgrade.",
+      fr: "Fork de Vault sous licence MPL 2.0, gouverné par la Linux Foundation et l'OpenSSF, avec les namespaces et d'autres fonctions autrefois réservées à Enterprise offerts gratuitement. Vous gérez l'infrastructure, le soutien est communautaire seulement, et la version 2.7 apporte des changements incompatibles qui exigent une mise à niveau planifiée."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -3471,13 +3475,17 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "4/5: free, OSI-licensed Vault fork with namespaces and Raft HA; you run it yourself, community support only, and 2.7 has breaking changes.", "fr": "4/5 : fork de Vault gratuit sous licence OSI avec namespaces et HA Raft; vous l'exploitez vous-même, soutien communautaire seulement, et la 2.7 apporte des changements incompatibles."},
+    score_earned: {"en": ["MPL 2.0 license under neutral Linux Foundation and OpenSSF governance", "Namespaces and other former Enterprise-only features included at 0 cost", "Raft HA, Vault-compatible API and Kubernetes-native deployment"], "fr": ["Licence MPL 2.0 sous gouvernance neutre de la Linux Foundation et de l'OpenSSF", "Namespaces et autres fonctions autrefois réservées à Enterprise incluses sans frais", "HA Raft, API compatible avec Vault et déploiement natif Kubernetes"]},
+    score_missing: {"en": ["You run the infrastructure, with the same learning curve as Vault", "Community support only unless you buy third-party support", "2.7 moved LDAP auth and several cloud auto-unseal mechanisms to external plugins and removed the file storage backend", "No SCIM"], "fr": ["Vous gérez l'infrastructure, avec la même courbe d'apprentissage que Vault", "Soutien communautaire seulement, sauf achat de soutien tiers", "La 2.7 a déplacé l'authentification LDAP et plusieurs mécanismes d'auto-unseal infonuagiques vers des plugins externes et retiré le backend de stockage par fichiers", "Pas de SCIM"]},
+    score_watch: { en: [], fr: [] }
   },
   gitlab_secrets_manager: {
-    editor_score: null,
+    editor_score: 3,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "Pipeline secrets scoped by project, branch and environment, built on OpenBao, with audit events and no new vendor for GitLab Premium and Ultimate shops. It is a metered paid add-on (credits per secret and per read), has no dynamic credentials yet, and the GitLab.com region is not stated.",
+      fr: "Secrets de pipeline limités par projet, branche et environnement, bâtis sur OpenBao, avec événements d'audit et aucun nouveau fournisseur pour les équipes GitLab Premium et Ultimate. C'est un module payant à la consommation (crédits par secret et par lecture), sans identifiants dynamiques pour l'instant, et la région de GitLab.com n'est pas précisée."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -3486,12 +3494,16 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "3/5: native CI/CD secrets for GitLab Premium and Ultimate with audit events; metered per secret and per read, no dynamic credentials yet.", "fr": "3/5 : secrets CI/CD natifs pour GitLab Premium et Ultimate avec événements d'audit; facturation par secret et par lecture, pas d'identifiants dynamiques pour l'instant."},
+    score_earned: {"en": ["Scoped access by project, branch and environment, with AES-256-GCM at rest and audit events", "Inherits GitLab SSO and secret detection, so no separate vendor", "External Secrets Operator and Terraform/OpenTofu integrations"], "fr": ["Accès limité par projet, branche et environnement, avec AES-256-GCM au repos et événements d'audit", "Hérite du SSO et de la détection de secrets de GitLab, donc aucun fournisseur de plus", "Intégrations External Secrets Operator et Terraform/OpenTofu"]},
+    score_missing: {"en": ["No dynamic credentials yet", "Metered: 1 credit per stored secret per month plus 1 credit per 2,500 reads, so model the cost first", "Premium or Ultimate required; GitLab.com region not stated, Canadian residency only with Self-Managed"], "fr": ["Pas d'identifiants dynamiques pour l'instant", "Facturation à la consommation : 1 crédit par secret stocké par mois plus 1 crédit par 2 500 lectures, donc modélisez le coût d'abord", "Premium ou Ultimate requis; région de GitLab.com non précisée, résidence canadienne seulement avec Self-Managed"]},
+    score_watch: { en: [], fr: [] }
   },
 
   // ============ L3 ============
   entra_free: {
-    editor_score: 5, editor_reasoning: { en: "Free with any M365. Sufficient for a 5-user SMB basics. SSPR limited to cloud users (no AD writeback).", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Free with any M365. Sufficient for a 5-user SMB basics. SSPR limited to cloud users (no AD writeback).", fr: "Gratuit avec tout M365. Suffisant pour les besoins de base d'une PME de 5 utilisateurs. SSPR limité aux utilisateurs infonuagiques (pas de writeback AD)." },
     year_founded: 2013, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with any M365 subscription",
@@ -3526,7 +3538,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   entra_p1: {
-    editor_score: 5, editor_reasoning: { en: "Included free in M365 Business Premium, E3, F1, F3, and EMS E3. If an SMB on Business Premium ($22 USD/u/mo) or E3 ($36), you already pay for P1. Adds Conditional Access, MFA enforcement, AD writeback (for SSPR), App Proxy, and risk-based sign-in detection.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Included free in M365 Business Premium, E3, F1, F3, and EMS E3. If an SMB on Business Premium ($22 USD/u/mo) or E3 ($36), you already pay for P1. Adds Conditional Access, MFA enforcement, AD writeback (for SSPR), App Proxy, and risk-based sign-in detection.", fr: "Inclus sans frais dans M365 Business Premium, E3, F1, F3 et EMS E3. Si une PME utilise Business Premium (22 $ USD/u/mois) ou E3 (36 $), elle paie déjà pour P1. Ajoute Conditional Access, l'application de MFA, l'écriture différée AD (pour SSPR), App Proxy et la détection de connexions basée sur le risque." },
     year_founded: 2008, g2_rating: "4.5/5",
     cost_5u: 598, cost_30u: 3590, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Standalone: $7 USD/u/mo. INCLUDED IN: M365 Business Premium, M365 E3, M365 F1, M365 F3, EMS E3. NOT in Business Basic/Standard or any Office 365 SKU. E3 is $39/u/mo, Business Premium price held.",
@@ -3561,7 +3573,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   entra_p2: {
-    editor_score: 4, editor_reasoning: { en: "Identity Protection + PIM + access reviews. Maximum identity security. INCLUDED in M365 E5 ($60 since July 2026) and EMS E5. Standalone $10 USD/u/mo. Worth it for risk-based Conditional Access and Privileged Identity Management.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Identity Protection + PIM + access reviews. Maximum identity security. INCLUDED in M365 E5 ($60 since July 2026) and EMS E5. Standalone $10 USD/u/mo. Worth it for risk-based Conditional Access and Privileged Identity Management.", fr: "Identity Protection + PIM + révisions d'accès. Sécurité d'identité maximale. INCLUS dans M365 E5 (60 $ depuis juillet 2026) et EMS E5. 10 $ USD/u/mois à l'unité. Vaut le coup pour l'accès conditionnel basé sur le risque et Privileged Identity Management." },
     year_founded: 2008, g2_rating: "4.5/5",
     cost_5u: 855, cost_30u: 5129, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Standalone: $10 USD/u/mo. INCLUDED IN: M365 E5, EMS E5. NOT in M365 E3 (must add standalone or upgrade to E5). For seats needing only P2 (admins/devs), M365 E3 + standalone P2 ($49/u/mo) is cheaper than E5 ($60).",
@@ -3596,7 +3608,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   okta: {
-    editor_score: 3, editor_reasoning: { en: "Gartner Leader but 2022+2023 breaches a concern. Only consider if NOT on M365.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Gartner Leader but 2022+2023 breaches a concern. Only consider if NOT on M365.", fr: "Leader Gartner, mais les brèches de 2022 et 2023 sont préoccupantes. À considérer seulement si vous n'êtes PAS sur M365." },
     year_founded: 2009, g2_rating: "4.5/5",
     cost_5u: 2137, cost_30u: 3077, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: "Okta Verify", mobile_android: "Okta Verify",
@@ -3630,7 +3642,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   google_workspace_id: {
-    editor_score: 4, editor_reasoning: { en: "Strong if on Workspace. Multi-region.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Strong if on Workspace. Multi-region.", fr: "Solide si vous êtes sur Workspace. Multirégion." },
     year_founded: 2006, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Bundled with Workspace",
@@ -3665,7 +3677,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   jumpcloud: {
-    editor_score: 4, editor_reasoning: { en: "All-in-one IdP + MDM + light PWM. SMB consolidation play.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "All-in-one IdP + MDM + light PWM. SMB consolidation play.", fr: "IdP, MDM et PWM léger tout-en-un. Stratégie de consolidation pour les PME." },
     year_founded: 2012, g2_rating: "4.6/5",
     cost_5u: 940, cost_30u: 5642, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Device Management listed at $9/user/mo billed annually ($11 billed monthly); Platform Essentials capped at 300 users",
@@ -3700,7 +3712,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   authentik: {
-    editor_score: 5, editor_reasoning: { en: "Best self-hosted OIDC bridge for a personal homelab. Visual flow builder. K8s-friendly.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Best self-hosted OIDC bridge for a personal homelab. Visual flow builder. K8s-friendly.", fr: "Meilleur pont OIDC auto-hébergé pour un homelab personnel. Générateur de flux visuel. Compatible K8s." },
     year_founded: 2020, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 license; MIT",
@@ -3734,7 +3746,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   authelia: {
-    editor_score: 4, editor_reasoning: { en: "Lightest IdP for homelab. ForwardAuth with Traefik.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Lightest IdP for homelab. ForwardAuth with Traefik.", fr: "IdP le plus léger pour un homelab. ForwardAuth avec Traefik." },
     year_founded: 2019, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$0 + minimal infra (30 MB RAM)",
@@ -3768,7 +3780,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   keycloak: {
-    editor_score: 3, editor_reasoning: { en: "Most mature OSS IdP. Heavy. Need dedicated team.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Most mature OSS IdP. Heavy. Need dedicated team.", fr: "IdP OSS le plus mature. Lourd. Nécessite une équipe dédiée." },
     year_founded: 2014, g2_rating: "4.3/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 license; JVM 1GB+ RAM",
@@ -3803,7 +3815,7 @@ const ENRICHMENT = {
   },
   // ============ L4 ============
   entra_sspr: {
-    editor_score: 5, editor_reasoning: { en: "Already paid for via M365. The default. AD writeback requires P1.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Already paid for via M365. The default. AD writeback requires P1.", fr: "Déjà payé via M365. Le choix par défaut. Le writeback AD exige P1." },
     year_founded: 2014, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Reset included with M365 Business Standard/Premium or Entra P1/P2; AD writeback needs Business Premium or P1 ($7 USD/u/mo)",
@@ -3838,7 +3850,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   specops_ureset: {
-    editor_score: 4, editor_reasoning: { en: "Richer MFA than Entra. 20+ identity methods. Hybrid AD-friendly.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Richer MFA than Entra. 20+ identity methods. Hybrid AD-friendly.", fr: "MFA plus riche qu'Entra. 20+ méthodes d'identité. Adapté à AD hybride." },
     year_founded: 2001, g2_rating: "4.5/5",
     cost_5u: 342, cost_30u: 2052, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: "Specops Authenticator", mobile_android: "Specops Authenticator",
@@ -3872,7 +3884,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   manageengine_sspr: {
-    editor_score: 4, editor_reasoning: { en: "20+ MFA methods. Cheaper than Specops. Free edition limited to 50 domain users.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "20+ MFA methods. Cheaper than Specops. Free edition limited to 50 domain users.", fr: "Plus de 20 méthodes MFA. Moins cher que Specops. L'édition gratuite est limitée à 50 utilisateurs de domaine." },
     year_founded: 2005, g2_rating: "4.4/5",
     cost_5u: 220, cost_30u: 848, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free edition: ≤50 domain users",
@@ -3906,7 +3918,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   portalguard: {
-    editor_score: 3, editor_reasoning: { en: "IGA-focused. Heavier than uReset.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "IGA-focused. Heavier than uReset.", fr: "Axé sur l'IGA. Plus lourd que uReset." },
     year_founded: 2007, g2_rating: "n/a",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
@@ -3939,7 +3951,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   fastpass_sspr: {
-    editor_score: 3, editor_reasoning: { en: "Functional, smaller player.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Functional, smaller player.", fr: "Fonctionnel, acteur plus petit." },
     year_founded: 2000, g2_rating: "n/a",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
@@ -3972,7 +3984,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   avatier_pwm: {
-    editor_score: 3, editor_reasoning: { en: "Full IGA suite. Voice recognition unique. Quote-based.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Full IGA suite. Voice recognition unique. Quote-based.", fr: "Suite IGA complète. Reconnaissance vocale unique. Prix sur soumission." },
     year_founded: 1997, g2_rating: "4.6/5 (31)",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
@@ -4007,7 +4019,7 @@ const ENRICHMENT = {
   },
   // ============ L5 ============
   onetimesecret: {
-    editor_score: 3, editor_reasoning: { en: "Veteran. Server-side encryption (server CAN decrypt), not true e2e. Use Yopass for that.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Veteran. Server-side encryption (server CAN decrypt), not true e2e. Use Yopass for that.", fr: "Vétéran. Chiffrement côté serveur (le serveur PEUT déchiffrer), pas du vrai e2e. Utilisez Yopass pour cela." },
     year_founded: 2012, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 60,
     cost_note: "Free SaaS; SH also free",
@@ -4040,7 +4052,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   yopass: {
-    editor_score: 5, editor_reasoning: { en: "True e2e: client-side PGP/AES-256. Server never sees plaintext. CISO favorite.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "True e2e: client-side PGP/AES-256. Server never sees plaintext. CISO favorite.", fr: "Vrai e2e : PGP/AES-256 côté client. Le serveur ne voit jamais le texte en clair. Favori des CISO." },
     year_founded: 2014, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 60,
     cost_note: "Free SH (Apache 2.0); Go binary + Memcached/Redis/Valkey. Business license needed for OIDC, theming, audit logging, secret requests, read receipts, webhooks",
@@ -4073,7 +4085,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   cryptgeon: {
-    editor_score: 4, editor_reasoning: { en: "Rust = small attack surface. Modern UI. Client-side encrypted.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Rust = small attack surface. Modern UI. Client-side encrypted.", fr: "Rust = surface d'attaque réduite. Interface moderne. Chiffré côté client." },
     year_founded: 2021, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 60,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4105,7 +4117,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   hemmelig: {
-    editor_score: 4, editor_reasoning: { en: "Best-looking UI. Client-side encrypted (AES-256-GCM). Self-host repo archived Oct 2026 and license is no longer MIT, so treat as unmaintained.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Best-looking UI. Client-side encrypted (AES-256-GCM). Self-host repo archived Oct 2026 and license is no longer MIT, so treat as unmaintained.", fr: "Plus belle interface. Chiffré côté client (AES-256-GCM). Le dépôt auto-hébergé a été archivé en oct. 2026 et la licence n'est plus MIT, donc à considérer comme non maintenu." },
     year_founded: 2020, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 60,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4137,7 +4149,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   privatebin: {
-    editor_score: 4, editor_reasoning: { en: "Veteran PHP project. Pastebin-style. Client-side encrypted.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Veteran PHP project. Pastebin-style. Client-side encrypted.", fr: "Projet PHP vétéran. De type pastebin. Chiffré côté client." },
     year_founded: 2012, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 60,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4169,7 +4181,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   password_pusher: {
-    editor_score: 4, editor_reasoning: { en: "Audit log per secret view on all plans. Server-side encrypted (not e2e).", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Audit log per secret view on all plans. Server-side encrypted (not e2e).", fr: "Journal d'audit par consultation de secret sur tous les forfaits. Chiffré côté serveur (pas de e2e)." },
     year_founded: 2014, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 130, cost_infra_5u: 0, cost_infra_30u: 60,
     cost_note: "Free SaaS/SH; Solo $19/mo branding, Team $29/mo, Organization $49/mo adds OIDC SSO (USD)",
@@ -4202,7 +4214,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   scrt_link: {
-    editor_score: 3, editor_reasoning: { en: "Client-side encrypted. Open source (MIT). API on Top Secret tier. Switzerland.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Client-side encrypted. Open source (MIT). API on Top Secret tier. Switzerland.", fr: "Chiffré côté client. Open source (MIT). API au palier Top Secret. Suisse." },
     year_founded: 2020, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 130, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free 150 chars/24h; Secret $1/mo, Top Secret $5/mo (API); Business quote",
@@ -4235,7 +4247,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   privnote: {
-    editor_score: 3, editor_reasoning: { en: "Veteran. Recipients know the brand. Notes are encrypted in the browser per the vendor, not independently verified.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Veteran. Recipients know the brand. Notes are encrypted in the browser per the vendor, not independently verified.", fr: "Vétéran. Les destinataires connaissent la marque. Les notes sont chiffrées dans le navigateur selon le fournisseur, sans vérification indépendante." },
     year_founded: 2008, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4267,7 +4279,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   vaulted_fyi: {
-    editor_score: 3, editor_reasoning: { en: "Modern SaaS by a solo developer. Client-side AES-256-GCM. No compliance attestations.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Modern SaaS by a solo developer. Client-side AES-256-GCM. No compliance attestations.", fr: "SaaS moderne d'un développeur solo. AES-256-GCM côté client. Aucune attestation de conformité." },
     year_founded: 2022, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4299,7 +4311,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   bw_send: {
-    editor_score: 5, editor_reasoning: { en: "Already in your stack if Bitwarden L1. Free with any tier. No new tool needed.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Already in your stack if Bitwarden L1. Free with any tier. No new tool needed.", fr: "Déjà dans votre pile si vous utilisez Bitwarden en L1. Gratuit avec tous les paliers. Aucun nouvel outil requis." },
     year_founded: 2020, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with Bitwarden (any tier)",
@@ -4333,7 +4345,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   op_item_sharing: {
-    editor_score: 5, editor_reasoning: { en: "Free with 1P. 20 guest accounts in Business = unique value.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Free with 1P. 20 guest accounts in Business = unique value.", fr: "Gratuit avec 1P. 20 comptes invités dans Business = valeur unique." },
     year_founded: 2021, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with 1Password (any tier)",
@@ -4367,7 +4379,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   keeper_one_time_share: {
-    editor_score: 4, editor_reasoning: { en: "Free with Keeper. FedRAMP-inherited.", fr: "TODO_FR" },
+    editor_score: 4, editor_reasoning: { en: "Free with Keeper. FedRAMP-inherited.", fr: "Gratuit avec Keeper. Hérite de FedRAMP." },
     year_founded: 2021, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with Keeper Business+",
@@ -4401,7 +4413,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   specops_pp: {
-    editor_score: 5, editor_reasoning: { en: "Closes a real gap in M365 stacks: blocks weak/breached passwords at AD policy level before they enter AD. Pairs naturally with Entra Password Protection cloud-side. Strong control for an engineering firm.", fr: "TODO_FR" },
+    editor_score: 5, editor_reasoning: { en: "Closes a real gap in M365 stacks: blocks weak/breached passwords at AD policy level before they enter AD. Pairs naturally with Entra Password Protection cloud-side. Strong control for an engineering firm.", fr: "Comble une vraie lacune dans les environnements M365 : bloque les mots de passe faibles ou compromis au niveau de la politique AD avant qu'ils n'entrent dans AD. Se marie naturellement avec Entra Password Protection côté cloud. Contrôle solide pour une firme d'ingénierie." },
     year_founded: 2001, g2_rating: "4.5/5",
     cost_5u: 1200, cost_30u: 1795, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based; typical $200-300/u/yr at 5-30u",
@@ -4438,10 +4450,10 @@ const ENRICHMENT = {
   },
   // ---- v19 additions (L6) ----
   certkit: {
-    editor_score: null,
+    editor_score: 3,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "Flat-priced CLM aimed at shrinking TLS lifetimes, with central ACME issuance and an agent for IIS, Nginx, Apache, HAProxy and several appliances, from about 1,693 CAD/yr. No SOC 2 or ISO attestation is published and the hosting region is not disclosed, so check it before use under Law 25.",
+      fr: "CLM à prix fixe conçu pour les durées de vie TLS qui raccourcissent, avec émission ACME centralisée et un agent pour IIS, Nginx, Apache, HAProxy et plusieurs appliances, à partir d'environ 1 693 CAD/an. Aucune attestation SOC 2 ou ISO n'est publiée et la région d'hébergement n'est pas divulguée; vérifiez-la avant l'usage sous la Loi 25."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -4450,15 +4462,19 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "3/5: affordable CLM with central ACME issuance and a lightweight agent; no SOC 2 or ISO attestation and the hosting region is not disclosed.", "fr": "3/5 : CLM abordable avec émission ACME centralisée et agent léger; aucune attestation SOC 2 ou ISO et région d'hébergement non divulguée."},
+    score_earned: {"en": ["Flat pricing from about 1,693 CAD/yr, far below enterprise CLM quotes", "Central ACME issuance with one-time CNAME validation, so servers hold no ACME credentials", "Agent for Windows, Linux and Docker with deployment to IIS, Nginx, Apache, HAProxy, F5 and more"], "fr": ["Prix fixe à partir d'environ 1 693 CAD/an, bien en dessous des soumissions CLM d'entreprise", "Émission ACME centralisée avec validation CNAME unique, donc les serveurs ne détiennent aucun identifiant ACME", "Agent pour Windows, Linux et Docker avec déploiement vers IIS, Nginx, Apache, HAProxy, F5 et plus"]},
+    score_missing: {"en": ["No SOC 2 or ISO attestation published", "Hosting region not disclosed, check before use under Law 25", "SSO, audit logs and managed PKI start at the Business plan (4,788 USD/yr)", "2027 price increase announced for new customers"], "fr": ["Aucune attestation SOC 2 ou ISO publiée", "Région d'hébergement non divulguée, à vérifier avant l'usage sous la Loi 25", "SSO, journaux d'audit et PKI géré à partir du forfait Business (4 788 USD/an)", "Hausse de prix annoncée pour 2027 pour les nouveaux clients"]},
+    score_watch: { en: [], fr: [] }
   },
 
   // ---- v19 additions (L9) ----
   descope_ciam: {
-    editor_score: null,
+    editor_score: 4,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "Free Forever tier with 7,500 MAU and 3 SSO connections, passkeys, SOC 2 reports from Pro and FedRAMP High as an add-on, and a Visionary placement in the 2026 Gartner MQ for CIAM. The Canadian data region is not stated and SCIM starts at Growth (799 USD/mo).",
+      fr: "Forfait gratuit à vie avec 7 500 MAU et 3 connexions SSO, passkeys, rapports SOC 2 dès Pro et FedRAMP High en option, et placement Visionary dans le Gartner MQ 2026 pour le CIAM. La région de données canadienne n'est pas précisée et SCIM commence au forfait Growth (799 USD/mois)."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -4467,15 +4483,19 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "4/5: generous free tier (7,500 MAU) with passkeys, SOC 2 and FedRAMP High option; no stated Canadian region and SCIM only from Growth.", "fr": "4/5 : forfait gratuit généreux (7 500 MAU) avec passkeys, SOC 2 et option FedRAMP High; aucune région canadienne précisée et SCIM seulement dès Growth."},
+    score_earned: {"en": ["Free Forever: 7,500 MAU, 10 tenants and 3 SSO connections", "SOC 2 reports from Pro, HIPAA BAA from Growth, FedRAMP High authorized as an add-on", "Passkeys and SSO connections on every tier"], "fr": ["Gratuit à vie : 7 500 MAU, 10 tenants et 3 connexions SSO", "Rapports SOC 2 dès Pro, BAA HIPAA dès Growth, FedRAMP High autorisé en option", "Passkeys et connexions SSO à tous les forfaits"]},
+    score_missing: {"en": ["Canadian data region not stated (multi-region residency only on Growth and Enterprise)", "SCIM only from Growth, 799 USD/mo", "SLA, French UI and leaked-credential detection not verified"], "fr": ["Région de données canadienne non précisée (résidence multirégion seulement à Growth et Enterprise)", "SCIM seulement dès Growth, 799 USD/mois", "SLA, interface en français et détection d'identifiants compromis non vérifiés"]},
+    score_watch: { en: [], fr: [] }
   },
 
   // ---- v19 additions (L7) ----
   segura_pam: {
-    editor_score: null,
+    editor_score: 3,
     editor_reasoning: {
-      en: "Pending editor review (added in the 2026-11-30 sweep, not yet scored).",
-      fr: "TODO_FR"
+      en: "Appliance-based PAM with session recording and scalable HA, rated a Challenger in the 2026 Gartner MQ for PAM. Pricing is quote only and compliance attestations, SSO and JIT access are not verified, so it cannot be compared with the established vendors on evidence.",
+      fr: "PAM sur appliance avec enregistrement de sessions et HA évolutive, classé Challenger dans le Gartner MQ 2026 pour le PAM. Le prix est sur soumission seulement, et les attestations de conformité, le SSO et l'accès JIT ne sont pas vérifiés; impossible de le comparer aux fournisseurs établis sur la base de preuves."
     },
     year_founded: null,
     g2_rating: "n/a",
@@ -4484,7 +4504,11 @@ const ENRICHMENT = {
     compliance_count: null,
     reviews_count: null,
     cost_5u: null,
-    cost_30u: null
+    cost_30u: null,
+    score_tooltip: {"en": "3/5: Gartner Challenger PAM with session recording and an appliance option; quote-only pricing and compliance, SSO and JIT access unverified.", "fr": "3/5 : PAM classé Challenger par Gartner avec enregistrement de sessions et option appliance; prix sur soumission et conformité, SSO et accès JIT non vérifiés."},
+    score_earned: {"en": ["Challenger in the 2026 Gartner MQ for PAM, also in 2025", "Session recording and PAM capable", "Self-hosted appliance with scalable HA, plus a cloud option"], "fr": ["Challenger dans le Gartner MQ 2026 pour le PAM, aussi en 2025", "Enregistrement de sessions et capacités PAM", "Appliance auto-hébergée avec HA évolutive, plus une option infonuagique"]},
+    score_missing: {"en": ["Quote-only pricing", "Compliance attestations not verified", "SSO and JIT access not verified"], "fr": ["Prix sur soumission seulement", "Attestations de conformité non vérifiées", "SSO et accès JIT non vérifiés"]},
+    score_watch: { en: [], fr: [] }
   },
 
 };
@@ -4640,7 +4664,7 @@ const STACKS = [
 const V9_ENRICHMENT = {
   devolutions_hub_business: {
     editor_score: 5,
-    editor_reasoning: { en: "Quebec procurement winner. SOC 2 Type II + ISO 27001 + zero-knowledge + Quebec-based vendor. The most defensible PWM choice for Quebec public sector and Law 25-conscious shops.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Quebec procurement winner. SOC 2 Type II + ISO 27001 + zero-knowledge + Quebec-based vendor. The most defensible PWM choice for Quebec public sector and Law 25-conscious shops.", fr: "Le gagnant des appels d'offres au Québec. SOC 2 Type II + ISO 27001 + zero-knowledge + fournisseur établi au Québec. Le choix de PWM le plus défendable pour le secteur public québécois et les organisations soucieuses de la Loi 25." },
     year_founded: 2010, g2_rating: "4.5/5",
     cost_5u: 342, cost_30u: 2052, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "$48 USD/u/yr workforce password management; free single-user tier.",
@@ -4674,7 +4698,7 @@ const V9_ENRICHMENT = {
   },
   passpack_business: {
     editor_score: 4,
-    editor_reasoning: { en: "(proposal, editorial) rewrite: $1.50 applies only to Teams (max 20 users, no SSO); Business is $4.50 USD/u/mo, so the 'cheapest business-grade' claim holds only under 20 users. iOS app and Chrome extension shipped Aug 2026.", fr: "TODO_FR" },
+    editor_reasoning: { en: "(proposal, editorial) rewrite: $1.50 applies only to Teams (max 20 users, no SSO); Business is $4.50 USD/u/mo, so the 'cheapest business-grade' claim holds only under 20 users. iOS app and Chrome extension shipped Aug 2026.", fr: "(proposition, éditorial) réécriture : le 1,50 $ s'applique seulement à Teams (maximum de 20 utilisateurs, sans SSO); Business coûte 4,50 $ USD/u/mois, donc l'affirmation du « moins cher de niveau entreprise » ne tient que sous 20 utilisateurs. L'application iOS et l'extension Chrome ont été lancées en août 2026." },
     year_founded: 2006, g2_rating: "4.1/5",
     cost_5u: 128, cost_30u: 2308, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Teams $1.50 USD/u/mo (max 20u); Business $4.50 USD/u/mo; no free plan.",
@@ -4708,7 +4732,7 @@ const V9_ENRICHMENT = {
   },
   pleasant_keepass_hub: {
     editor_score: 3,
-    editor_reasoning: { en: "Niche multi-user KeePass wrapper. Windows-only server. Canadian vendor signals matter for Canadian SMB procurement. Limited appeal outside existing KeePass shops.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Niche multi-user KeePass wrapper. Windows-only server. Canadian vendor signals matter for Canadian SMB procurement. Limited appeal outside existing KeePass shops.", fr: "Couche multiutilisateur de niche pour KeePass. Serveur Windows seulement. Le fait d'être un fournisseur canadien compte pour les achats des PME canadiennes. Intérêt limité en dehors des organisations qui utilisent déjà KeePass." },
     year_founded: 2012, g2_rating: "4.4/5",
     cost_5u: 0, cost_30u: 1282, cost_infra_5u: 100, cost_infra_30u: 100,
     cost_note: "Free ≤10u; ~$2-3 USD/u/mo equivalent above.",
@@ -4742,7 +4766,7 @@ const V9_ENRICHMENT = {
   },
   bravura_pass: {
     editor_score: 4,
-    editor_reasoning: { en: "True enterprise IGA-flavored password management with adaptive auth and hybrid AD/Entra support. Canadian vendor, strong Quebec posture. Heavy implementation. Justified at 1000+ users.", fr: "TODO_FR" },
+    editor_reasoning: { en: "True enterprise IGA-flavored password management with adaptive auth and hybrid AD/Entra support. Canadian vendor, strong Quebec posture. Heavy implementation. Justified at 1000+ users.", fr: "Véritable gestion de mots de passe d'entreprise de type IGA, avec authentification adaptative et prise en charge hybride AD/Entra. Fournisseur canadien, excellente posture pour le Québec. Mise en oeuvre lourde. Se justifie à partir de 1000+ utilisateurs." },
     year_founded: 1992, g2_rating: "4.2/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based enterprise. ~$8-12 USD/u/mo typical.",
@@ -4776,7 +4800,7 @@ const V9_ENRICHMENT = {
   },
   hypr_enterprise: {
     editor_score: 4,
-    editor_reasoning: { en: "First true enterprise passkey for Entra ID. FIDO2 phishing-resistant. Non-syncable enterprise passkeys distinguish from consumer wallets. Premium positioning.", fr: "TODO_FR" },
+    editor_reasoning: { en: "First true enterprise passkey for Entra ID. FIDO2 phishing-resistant. Non-syncable enterprise passkeys distinguish from consumer wallets. Premium positioning.", fr: "Premier véritable passkey d'entreprise pour Entra ID. FIDO2 résistant à l'hameçonnage. Les passkeys d'entreprise non synchronisables se distinguent des portefeuilles grand public. Positionnement premium." },
     year_founded: 2014, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 6155, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based. The vendor lists tiered per-user plans; the per-user figure here is an estimate.",
@@ -4810,7 +4834,7 @@ const V9_ENRICHMENT = {
   },
   beyond_identity: {
     editor_score: 4,
-    editor_reasoning: { en: "Device-bound credentials + continuous device posture. Closer to zero-trust workforce identity than HYPR. Device-bound model creates friction during device replacement.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Device-bound credentials + continuous device posture. Closer to zero-trust workforce identity than HYPR. Device-bound model creates friction during device replacement.", fr: "Identifiants liés à l'appareil et évaluation continue de l'état de l'appareil. Plus proche d'une identité de main-d'oeuvre zero-trust que HYPR. Le modèle lié à l'appareil crée de la friction lors du remplacement d'un appareil." },
     year_founded: 2020, g2_rating: "4.4/5",
     cost_5u: 0, cost_30u: 5129, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based. ~$8-12 USD/u/mo typical.",
@@ -4844,7 +4868,7 @@ const V9_ENRICHMENT = {
   },
   stytch: {
     editor_score: 4,
-    editor_reasoning: { en: "Developer-facing CIAM. Not a workforce IdP. Acquired by Twilio Oct 2025, long-term roadmap uncertain. For SaaS product engineering teams.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Developer-facing CIAM. Not a workforce IdP. Acquired by Twilio Oct 2025, long-term roadmap uncertain. For SaaS product engineering teams.", fr: "CIAM destiné aux développeurs. Pas un IdP pour la main-d'oeuvre. Acquis par Twilio en oct. 2025, feuille de route à long terme incertaine. Pour les équipes d'ingénierie de produits SaaS." },
     year_founded: 2020, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "10K MAU free on Pay as you go; usage-based beyond; extra SSO/SCIM connection $125.",
@@ -4878,7 +4902,7 @@ const V9_ENRICHMENT = {
   },
   ping_identity: {
     editor_score: 5,
-    editor_reasoning: { en: "Gartner Leader (Access Management MQ). Strong for regulated deployments. Heavier admin surface than Okta. Merger with ForgeRock added single-tenant cloud architecture.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Gartner Leader (Access Management MQ). Strong for regulated deployments. Heavier admin surface than Okta. Merger with ForgeRock added single-tenant cloud architecture.", fr: "Leader Gartner (Magic Quadrant Access Management). Solide pour les déploiements réglementés. Surface d'administration plus lourde qu'Okta. La fusion avec ForgeRock a ajouté une architecture infonuagique à locataire unique." },
     year_founded: 2002, g2_rating: "4.4/5",
     cost_5u: 0, cost_30u: 2564, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based. ~$5-8 USD/u/mo enterprise.",
@@ -4912,7 +4936,7 @@ const V9_ENRICHMENT = {
   },
   jumpcloud_directory: {
     editor_score: 4,
-    editor_reasoning: { en: "Cloud directory + MDM + IdP in one product. SMB-to-mid-market alternative to Entra + Intune. Reduces vendor count.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Cloud directory + MDM + IdP in one product. SMB-to-mid-market alternative to Entra + Intune. Reduces vendor count.", fr: "Annuaire infonuagique + MDM + IdP dans un seul produit. Alternative pour PME et moyennes entreprises à Entra + Intune. Réduit le nombre de fournisseurs." },
     year_founded: 2012, g2_rating: "4.5/5",
     cost_5u: 940, cost_30u: 5642, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "SSO Package $11/u/mo (annual); a la carte modules $3 to $5/u/mo each. Free tier not shown on the pricing page (see unverifiable).",
@@ -4946,10 +4970,10 @@ const V9_ENRICHMENT = {
   },
   sailpoint_pwd_mgmt: {
     editor_score: 3,
-    editor_reasoning: { en: "Password management as a module within IGA. Only worth it if you need full IGA (access reviews, certifications, lifecycle). Enterprise pricing. Long implementations.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Password management as a module within IGA. Only worth it if you need full IGA (access reviews, certifications, lifecycle). Enterprise pricing. Long implementations.", fr: "Gestion des mots de passe sous forme de module au sein d'une IGA. Ne vaut la peine que si vous avez besoin d'une IGA complète (révisions d'accès, certifications, cycle de vie). Tarification entreprise. Longues implantations." },
     year_founded: 2005, g2_rating: "4.3/5",
-    cost_5u: 0, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
-    cost_note: "Enterprise IGA pricing, quote-based. ~$15+ USD/u/mo.",
+    cost_5u: 1282, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
+    cost_note: "Enterprise IGA pricing, quote-based. Estimate: about 15 USD/u/mo, so 5 and 30 users shown at that rate.",
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
     apps_compat: "SailPoint web + mobile",
     mfa_methods: "TOTP, FIDO2, OOB",
@@ -4983,7 +5007,7 @@ const V9_ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Modern cloud-native PAM bundled with Keeper's PWM. Best fit for SMB/mid-market avoiding CyberArk complexity.",
-      fr: "TODO_FR"
+      fr: "PAM moderne cloud-native intégré au PWM de Keeper. Idéal pour les PME et le milieu de marché qui veulent éviter la complexité de CyberArk."
     },
     year_founded: 2011,
     g2_rating: "4.6/5",
@@ -5039,7 +5063,7 @@ const V9_ENRICHMENT = {
     editor_score: 4,
     editor_reasoning: {
       en: "Strong modern PAM for engineering teams. AGPL Community Edition free BUT restricted to <100 employees AND <$10M ARR, bigger orgs MUST buy Enterprise. Strong K8s/SSH/DB unified access; framing similar to CyberArk PAM but cloud-native.",
-      fr: "TODO_FR"
+      fr: "PAM moderne et solide pour les équipes d'ingénierie. Édition communautaire AGPL gratuite MAIS limitée à moins de 100 employés ET moins de 10 M$ d'ARR; les organisations plus grandes DOIVENT acheter Enterprise. Accès unifié solide K8s/SSH/BD; approche semblable à CyberArk PAM, mais cloud-native."
     },
     year_founded: 2015,
     g2_rating: "4.6/5",
@@ -5092,7 +5116,7 @@ const V9_ENRICHMENT = {
   },
   conductorone: {
     editor_score: 4,
-    editor_reasoning: { en: "Just-in-time access for SaaS and cloud. Fills the gap between IGA (heavyweight) and PAM (privileged-only). Slack/Teams workflows excellent.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Just-in-time access for SaaS and cloud. Fills the gap between IGA (heavyweight) and PAM (privileged-only). Slack/Teams workflows excellent.", fr: "Accès juste-à-temps pour SaaS et cloud. Comble l'écart entre l'IGA (lourd) et le PAM (privilégiés seulement). Flux de travail Slack/Teams excellents." },
     year_founded: 2020, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 4103, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based (Platform or Flex pricing). No public per-user price.",
@@ -5126,7 +5150,7 @@ const V9_ENRICHMENT = {
   },
   smallstep_ca_oss: {
     editor_score: 5,
-    editor_reasoning: { en: "Modern OSS PKI. Built for DevSecOps. Short-lived certificates, SSH CA, ACME server in one binary. Zero license cost. Excellent for homelab.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Modern OSS PKI. Built for DevSecOps. Short-lived certificates, SSH CA, ACME server in one binary. Zero license cost. Excellent for homelab.", fr: "PKI OSS moderne. Conçu pour le DevSecOps. Certificats à courte durée de vie, SSH CA et serveur ACME dans un seul binaire. Aucun coût de licence. Excellent pour un homelab." },
     year_founded: 2016, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "OSS free. Step CA Pro / Smallstep platform (commercial) quoted.",
@@ -5160,7 +5184,7 @@ const V9_ENRICHMENT = {
   },
   ejbca_ce: {
     editor_score: 4,
-    editor_reasoning: { en: "Industry-grade open-source PKI. Used by governments and large enterprises. Java/JVM stack, heavier than step-ca. Replace AD CS on Linux.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Industry-grade open-source PKI. Used by governments and large enterprises. Java/JVM stack, heavier than step-ca. Replace AD CS on Linux.", fr: "PKI open source de calibre industriel. Utilisé par des gouvernements et de grandes entreprises. Pile Java/JVM, plus lourd que step-ca. Remplace AD CS sous Linux." },
     year_founded: 2001, g2_rating: "4.5/5 (40) (listing is Keyfactor EJBCA, covers Enterprise and CE)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 200, cost_infra_30u: 200,
     cost_note: "OSS LGPL free. EJBCA Enterprise (Keyfactor) quoted.",
@@ -5194,7 +5218,7 @@ const V9_ENRICHMENT = {
   },
   cert_manager: {
     editor_score: 5,
-    editor_reasoning: { en: "Not a CA, automation layer that talks to external CAs. The de-facto K8s certificate automation in 2026. CNCF graduated. Zero license cost.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Not a CA, automation layer that talks to external CAs. The de-facto K8s certificate automation in 2026. CNCF graduated. Zero license cost.", fr: "Ce n'est pas une CA, mais une couche d'automatisation qui dialogue avec des CA externes. L'automatisation de certificats K8s de fait en 2026. Projet gradué de la CNCF. Aucun coût de licence." },
     year_founded: 2017, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "OSS free. Jetstack (commercial) offers paid subscriptions.",
@@ -5228,7 +5252,7 @@ const V9_ENRICHMENT = {
   },
   vault_pki: {
     editor_score: 4,
-    editor_reasoning: { en: "Optimized for dynamic, ephemeral certificates. BSL license (not truly OSS since 2023) adds procurement complexity. OpenBao fork is fully OSS alternative.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Optimized for dynamic, ephemeral certificates. BSL license (not truly OSS since 2023) adds procurement complexity. OpenBao fork is fully OSS alternative.", fr: "Optimisé pour les certificats dynamiques et éphémères. La licence BSL (plus vraiment OSS depuis 2023) complexifie l'approvisionnement. Le fork OpenBao est une alternative entièrement OSS." },
     year_founded: 2015, g2_rating: "4.4/5 (69) (HashiCorp Vault overall; no PKI-specific listing)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 100, cost_infra_30u: 100,
     cost_note: "Community free (BSL). Enterprise quoted.",
@@ -5262,7 +5286,7 @@ const V9_ENRICHMENT = {
   },
   ad_cs: {
     editor_score: 2,
-    editor_reasoning: { en: "Free with Windows Server. Awful UX (MMC 2003-era). Notoriously vulnerable to misconfiguration (ESC1-ESC16 attack chains). Reference baseline before evaluating commercial CLM.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Free with Windows Server. Awful UX (MMC 2003-era). Notoriously vulnerable to misconfiguration (ESC1-ESC16 attack chains). Reference baseline before evaluating commercial CLM.", fr: "Gratuit avec Windows Server. Expérience utilisateur désastreuse (MMC de l'époque de 2003). Notoirement vulnérable aux erreurs de configuration (chaînes d'attaque ESC1 à ESC16). Référence de base avant d'évaluer un CLM commercial." },
     year_founded: 2003, g2_rating: "3.4/5 (12)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with Windows Server license.",
@@ -5296,7 +5320,7 @@ const V9_ENRICHMENT = {
   },
   venafi_tls_protect: {
     editor_score: 5,
-    editor_reasoning: { en: "Pre-eminent enterprise machine identity / CLM. The SaaS product is now branded Next-Generation Trust Security; the self-hosted Trust Protection Platform continues as Certificate Manager, Self-Hosted (after the Feb 2026 CyberArk acquisition). Enterprise pricing. Justified at scale.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Pre-eminent enterprise machine identity / CLM. The SaaS product is now branded Next-Generation Trust Security; the self-hosted Trust Protection Platform continues as Certificate Manager, Self-Hosted (after the Feb 2026 CyberArk acquisition). Enterprise pricing. Justified at scale.", fr: "Référence incontestée en identité machine d'entreprise / CLM. Le produit SaaS porte maintenant le nom Next-Generation Trust Security; le Trust Protection Platform auto-hébergé continue sous le nom Certificate Manager, Self-Hosted (après l'acquisition par CyberArk en février 2026). Prix entreprise. Justifié à grande échelle." },
     year_founded: 2000, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Enterprise quote-based. Typically $50K+ CAD/yr.",
@@ -5330,7 +5354,7 @@ const V9_ENRICHMENT = {
   },
   appviewx_avx_one: {
     editor_score: 5,
-    editor_reasoning: { en: "Strong on PQC and the 47-day cert validity schedule. Faster iteration than Venafi (now Palo Alto Networks). Mid-enterprise to large.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong on PQC and the 47-day cert validity schedule. Faster iteration than Venafi (now Palo Alto Networks). Mid-enterprise to large.", fr: "Solide en PQC et pour le calendrier de validité des certificats de 47 jours. Itère plus vite que Venafi (maintenant Palo Alto Networks). Moyenne à grande entreprise." },
     year_founded: 2008, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Enterprise quote-based.",
@@ -5365,7 +5389,7 @@ const V9_ENRICHMENT = {
   },
   sectigo_certificate_manager: {
     editor_score: 5,
-    editor_reasoning: { en: "Cloud-native CLM. Vendor-agnostic, manages certs from any CA. Strong PQC posture. 2026 G2 Leader. Mid-market sweet spot.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Cloud-native CLM. Vendor-agnostic, manages certs from any CA. Strong PQC posture. 2026 G2 Leader. Mid-market sweet spot.", fr: "CLM natif au cloud. Indépendant des fournisseurs, gère les certificats de n'importe quelle CA. Solide posture PQC. Leader G2 2026. Point idéal du marché intermédiaire." },
     year_founded: 1998, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Pricing based on cert volume.",
@@ -5399,7 +5423,7 @@ const V9_ENRICHMENT = {
   },
   keyfactor_command: {
     editor_score: 5,
-    editor_reasoning: { en: "Strong on PKI modernization. Sibling product to EJBCA, natural upgrade path from OSS to commercial. Enterprise pricing.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong on PKI modernization. Sibling product to EJBCA, natural upgrade path from OSS to commercial. Enterprise pricing.", fr: "Solide en modernisation de PKI. Produit frère d'EJBCA, voie de mise à niveau naturelle de l'OSS vers le commercial. Prix entreprise." },
     year_founded: 2001, g2_rating: "4.6/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Enterprise quote-based.",
@@ -5433,7 +5457,7 @@ const V9_ENRICHMENT = {
   },
   digicert_certcentral: {
     editor_score: 4,
-    editor_reasoning: { en: "Major public CA + CLM in one vendor. Strong for organizations issuing many public TLS certs. Premium positioning.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Major public CA + CLM in one vendor. Strong for organizations issuing many public TLS certs. Premium positioning.", fr: "Importante AC publique + CLM chez un seul fournisseur. Solide pour les organisations qui émettent beaucoup de certificats TLS publics. Positionnement premium." },
     year_founded: 2003, g2_rating: "4.4/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Pricing based on cert volume + features.",
@@ -5474,7 +5498,7 @@ Object.assign(ENRICHMENT, V9_ENRICHMENT);
 const V10_ENRICHMENT = {
   lasuite_numerique: {
     editor_score: 4,
-    editor_reasoning: { en: "Sovereign productivity stack adjacent to L3. Worth tracking for Quebec public-sector buyers, gov is currently evaluating. Not a workforce IdP in the Okta/Entra sense; the SSO is for accessing the suite's own tools.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Sovereign productivity stack adjacent to L3. Worth tracking for Quebec public-sector buyers, gov is currently evaluating. Not a workforce IdP in the Okta/Entra sense; the SSO is for accessing the suite's own tools.", fr: "Suite de productivité souveraine adjacente à la couche 3. À suivre pour les acheteurs du secteur public québécois, le gouvernement l'évalue actuellement. Ce n'est pas un fournisseur d'identité de main-d'oeuvre au sens d'Okta ou d'Entra; l'authentification unique sert à accéder aux outils de la suite elle-même." },
     year_founded: 2019, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Gov-funded (DINUM); free for French public sector.",
@@ -5514,7 +5538,7 @@ Object.assign(ENRICHMENT, V10_ENRICHMENT);
 const V10_REDHAT_ENRICHMENT = {
   redhat_idm: {
     editor_score: 4,
-    editor_reasoning: { en: "Best fit for Red Hat / Linux shops. RHEL subscription = IdM included. FIPS-certified via RHEL. Mature multi-master replication. Less polished UI than commercial IdPs but cost-effective when RH stack is already deployed.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Best fit for Red Hat / Linux shops. RHEL subscription = IdM included. FIPS-certified via RHEL. Mature multi-master replication. Less polished UI than commercial IdPs but cost-effective when RH stack is already deployed.", fr: "Idéal pour les environnements Red Hat / Linux. Abonnement RHEL = IdM inclus. Certifié FIPS via RHEL. Réplication multi-maître mature. Interface moins soignée que les IdP commerciaux, mais économique quand la pile RH est déjà déployée." },
     year_founded: 2007, g2_rating: "4.2/5",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Included in RHEL subscription (~$350-1500/socket/yr)",
@@ -5552,7 +5576,7 @@ const V10_REDHAT_ENRICHMENT = {
   },
   freeipa: {
     editor_score: 3,
-    editor_reasoning: { en: "Upstream OSS version of Red Hat IdM. Identical features, community support. Best for Linux-heavy orgs comfortable without commercial SLA. Production-stable but expects sysadmin expertise.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Upstream OSS version of Red Hat IdM. Identical features, community support. Best for Linux-heavy orgs comfortable without commercial SLA. Production-stable but expects sysadmin expertise.", fr: "Version OSS en amont de Red Hat IdM. Fonctionnalités identiques, soutien communautaire. Idéal pour les organisations centrées sur Linux à l'aise sans SLA commercial. Stable en production, mais exige une expertise en administration système." },
     year_founded: 2007, g2_rating: "4.0/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 200,
     cost_note: "Free (GPL); infra cost = your servers",
@@ -5590,7 +5614,7 @@ const V10_REDHAT_ENRICHMENT = {
   },
   rhbk_keycloak: {
     editor_score: 4,
-    editor_reasoning: { en: "Commercial Keycloak with Red Hat support contract. Same features as community Keycloak, but SLA-backed. Worth it for OpenShift shops or where you need 24/7 enterprise support on a Keycloak-based deployment.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Commercial Keycloak with Red Hat support contract. Same features as community Keycloak, but SLA-backed. Worth it for OpenShift shops or where you need 24/7 enterprise support on a Keycloak-based deployment.", fr: "Keycloak commercial avec contrat de soutien Red Hat. Mêmes fonctions que Keycloak communautaire, mais avec SLA. Vaut la peine pour les organisations OpenShift ou lorsqu'il faut un soutien entreprise 24/7 sur un déploiement basé sur Keycloak." },
     year_founded: 2014, g2_rating: "4.4/5",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based; tied to OpenShift / Red Hat infrastructure",
@@ -6185,7 +6209,7 @@ PRODUCTS.forEach(p => {
 Object.assign(ENRICHMENT, {
   active_directory: {
     editor_score: 5,
-    editor_reasoning: { en: "Editor bias: the de facto identity layer for any Microsoft shop. AD + Entra Connect is the canonical pattern. Foundational, not optional, for Windows-centric enterprises.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Editor bias: the de facto identity layer for any Microsoft shop. AD + Entra Connect is the canonical pattern. Foundational, not optional, for Windows-centric enterprises.", fr: "Biais éditorial: la couche d'identité de fait pour toute organisation Microsoft. AD + Entra Connect est le modèle canonique. Fondamental, non optionnel, pour les entreprises centrées sur Windows." },
     year_founded: 1999, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 200, cost_infra_30u: 800,
     cost_note: "AD itself bundled with Windows Server licensing. Infra cost = your Windows Server VMs.",
@@ -6201,7 +6225,7 @@ Object.assign(ENRICHMENT, {
   },
   aws_iam_identity_center: {
     editor_score: 4,
-    editor_reasoning: { en: "Best L3 for AWS-heavy shops. Free with AWS account. Native multi-account permission sets. Federates with Entra/Okta for SaaS.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Best L3 for AWS-heavy shops. Free with AWS account. Native multi-account permission sets. Federates with Entra/Okta for SaaS.", fr: "Meilleur L3 pour les entreprises centrées sur AWS. Gratuit avec un compte AWS. Jeux de permissions multicomptes natifs. Fédère avec Entra/Okta pour le SaaS." },
     year_founded: 2017, g2_rating: "4.3/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free as part of AWS account. Pay only for downstream resource consumption.",
@@ -6212,7 +6236,7 @@ Object.assign(ENRICHMENT, {
   },
   google_cloud_identity: {
     editor_score: 4,
-    editor_reasoning: { en: "Strong L3 for Google Workspace customers. Native passkey support. Federates with Entra cleanly. The Workspace-bundled IdP nobody talks about enough.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong L3 for Google Workspace customers. Native passkey support. Federates with Entra cleanly. The Workspace-bundled IdP nobody talks about enough.", fr: "Solide en L3 pour les clients de Google Workspace. Prise en charge native des passkeys. Se fédère proprement avec Entra. L'IdP inclus dans Workspace dont on ne parle pas assez." },
     year_founded: 2017, g2_rating: "4.4/5",
     cost_per_user_mo_usd: 6,
     cost_infra_5u: 0, cost_infra_30u: 0,
@@ -6224,7 +6248,7 @@ Object.assign(ENRICHMENT, {
   },
   onelogin: {
     editor_score: 4,
-    editor_reasoning: { en: "Gartner Leader in Access Management 2020-2021. Acquired by One Identity 2021, still actively developed. Mid-range pricing between Okta and Entra. Worth evaluating in head-to-head against Entra ID P1.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Gartner Leader in Access Management 2020-2021. Acquired by One Identity 2021, still actively developed. Mid-range pricing between Okta and Entra. Worth evaluating in head-to-head against Entra ID P1.", fr: "Leader Gartner en gestion des accès 2020-2021. Acquis par One Identity en 2021, toujours activement développé. Prix intermédiaires entre Okta et Entra. Mérite d'être évalué en comparaison directe avec Entra ID P1." },
     year_founded: 2009, g2_rating: "4.4/5",
     cost_per_user_mo_usd: 3,
     cost_infra_5u: 0, cost_infra_30u: 0,
@@ -6258,77 +6282,77 @@ Object.assign(ENRICHMENT, {
   // L7 PAM
   cyberark_pam_self_hosted: {
     editor_score: 5,
-    editor_reasoning: { en: "Industry-standard enterprise PAM. Best-in-class for regulated environments where compliance audit trail is non-negotiable.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Industry-standard enterprise PAM. Best-in-class for regulated environments where compliance audit trail is non-negotiable.", fr: "PAM d'entreprise de référence. Le meilleur de sa catégorie pour les environnements réglementés où la piste d'audit de conformité est non négociable." },
     year_founded: 1999, g2_rating: "4.4/5",
     languages: 20, browser_count: 5, compliance_count: 5, reviews_count: 380,
     idp_type: "On-prem PAM platform"
   },
   cyberark_privilege_cloud_pam: {
     editor_score: 4,
-    editor_reasoning: { en: "Cloud-managed CyberArk. Faster deployment, same security model.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Cloud-managed CyberArk. Faster deployment, same security model.", fr: "CyberArk géré dans le cloud. Déploiement plus rapide, même modèle de sécurité." },
     year_founded: 1999, g2_rating: "4.3/5",
     languages: 15, browser_count: 5, compliance_count: 5, reviews_count: 220,
     idp_type: "Cloud PAM SaaS"
   },
   beyondtrust_pra: {
     editor_score: 5,
-    editor_reasoning: { en: "Strongest PAM for 3rd-party / vendor / contractor scenarios. Session recording quality is excellent.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strongest PAM for 3rd-party / vendor / contractor scenarios. Session recording quality is excellent.", fr: "Le PAM le plus solide pour les scénarios de tiers, fournisseurs et sous-traitants. La qualité de l'enregistrement de session est excellente." },
     year_founded: 1985, g2_rating: "4.5/5",
     languages: 15, browser_count: 5, compliance_count: 5, reviews_count: 290,
     idp_type: "Hybrid PAM"
   },
   delinea_secret_server_pam: {
     editor_score: 5,
-    editor_reasoning: { en: "Best value PAM at mid-market. 30-50% cheaper than CyberArk for equivalent capability.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Best value PAM at mid-market. 30-50% cheaper than CyberArk for equivalent capability.", fr: "PAM au meilleur rapport qualité-prix dans le marché intermédiaire. De 30 à 50% moins cher que CyberArk pour des capacités équivalentes." },
     year_founded: 2010, g2_rating: "4.4/5",
     languages: 12, browser_count: 5, compliance_count: 4, reviews_count: 240,
     idp_type: "On-prem PAM"
   },
   hashicorp_boundary: {
     editor_score: 4,
-    editor_reasoning: { en: "Source-available (BUSL 1.1) zero-trust PAM. Best fit for HashiCorp shops + cloud-native orgs. Community Edition free.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Source-available (BUSL 1.1) zero-trust PAM. Best fit for HashiCorp shops + cloud-native orgs. Community Edition free.", fr: "PAM zero-trust à code source disponible (BUSL 1.1). Idéal pour les environnements HashiCorp et les organisations cloud-native. Community Edition gratuite." },
     year_founded: 2020, g2_rating: "4.3/5",
     languages: 10, browser_count: 3, compliance_count: 0, reviews_count: 45,
     idp_type: "Source-available PAM (BUSL 1.1)"
   },
   strongdm: {
     editor_score: 4,
-    editor_reasoning: { en: "Easiest PAM to deploy in market. Proxy-based, modern UX. Premium pricing.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Easiest PAM to deploy in market. Proxy-based, modern UX. Premium pricing.", fr: "Le PAM le plus facile à déployer sur le marché. Basé sur un proxy, UX moderne. Prix élevé." },
     year_founded: 2015, g2_rating: "4.7/5",
     languages: 5, browser_count: 4, compliance_count: 3, reviews_count: 90,
     idp_type: "Cloud PAM (proxy-based)"
   },
   okta_privileged_access: {
     editor_score: 4,
-    editor_reasoning: { en: "Natural fit for Okta Workforce customers consolidating PAM with IdP. Less mature than dedicated PAM but evolving.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Natural fit for Okta Workforce customers consolidating PAM with IdP. Less mature than dedicated PAM but evolving.", fr: "Choix naturel pour les clients d'Okta Workforce qui consolident le PAM avec l'IdP. Moins mature qu'un PAM dédié, mais en évolution." },
     year_founded: 2009, g2_rating: "4.3/5",
     languages: 20, browser_count: 5, compliance_count: 4, reviews_count: 75,
     idp_type: "Cloud PAM (Okta-native)"
   },
   saviynt_pam: {
     editor_score: 4,
-    editor_reasoning: { en: "Converged PAM+IGA platform. Best for orgs wanting unified Saviynt EIC rather than separate tools.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Converged PAM+IGA platform. Best for orgs wanting unified Saviynt EIC rather than separate tools.", fr: "Plateforme PAM+IGA convergée. Idéal pour les organisations qui veulent un Saviynt EIC unifié plutôt que des outils distincts." },
     year_founded: 2010, g2_rating: "4.3/5",
     languages: 10, browser_count: 5, compliance_count: 4, reviews_count: 95,
     idp_type: "Cloud PAM (within EIC)"
   },
   delinea_secret_server_cloud: {
     editor_score: 4,
-    editor_reasoning: { en: "Cloud-managed Delinea. Same product as on-prem with SaaS convenience.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Cloud-managed Delinea. Same product as on-prem with SaaS convenience.", fr: "Delinea géré dans le cloud. Même produit que sur site, avec la commodité du SaaS." },
     year_founded: 2010, g2_rating: "4.4/5",
     languages: 12, browser_count: 5, compliance_count: 4, reviews_count: 140,
     idp_type: "Cloud PAM SaaS"
   },
   jumpcloud_pam: {
     editor_score: 3,
-    editor_reasoning: { en: "Lightweight PAM bundled with JumpCloud directory. Good fit for SMB tool consolidation; less mature than dedicated PAM.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Lightweight PAM bundled with JumpCloud directory. Good fit for SMB tool consolidation; less mature than dedicated PAM.", fr: "PAM léger inclus avec l'annuaire JumpCloud. Bon choix pour la consolidation d'outils en PME; moins mature qu'un PAM dédié." },
     year_founded: 2013, g2_rating: "4.4/5",
     languages: 10, browser_count: 5, compliance_count: 3, reviews_count: 65,
     idp_type: "Cloud PAM (bundled)"
   },
   one_identity_safeguard: {
     editor_score: 4,
-    editor_reasoning: { en: "Strong session recording (Balabit heritage). Bundled with One Identity portfolio.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong session recording (Balabit heritage). Bundled with One Identity portfolio.", fr: "Excellent enregistrement de sessions (héritage Balabit). Inclus dans le portefeuille One Identity." },
     year_founded: 2000, g2_rating: "4.2/5",
     languages: 15, browser_count: 5, compliance_count: 4, reviews_count: 110,
     idp_type: "On-prem PAM"
@@ -6337,56 +6361,56 @@ Object.assign(ENRICHMENT, {
   // L8 IGA
   sailpoint_identity_security_cloud: {
     editor_score: 5,
-    editor_reasoning: { en: "Industry-standard IGA. Best-in-class for SOX-grade access certifications. Premium pricing reflects market position.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Industry-standard IGA. Best-in-class for SOX-grade access certifications. Premium pricing reflects market position.", fr: "IGA de référence de l'industrie. Meilleure de sa catégorie pour les certifications d'accès de niveau SOX. Le prix premium reflète sa position sur le marché." },
     year_founded: 2005, g2_rating: "4.3/5",
     languages: 20, browser_count: 5, compliance_count: 5, reviews_count: 320,
     idp_type: "Cloud IGA"
   },
   saviynt_eic: {
     editor_score: 5,
-    editor_reasoning: { en: "Converged IGA+PAM+access platform with AI-driven access intelligence. Strong mid-to-large enterprise fit.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Converged IGA+PAM+access platform with AI-driven access intelligence. Strong mid-to-large enterprise fit.", fr: "Plateforme convergente IGA+PAM+accès avec intelligence d'accès pilotée par l'IA. Bon choix pour les moyennes et grandes entreprises." },
     year_founded: 2010, g2_rating: "4.4/5",
     languages: 10, browser_count: 5, compliance_count: 4, reviews_count: 220,
     idp_type: "Cloud IGA"
   },
   one_identity_manager: {
     editor_score: 4,
-    editor_reasoning: { en: "Mature EU-strong IGA. Excellent connector library. Often preferred by EU enterprises over US vendors.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Mature EU-strong IGA. Excellent connector library. Often preferred by EU enterprises over US vendors.", fr: "IGA mature, forte en Europe. Excellente bibliothèque de connecteurs. Souvent préférée par les entreprises européennes aux fournisseurs américains." },
     year_founded: 2003, g2_rating: "4.1/5",
     languages: 18, browser_count: 5, compliance_count: 3, reviews_count: 150,
     idp_type: "On-prem IGA"
   },
   microsoft_entra_id_governance: {
     editor_score: 4,
-    editor_reasoning: { en: "Natural choice for Microsoft 365 / Entra ID P2 shops. Lifecycle workflows + access packages mature.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Natural choice for Microsoft 365 / Entra ID P2 shops. Lifecycle workflows + access packages mature.", fr: "Choix naturel pour les organisations Microsoft 365 / Entra ID P2. Workflows de cycle de vie et access packages matures." },
     year_founded: 2022, g2_rating: "4.2/5",
     languages: 30, browser_count: 5, compliance_count: 6, reviews_count: 180,
     idp_type: "Cloud IGA (Microsoft-native)"
   },
   okta_identity_governance: {
     editor_score: 4,
-    editor_reasoning: { en: "Modern IGA, natural extension of Okta IdP. Easier to deploy than SailPoint at mid-market scale.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Modern IGA, natural extension of Okta IdP. Easier to deploy than SailPoint at mid-market scale.", fr: "IGA moderne, prolongement naturel de l'IdP Okta. Plus facile à déployer que SailPoint à l'échelle des moyennes entreprises." },
     year_founded: 2022, g2_rating: "4.3/5",
     languages: 15, browser_count: 5, compliance_count: 5, reviews_count: 95,
     idp_type: "Cloud IGA (Okta-native)"
   },
   omada_identity: {
     editor_score: 4,
-    editor_reasoning: { en: "EU-based IGA with strong GDPR posture. Often preferred by EU banks/regulators.", fr: "TODO_FR" },
+    editor_reasoning: { en: "EU-based IGA with strong GDPR posture. Often preferred by EU banks/regulators.", fr: "IGA basée dans l'UE avec un solide positionnement GDPR. Souvent préférée par les banques et les organismes de réglementation de l'UE." },
     year_founded: 2000, g2_rating: "4.2/5",
     languages: 15, browser_count: 5, compliance_count: 3, reviews_count: 75,
     idp_type: "EU Cloud IGA"
   },
   ibm_security_verify_governance: {
     editor_score: 3,
-    editor_reasoning: { en: "Strong if you're an IBM mainframe / RACF shop. Limited appeal outside IBM portfolio orgs.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong if you're an IBM mainframe / RACF shop. Limited appeal outside IBM portfolio orgs.", fr: "Solide si vous êtes un environnement IBM mainframe / RACF. Attrait limité hors des organisations du portefeuille IBM." },
     year_founded: 2003, g2_rating: "3.9/5",
     languages: 20, browser_count: 5, compliance_count: 4, reviews_count: 110,
     idp_type: "Enterprise IGA"
   },
   oracle_identity_governance: {
     editor_score: 3,
-    editor_reasoning: { en: "Strong if you're on Oracle stack. Implementation complexity often requires Oracle consulting.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Strong if you're on Oracle stack. Implementation complexity often requires Oracle consulting.", fr: "Solide si vous êtes sur la pile Oracle. La complexité de mise en oeuvre exige souvent des services-conseils d'Oracle." },
     year_founded: 2003, g2_rating: "3.8/5",
     languages: 25, browser_count: 5, compliance_count: 4, reviews_count: 130,
     idp_type: "Enterprise IGA"
@@ -6395,63 +6419,63 @@ Object.assign(ENRICHMENT, {
   // L9 CIAM
   auth0_ciam: {
     editor_score: 5,
-    editor_reasoning: { en: "Developer favorite CIAM. Excellent SDK + dashboard. Free tier generous. Enterprise pricing scales fast.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Developer favorite CIAM. Excellent SDK + dashboard. Free tier generous. Enterprise pricing scales fast.", fr: "CIAM favori des développeurs. Excellents SDK et tableau de bord. Forfait gratuit généreux. Les prix entreprise grimpent vite." },
     year_founded: 2013, g2_rating: "4.5/5",
     languages: 30, browser_count: 5, compliance_count: 6, reviews_count: 580,
     idp_type: "Cloud CIAM"
   },
   okta_customer_identity: {
     editor_score: 4,
-    editor_reasoning: { en: "Enterprise-grade Okta CIAM at scale. Same engineering as Workforce.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Enterprise-grade Okta CIAM at scale. Same engineering as Workforce.", fr: "CIAM Okta de calibre entreprise à grande échelle. Même ingénierie que Workforce." },
     year_founded: 2017, g2_rating: "4.3/5",
     languages: 20, browser_count: 5, compliance_count: 6, reviews_count: 220,
     idp_type: "Cloud CIAM (enterprise)"
   },
   ping_one_ciam: {
     editor_score: 4,
-    editor_reasoning: { en: "Enterprise CIAM with DaVinci orchestration. Strong in banking/insurance.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Enterprise CIAM with DaVinci orchestration. Strong in banking/insurance.", fr: "CIAM d'entreprise avec orchestration DaVinci. Solide dans la banque et l'assurance." },
     year_founded: 2002, g2_rating: "4.3/5",
     languages: 20, browser_count: 5, compliance_count: 5, reviews_count: 180,
     idp_type: "Cloud CIAM"
   },
   stytch_ciam: {
     editor_score: 4,
-    editor_reasoning: { en: "Passwordless-first modern CIAM. Best for startups and modern SaaS prioritizing UX.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Passwordless-first modern CIAM. Best for startups and modern SaaS prioritizing UX.", fr: "CIAM moderne axé d'abord sur le sans-mot-de-passe. Idéal pour les startups et les SaaS modernes qui priorisent l'expérience utilisateur." },
     year_founded: 2019, g2_rating: "4.6/5",
     languages: 10, browser_count: 5, compliance_count: 2, reviews_count: 95,
     idp_type: "Modern CIAM"
   },
   frontegg_ciam: {
     editor_score: 4,
-    editor_reasoning: { en: "B2B SaaS-specific CIAM. Multi-tenant + self-service admin out of the box.", fr: "TODO_FR" },
+    editor_reasoning: { en: "B2B SaaS-specific CIAM. Multi-tenant + self-service admin out of the box.", fr: "CIAM spécifique au SaaS B2B. Multi-tenant et administration en libre-service dès l'installation." },
     year_founded: 2019, g2_rating: "4.7/5",
     languages: 5, browser_count: 5, compliance_count: 2, reviews_count: 110,
     idp_type: "B2B CIAM"
   },
   firebase_auth: {
     editor_score: 4,
-    editor_reasoning: { en: "Free at 50K MAU. Hard to beat for startups and mobile-first apps. Limited enterprise features.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Free at 50K MAU. Hard to beat for startups and mobile-first apps. Limited enterprise features.", fr: "Gratuit jusqu'à 50K MAU. Difficile à battre pour les startups et les applications mobiles d'abord. Fonctions entreprise limitées." },
     year_founded: 2014, g2_rating: "4.6/5",
     languages: 30, browser_count: 5, compliance_count: 4, reviews_count: 1200,
     idp_type: "Mobile-first CIAM (Google)"
   },
   amazon_cognito: {
     editor_score: 4,
-    editor_reasoning: { en: "AWS-native CIAM. Free 10K MAU (50K for pre-Nov-2024 pools). Less polished UX than Auth0, but native AWS integration is hard to beat.", fr: "TODO_FR" },
+    editor_reasoning: { en: "AWS-native CIAM. Free 10K MAU (50K for pre-Nov-2024 pools). Less polished UX than Auth0, but native AWS integration is hard to beat.", fr: "CIAM natif AWS. 10K MAU gratuits (50K pour les pools d'avant novembre 2024). Expérience utilisateur moins soignée qu'Auth0, mais l'intégration native à AWS est difficile à battre." },
     year_founded: 2014, g2_rating: "4.0/5",
     languages: 15, browser_count: 5, compliance_count: 5, reviews_count: 420,
     idp_type: "AWS-native CIAM"
   },
   fusionauth: {
     editor_score: 4,
-    editor_reasoning: { en: "Source-available CIAM, free for any-size self-host. Best for orgs with data sovereignty requirements (Quebec, EU).", fr: "TODO_FR" },
+    editor_reasoning: { en: "Source-available CIAM, free for any-size self-host. Best for orgs with data sovereignty requirements (Quebec, EU).", fr: "CIAM à code source disponible, gratuit en auto-hébergement quelle que soit la taille. Idéal pour les organisations soumises à des exigences de souveraineté des données (Québec, UE)." },
     year_founded: 2018, g2_rating: "4.6/5",
     languages: 15, browser_count: 5, compliance_count: 2, reviews_count: 140,
     idp_type: "Self-host CIAM"
   },
   forgerock_ciam: {
     editor_score: 4,
-    editor_reasoning: { en: "Enterprise CIAM in financial services/government. Post-Ping acquisition roadmap to watch.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Enterprise CIAM in financial services/government. Post-Ping acquisition roadmap to watch.", fr: "CIAM d'entreprise dans les services financiers et le gouvernement. Feuille de route après l'acquisition par Ping à surveiller." },
     year_founded: 2010, g2_rating: "4.1/5",
     languages: 20, browser_count: 5, compliance_count: 5, reviews_count: 170,
     idp_type: "Enterprise CIAM"
@@ -6581,42 +6605,42 @@ PRODUCTS.forEach(p => {
 Object.assign(ENRICHMENT, {
   lets_encrypt: {
     editor_score: 5,
-    editor_reasoning: { en: "Used by about 65% of all websites (W3Techs, Nov 2026). Free, automated, ACME-native. Use for every public-facing HTTPS endpoint. Cannot be beaten on cost or availability.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Used by about 65% of all websites (W3Techs, Nov 2026). Free, automated, ACME-native. Use for every public-facing HTTPS endpoint. Cannot be beaten on cost or availability.", fr: "Utilisé par environ 65% de tous les sites Web (W3Techs, nov. 2026). Gratuit, automatisé, natif ACME. À utiliser pour chaque endpoint HTTPS public. Imbattable sur le coût et la disponibilité." },
     year_founded: 2015, g2_rating: "n/a (non-profit service)",
     languages: 5, browser_count: 5, compliance_count: 2, reviews_count: 0,
     idp_type: "Public CA (ACME)"
   },
   google_trust_services: {
     editor_score: 4,
-    editor_reasoning: { en: "Google-run public CA. Free for GCP customers. Multi-CA strategy: pair with Let's Encrypt for diversification.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Google-run public CA. Free for GCP customers. Multi-CA strategy: pair with Let's Encrypt for diversification.", fr: "CA publique exploitée par Google. Gratuite pour les clients GCP. Stratégie multi-CA: à jumeler avec Let's Encrypt pour diversifier." },
     year_founded: 2017, g2_rating: "4.3/5",
     languages: 30, browser_count: 5, compliance_count: 4, reviews_count: 35,
     idp_type: "Public CA (Google)"
   },
   zerossl: {
     editor_score: 4,
-    editor_reasoning: { en: "HID Global's free ACME CA (acquired Jan 2024). Strong alternative to Let's Encrypt, especially when Let's Encrypt rate limits hit.", fr: "TODO_FR" },
+    editor_reasoning: { en: "HID Global's free ACME CA (acquired Jan 2024). Strong alternative to Let's Encrypt, especially when Let's Encrypt rate limits hit.", fr: "CA ACME gratuite de HID Global (acquise en janv. 2024). Excellente solution de rechange à Let's Encrypt, surtout quand les limites de débit de Let's Encrypt sont atteintes." },
     year_founded: 2018, g2_rating: "4.4/5 (83)",
     languages: 15, browser_count: 5, compliance_count: 2, reviews_count: 70,
     idp_type: "Public CA (ACME, free tier)"
   },
   cyberark_workforce_identity: {
     editor_score: 4,
-    editor_reasoning: { en: "CyberArk's IdP, natural fit for CyberArk PAM customers consolidating workforce + privileged identity. Less brand recognition than Okta/Entra but mature.", fr: "TODO_FR" },
+    editor_reasoning: { en: "CyberArk's IdP, natural fit for CyberArk PAM customers consolidating workforce + privileged identity. Less brand recognition than Okta/Entra but mature.", fr: "L'IdP de CyberArk, un choix naturel pour les clients de CyberArk PAM qui consolident identités de la main-d'oeuvre et identités privilégiées. Moins connu qu'Okta/Entra, mais mature." },
     year_founded: 1999, g2_rating: "4.4/5",
     languages: 20, browser_count: 5, compliance_count: 4, reviews_count: 184,
     idp_type: "Cloud Workforce IdP"
   },
   entra_external_id: {
     editor_score: 4,
-    editor_reasoning: { en: "Microsoft's current CIAM (replaces Azure AD B2C). Free 50K MAU, generous starter. Strong for Microsoft-centric orgs. Migrations from B2C are non-trivial.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Microsoft's current CIAM (replaces Azure AD B2C). Free 50K MAU, generous starter. Strong for Microsoft-centric orgs. Migrations from B2C are non-trivial.", fr: "Le CIAM actuel de Microsoft (remplace Azure AD B2C). 50K MAU gratuits, un départ généreux. Solide pour les organisations centrées sur Microsoft. Les migrations depuis B2C sont non triviales." },
     year_founded: 2024, g2_rating: "4.2/5",
     languages: 30, browser_count: 5, compliance_count: 6, reviews_count: 65,
     idp_type: "Cloud CIAM (Microsoft)"
   },
   cyberark_epm: {
     editor_score: 4,
-    editor_reasoning: { en: "Endpoint privilege manager, least-privilege controls for Windows/macOS/Linux endpoints. Often justified by ransomware defense alone.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Endpoint privilege manager, least-privilege controls for Windows/macOS/Linux endpoints. Often justified by ransomware defense alone.", fr: "Gestionnaire de privilèges des endpoints, contrôles de moindre privilège pour les endpoints Windows/macOS/Linux. Souvent justifié par la seule défense contre les rançongiciels." },
     year_founded: 1999, g2_rating: "4.4/5",
     languages: 15, browser_count: 5, compliance_count: 4, reviews_count: 145,
     idp_type: "Endpoint Privilege Security"

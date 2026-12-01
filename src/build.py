@@ -108,6 +108,7 @@ def main():
     strings_fr = json.load(open(os.path.join(I18N_DIR, 'fr.json')))
     data_js = open(os.path.join(SRC, 'data.js')).read()
     enrich_js = open(os.path.join(SRC, 'enrich.js')).read()
+    refs_js = open(os.path.join(SRC, 'refs.js')).read() if os.path.exists(os.path.join(SRC, 'refs.js')) else 'const REFERENCES = {};'
     app_js = open(os.path.join(SRC, 'app.js')).read()
     html_template = open(os.path.join(SRC, 'index.html')).read()
 
@@ -146,6 +147,7 @@ def main():
     new_scripts = (
         f'<script>\n{data_js}\n</script>\n'
         f'<script>\n{enrich_js}\n</script>\n'
+        f'<script>\n{refs_js}\n</script>\n'
         f'<script>\n{boot_js}\n</script>\n'
         f'<script>\n{app_js}\n</script>'
     )

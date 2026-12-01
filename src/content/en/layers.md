@@ -60,6 +60,23 @@ Credential management spans nine distinct problem domains. Each layer has differ
 
 **Examples:** Yopass, OneTimeSecret, Cryptgeon, Hemmelig, PrivateBin, Bitwarden Send, 1Password Item Sharing, Keeper One-Time Share.
 
+## L6: Certificate Lifecycle Management
+
+**Actor:** Infrastructure and platform teams, Windows admins running an internal CA, and security teams accountable for outages and audits.
+
+**Threat model:** Expired certificates that take down production, forgotten certificates nobody owns, and weak internal CAs abused for privilege escalation. Public TLS lifetimes are heading toward 47 days, so manual renewal stops being workable.
+
+**What it does:** Discovers certificates, issues and renews them automatically (usually over ACME), deploys them to servers and load balancers, and tracks ownership. Some products are the CA itself, some only automate against other CAs, and commercial CLM suites manage certificates from any CA.
+
+**Examples:**
+1. **Let's Encrypt**: the free, ACME-native default for public HTTPS.
+2. **cert-manager**: the standard automation layer for Kubernetes.
+3. **smallstep step-ca** and **EJBCA Community Edition**: open-source private CAs, EJBCA as an AD CS replacement on Linux.
+4. **Venafi (Next-Generation Trust Security)**, **Keyfactor Command**, **AppViewX AVX ONE**, **Sectigo Certificate Manager**: enterprise and mid-market CLM.
+5. **CertKit**: flat-priced CLM for small and mid-sized Windows shops.
+
+**Editorial note:** Inventory first. Under 300 users, Let's Encrypt or ZeroSSL, cert-manager and one internal CA usually cover it. Buy a CLM suite only when certificate count, audit demands or multiple CAs make spreadsheets and cron jobs the real risk, and check where the vendor hosts data under Law 25.
+
 ## Why split this way
 
 A single vendor trying to do all 9 layers tends to do 1 well and 8 poorly. Picking best-of-breed per layer is harder to procure but easier to operate, easier to audit, and easier to replace one piece without ripping out the rest.
