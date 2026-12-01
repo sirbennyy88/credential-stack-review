@@ -2386,5 +2386,671 @@ const REFERENCES = {
 "url": "https://apps.apple.com/app/id6783071787",
 "date": "2026-12-01"
 }
+],
+"keepass2": [
+{
+"label": "source: keepass.info",
+"url": "https://keepass.info/download.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: keepass.info",
+"url": "https://keepass.info/help/kb/sec_issues.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: cvedetails.com",
+"url": "https://www.cvedetails.com/cve/CVE-2023-32784/",
+"date": "2026-11-30"
+},
+{
+"label": "source: nvd.nist.gov",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32784",
+"date": "2026-11-30"
+},
+{
+"label": "source: nvd.nist.gov",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-24055",
+"date": "2026-11-30"
+}
+],
+"bw_families": [
+{
+"label": "source: bitwarden.com",
+"url": "https://bitwarden.com/en-gb/pick-your-plan.md",
+"date": "2026-11-30"
+},
+{
+"label": "source: businesswire.com",
+"url": "https://www.businesswire.com/news/home/20260121289564/en/Bitwarden-Enhances-Premium-and-Families-Plans-With-Proactive-Security-Protections-for-All-Users",
+"date": "2026-11-30"
+},
+{
+"label": "source: bitwarden.com",
+"url": "https://bitwarden.com/blog/bitwarden-2026-product-roundup/",
+"date": "2026-11-30"
+},
+{
+"label": "source: tradingeconomics.com",
+"url": "https://tradingeconomics.com/canada/currency/news/601620",
+"date": "2026-11-30"
+}
+],
+"proton_pass_free": [
+{
+"label": "source: proton.me",
+"url": "https://proton.me/ca/pass/pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/Proton_Pass",
+"date": "2026-11-30"
+},
+{
+"label": "source: proton.me",
+"url": "https://proton.me/blog/pass-roadmap-spring-summer-2026",
+"date": "2026-11-30"
+}
+],
+"proton_pass_plus": [
+{
+"label": "source: proton.me",
+"url": "https://proton.me/ca/pass/pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/Proton_Pass",
+"date": "2026-11-30"
+},
+{
+"label": "source: proton.me",
+"url": "https://proton.me/blog/pass-roadmap-spring-summer-2026",
+"date": "2026-11-30"
+}
+],
+"proton_pass_family": [
+{
+"label": "source: proton.me",
+"url": "https://proton.me/ca/pass/pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/Proton_Pass",
+"date": "2026-11-30"
+},
+{
+"label": "source: allaboutcookies.org",
+"url": "https://allaboutcookies.org/best-password-managers-for-families",
+"date": "2026-11-30"
+}
+],
+"nordpass_premium": [
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/nordpass/",
+"date": "2026-11-30"
+},
+{
+"label": "source: nordpass.com",
+"url": "https://nordpass.com/plans/",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/NordPass",
+"date": "2026-11-30"
+}
+],
+"nordpass_family": [
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/nordpass/",
+"date": "2026-11-30"
+},
+{
+"label": "source: nordpass.com",
+"url": "https://nordpass.com/plans/",
+"date": "2026-11-30"
+},
+{
+"label": "source: allaboutcookies.org",
+"url": "https://allaboutcookies.org/best-password-managers-for-families",
+"date": "2026-11-30"
+}
+],
+"dashlane_premium": [
+{
+"label": "source: pricingsaas.com",
+"url": "https://pricingsaas.com/companies/dashlane",
+"date": "2026-11-30"
+},
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/dashlane/",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.dashlane.com",
+"url": "https://support.dashlane.com/hc/en-us/articles/33254091766802-FAQ-about-the-personal-plans-pricing-change",
+"date": "2026-11-30"
+},
+{
+"label": "source: dashlane.com",
+"url": "https://www.dashlane.com/personal-pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/Dashlane",
+"date": "2026-11-30"
+}
+],
+"dashlane_friends_family": [
+{
+"label": "source: pricingsaas.com",
+"url": "https://pricingsaas.com/companies/dashlane",
+"date": "2026-11-30"
+},
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/dashlane/",
+"date": "2026-11-30"
+},
+{
+"label": "source: dashlane.com",
+"url": "https://www.dashlane.com/personal-pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: allaboutcookies.org",
+"url": "https://allaboutcookies.org/best-password-managers-for-families",
+"date": "2026-11-30"
+}
+],
+"roboform_premium": [
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/roboform/",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/RoboForm",
+"date": "2026-11-30"
+}
+],
+"roboform_family": [
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/roboform/",
+"date": "2026-11-30"
+},
+{
+"label": "source: allaboutcookies.org",
+"url": "https://allaboutcookies.org/best-password-managers-for-families",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/RoboForm",
+"date": "2026-11-30"
+}
+],
+"enpass_personal": [
+{
+"label": "source: enpass.io",
+"url": "https://www.enpass.io/pricing/",
+"date": "2026-11-30"
+},
+{
+"label": "source: enpass.io",
+"url": "https://www.enpass.io/personal/",
+"date": "2026-11-30"
+},
+{
+"label": "source: tradingeconomics.com",
+"url": "https://tradingeconomics.com/canada/currency/news/601620",
+"date": "2026-11-30"
+}
+],
+"lastpass_personal": [
+{
+"label": "source: lastpass.com",
+"url": "https://www.lastpass.com/pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: security.org",
+"url": "https://www.security.org/password-manager/lastpass/",
+"date": "2026-11-30"
+},
+{
+"label": "source: en.wikipedia.org",
+"url": "https://en.wikipedia.org/wiki/LastPass",
+"date": "2026-11-30"
+},
+{
+"label": "source: ico.org.uk",
+"url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/12/password-manager-provider-fined",
+"date": "2026-11-30"
+}
+],
+"strongbox": [
+{
+"label": "source: apps.apple.com",
+"url": "https://apps.apple.com/ca/app/strongbox-password-manager/id897283731",
+"date": "2026-11-30"
+},
+{
+"label": "source: mjtsai.com",
+"url": "https://mjtsai.com/blog/2025/03/14/strongbox-acquired-by-applause-group",
+"date": "2026-11-30"
+},
+{
+"label": "source: openalternative.co",
+"url": "https://openalternative.co/blog/best-self-hosted-password-managers",
+"date": "2026-11-30"
+}
+],
+"keepassium": [
+{
+"label": "source: apps.apple.com",
+"url": "https://apps.apple.com/ca/app/keepassium-keepass/id1435127111",
+"date": "2026-11-30"
+},
+{
+"label": "source: privacyguides.org",
+"url": "https://www.privacyguides.org/articles/2025/05/13/keepassium-review/",
+"date": "2026-11-30"
+},
+{
+"label": "source: openalternative.co",
+"url": "https://openalternative.co/blog/best-self-hosted-password-managers",
+"date": "2026-11-30"
+}
+],
+"keepassdx": [
+{
+"label": "source: github.com",
+"url": "https://github.com/Kunzisoft/KeePassDX/releases",
+"date": "2026-11-30"
+},
+{
+"label": "source: openalternative.co",
+"url": "https://openalternative.co/blog/best-self-hosted-password-managers",
+"date": "2026-11-30"
+}
+],
+"aliasvault": [
+{
+"label": "source: aliasvault.com",
+"url": "https://www.aliasvault.com/blog/aliasvault-turns-two",
+"date": "2026-11-30"
+},
+{
+"label": "source: aliasvault.com",
+"url": "https://www.aliasvault.com/pricing",
+"date": "2026-11-30"
+},
+{
+"label": "source: alternativeto.net",
+"url": "https://alternativeto.net/news/2026/10/aliasvault-0-31-brings-faster-vault-synchronization-and-vault-sharing-with-family-members",
+"date": "2026-11-30"
+},
+{
+"label": "source: howtogeek.com",
+"url": "https://www.howtogeek.com/these-self-hosted-password-managers-are-having-a-moment-in-2026/",
+"date": "2026-11-30"
+}
+],
+"pearpass": [
+{
+"label": "source: theblock.co",
+"url": "https://www.theblock.co/amp/post/382973/tether-launches-peer-to-peer-password-manager-pearpass",
+"date": "2026-11-30"
+},
+{
+"label": "source: github.com",
+"url": "https://github.com/tetherto/pearpass-app-desktop",
+"date": "2026-11-30"
+},
+{
+"label": "source: openalternative.co",
+"url": "https://openalternative.co/blog/best-self-hosted-password-managers",
+"date": "2026-11-30"
+}
+],
+"expresskeys": [
+{
+"label": "source: expressvpn.com",
+"url": "https://www.expressvpn.com/blog/expresskeys-password-manager/",
+"date": "2026-11-30"
+}
+],
+"builtin_google": [
+{
+"label": "source: security.googleblog.com",
+"url": "https://security.googleblog.com/2024/07/improving-security-of-chrome-cookies-on.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.google.com",
+"url": "https://support.google.com/accounts/answer/11350823",
+"date": "2026-11-30"
+},
+{
+"label": "source: chromium.googlesource.com",
+"url": "https://chromium.googlesource.com/chromium/src/+/490631eda4ce00a02f5e599b95adfe058493a00a/docs/linux/password_storage.md",
+"date": "2026-11-30"
+},
+{
+"label": "source: blog.google",
+"url": "https://blog.google/technology/safety-security/google-password-manager-passkeys-update-september-2024/",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.google.com",
+"url": "https://support.google.com/chrome/a/answer/9696707",
+"date": "2026-11-30"
+},
+{
+"label": "source: elastic.co",
+"url": "https://www.elastic.co/security-labs/katz-and-mouse-game",
+"date": "2026-11-30"
+},
+{
+"label": "source: computerworld.com",
+"url": "https://www.computerworld.com/article/4148612/chrome-encryption-bypass-discovered-new-malware-steals-passwords-and-cookies.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: kaspersky.com",
+"url": "https://www.kaspersky.com/blog/chrome-application-bound-encryption-bypass-voidstealer/55735/",
+"date": "2026-11-30"
+},
+{
+"label": "source: cyberark.com",
+"url": "https://www.cyberark.com/resources/threat-research-blog/c4-bomb-blowing-up-chromes-appbound-cookie-encryption",
+"date": "2026-11-30"
+}
+],
+"builtin_apple": [
+{
+"label": "source: support.apple.com",
+"url": "https://support.apple.com/guide/security/keychain-data-protection-secb0694df1a/web",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.apple.com",
+"url": "https://support.apple.com/en-us/102651",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.apple.com",
+"url": "https://support.apple.com/guide/security/secure-icloud-keychain-recovery-secdeb202947/web",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.apple.com",
+"url": "https://support.apple.com/guide/deployment/depbf9a02986/web",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.apple.com",
+"url": "https://support.apple.com/guide/iphone/share-passwords-iphe6b2b7043/ios",
+"date": "2026-11-30"
+},
+{
+"label": "source: computerworld.com",
+"url": "https://www.computerworld.com/article/3629310/apple-brings-icloud-passwords-to-windows-microsofts-edge.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: 9to5mac.com",
+"url": "https://9to5mac.com/2025/06/13/ios-26-passkeys-password-transfer/",
+"date": "2026-11-30"
+},
+{
+"label": "source: sophos.com",
+"url": "https://www.sophos.com/en-us/blog/why-amos-matters-the-macos-malware-stealing-data-at-scale",
+"date": "2026-11-30"
+}
+],
+"builtin_edge": [
+{
+"label": "source: learn.microsoft.com",
+"url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-password-manager-security",
+"date": "2026-11-30"
+},
+{
+"label": "source: bleepingcomputer.com",
+"url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-edge-to-stop-loading-cleartext-passwords-in-memory-on-startup",
+"date": "2026-11-30"
+},
+{
+"label": "source: blogs.windows.com",
+"url": "https://blogs.windows.com/msedgedev/2025/06/11/introducing-secure-password-deployment-in-microsoft-edge-for-business",
+"date": "2026-11-30"
+},
+{
+"label": "source: blogs.windows.com",
+"url": "https://blogs.windows.com/msedgedev/2025/11/03/microsoft-edge-introduces-passkey-saving-and-syncing-with-microsoft-password-manager/",
+"date": "2026-11-30"
+},
+{
+"label": "source: thehackernews.com",
+"url": "https://thehackernews.com/2025/07/microsoft-removes-password-management.html",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.microsoft.com",
+"url": "https://support.microsoft.com/en-US/authenticator/changes-to-microsoft-authenticator-autofill",
+"date": "2026-11-30"
+},
+{
+"label": "source: kaspersky.com",
+"url": "https://www.kaspersky.com/blog/chrome-application-bound-encryption-bypass-voidstealer/55735/",
+"date": "2026-11-30"
+}
+],
+"builtin_firefox": [
+{
+"label": "source: support.mozilla.org",
+"url": "https://support.mozilla.org/en-US/kb/use-primary-password-protect-stored-logins",
+"date": "2026-11-30"
+},
+{
+"label": "source: support.mozilla.org",
+"url": "https://support.mozilla.org/en-US/kb/how-firefox-securely-saves-passwords",
+"date": "2026-11-30"
+},
+{
+"label": "source: linuxtoday.com",
+"url": "https://www.linuxtoday.com/blog/firefox-144-to-strengthen-the-encryption-of-logins-in-the-firefox-password-manager/",
+"date": "2026-11-30"
+},
+{
+"label": "source: hacks.mozilla.org",
+"url": "https://hacks.mozilla.org/2018/11/firefox-sync-privacy/",
+"date": "2026-11-30"
+},
+{
+"label": "source: bugzilla.mozilla.org",
+"url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1792433",
+"date": "2026-11-30"
+},
+{
+"label": "source: sophos.com",
+"url": "https://www.sophos.com/en-us/blog/why-amos-matters-the-macos-malware-stealing-data-at-scale",
+"date": "2026-11-30"
+}
+],
+"builtin_samsung": [
+{
+"label": "source: samsung.com",
+"url": "https://www.samsung.com/ca/apps/samsung-pass/",
+"date": "2026-11-30"
+},
+{
+"label": "source: samsung.com",
+"url": "https://www.samsung.com/ca/support/apps-services/how-to-use-samsung-pass-on-your-samsung-computer/",
+"date": "2026-11-30"
+},
+{
+"label": "source: news.samsung.com",
+"url": "https://news.samsung.com/us/samsung-empowers-customers-with-innovative-democratized-security-solutions-sdc23/",
+"date": "2026-11-30"
+},
+{
+"label": "source: samsung.com",
+"url": "https://www.samsung.com/us/support/answer/ANS10003637",
+"date": "2026-11-30"
+},
+{
+"label": "source: news.samsung.com",
+"url": "https://news.samsung.com/ca/the-knox-journals-the-passwordless-future-of-security",
+"date": "2026-11-30"
+}
+],
+"nordpass_enterprise": [
+{
+"label": "Vendor product page",
+"url": "https://nordpass.com/business/",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://nordpass.com",
+"date": "2026-12-01"
+}
+],
+"azure_kv": [
+{
+"label": "Vendor product page",
+"url": "https://azure.microsoft.com/en-us/products/key-vault/",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://azure.microsoft.com",
+"date": "2026-12-01"
+}
+],
+"gitlab_secrets_manager": [
+{
+"label": "GitLab Secrets Manager docs",
+"url": "https://docs.gitlab.com/ci/secrets/",
+"date": "2026-12-01"
+}
+],
+"openbao": [
+{
+"label": "OpenBao project site",
+"url": "https://openbao.org/",
+"date": "2026-12-01"
+},
+{
+"label": "OpenBao GitHub",
+"url": "https://github.com/openbao/openbao",
+"date": "2026-12-01"
+}
+],
+"authelia": [
+{
+"label": "Vendor product page",
+"url": "https://www.authelia.com",
+"date": "2026-12-01"
+}
+],
+"aws_iam_identity_center": [
+{
+"label": "Vendor product page",
+"url": "https://aws.amazon.com/iam/identity-center/",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://aws.amazon.com",
+"date": "2026-12-01"
+}
+],
+"beyond_identity": [
+{
+"label": "Vendor site",
+"url": "https://www.beyondidentity.com/",
+"date": "2026-12-01"
+}
+],
+"google_workspace_id": [
+{
+"label": "Vendor site",
+"url": "https://workspace.google.com/products/admin/",
+"date": "2026-12-01"
+}
+],
+"active_directory": [
+{
+"label": "Vendor product page",
+"url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://www.microsoft.com",
+"date": "2026-12-01"
+}
+],
+"ping_identity": [
+{
+"label": "Vendor product page",
+"url": "https://www.pingidentity.com/en/platform.html",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://www.pingidentity.com",
+"date": "2026-12-01"
+}
+],
+"cryptgeon": [
+{
+"label": "Vendor product page",
+"url": "https://github.com/cupcakearmy/cryptgeon",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://cryptgeon.org",
+"date": "2026-12-01"
+}
+],
+"privatebin": [
+{
+"label": "Vendor product page",
+"url": "https://github.com/PrivateBin/PrivateBin",
+"date": "2026-12-01"
+},
+{
+"label": "Vendor site",
+"url": "https://privatebin.info",
+"date": "2026-12-01"
+}
+],
+"segura_pam": [
+{
+"label": "Segura PAM site",
+"url": "https://segura.security/",
+"date": "2026-12-01"
+}
+],
+"descope_ciam": [
+{
+"label": "Descope site",
+"url": "https://www.descope.com/",
+"date": "2026-12-01"
+}
 ]
 };
