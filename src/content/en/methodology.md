@@ -155,6 +155,8 @@ But for **Quebec sovereignty** specifically, where the data must remain in Quebe
 
 **The honest editorial position:** For 99% of Quebec organizations, "Canadian-resident data with strong zero-knowledge encryption" is the right pragmatic answer. The vendor doesn't need to be Quebec-headquartered if the encryption model means the vendor can't read your data anyway. Reserve true Quebec-sovereign procurement for cases with explicit regulatory or political requirements.
 
+<a name="sovereign-cloud"></a>
+
 ## 🏛️ The sovereign-cloud context: Microsoft 365, La Suite Numérique, and the Quebec procurement debate
 
 This section is **adjacent to, not part of, the 9-layer credential framework.** Microsoft 365 and La Suite Numérique are productivity/Office suites, they are not credential management products. But the procurement debate around them affects which **L3 Identity Provider** a Quebec organization can practically choose (since IdPs are usually bundled with the productivity suite), so it is worth understanding for context.

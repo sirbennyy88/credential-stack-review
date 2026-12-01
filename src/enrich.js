@@ -3459,7 +3459,7 @@ const ENRICHMENT = {
       ],
       "fr": [
         "Apache-2.0, 6934 étoiles, v2.15.0 le 2026-11-10",
-        "Pont GitOps courant de Vault, OpenBao et des coffres cloud vers Kubernetes",
+        "Pont GitOps de facto de Vault, OpenBao et des coffres cloud vers Kubernetes",
         "Red Hat a publié une introduction à ESO pour OpenShift le 2025-11-11"
       ]
     },
@@ -3582,7 +3582,7 @@ const ENRICHMENT = {
     "editor_score": 2,
     "editor_reasoning": {
       "en": "Strong cadence and vendor neutral design from an established company (Cachix, v0.21.1 on 2026-09-27, 1634 stars), but pre-1.0, unaudited and a thin abstraction that enforces no central policy. Watchlist: revisit at 1.0.",
-      "fr": "Cadence soutenue et conception neutre envers les fournisseurs par une entreprise établie (Cachix, v0.21.1 le 2026-09-27, 1634 étoiles), mais pré-1.0, non auditée et une abstraction mince qui n'impose aucune politique centrale. À surveiller : à réévaluer à la 1.0."
+      "fr": "Cadence soutenue et conception neutre envers les fournisseurs de la part d'une entreprise établie (Cachix, v0.21.1 le 2026-09-27, 1634 étoiles), mais pré-1.0, non auditée, et une abstraction mince qui n'impose aucune politique centrale. À surveiller : à réévaluer à la 1.0."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -3645,8 +3645,8 @@ const ENRICHMENT = {
       ],
       "fr": [
         "Gratuit et libre (Apache-2.0), 1634 étoiles",
-        "Neutre envers les fournisseurs sur 35 fournisseurs; évite l'enfermement",
-        "Cadence rapide par une entreprise établie (Cachix)"
+        "Neutre envers les fournisseurs, avec 35 fournisseurs pris en charge; évite l'enfermement propriétaire",
+        "Cadence rapide de la part d'une entreprise établie (Cachix)"
       ]
     },
     "score_missing": {
@@ -4595,7 +4595,7 @@ const ENRICHMENT = {
     "editor_score": 3,
     "editor_reasoning": {
       "en": "Best-known open source SSPR for LDAP and AD, actively released (v1.8.2, 30 Sep, year inferred as 2026 with medium confidence) and it fills the empty open source slot in L4. Conservative 3/5: no independent audit, 1.8.2 fixed missing rate limiting on security-answer and SMS token attempts, advisories still pending, AD changes need LDAPS and there is no native Entra support.",
-      "fr": "SSPR open source le plus connu pour LDAP et AD, publié activement (v1.8.2, 30 sept., année inférée comme 2026 avec une confiance moyenne), et il comble la case open source vide du L4. Note prudente de 3/5 : aucun audit indépendant, la 1.8.2 a corrigé l'absence de limitation de débit sur les réponses de sécurité et les jetons SMS, avis de sécurité encore en attente, changements AD via LDAPS et aucun support Entra natif."
+      "fr": "SSPR open source le plus connu pour LDAP et AD, publié activement (v1.8.2, 30 sept., année inférée comme 2026 avec un niveau de confiance moyen), et il comble la case open source vide du L4. Note prudente de 3/5 : aucun audit indépendant, la 1.8.2 a corrigé l'absence de limitation de débit sur les réponses de sécurité et les jetons SMS, avis de sécurité encore en attente, changements AD via LDAPS et aucun support Entra natif."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -5057,7 +5057,7 @@ const ENRICHMENT = {
     "editor_score": 3,
     "editor_reasoning": {
       "en": "Very popular (9.3k stars, v0.4.38 on 2026-11-16) GUI ACME issuance and deployment tool, on the watchlist because it is pre-1.0 with weekly releases, unaudited, and the only independent comment found (Sept 2025) doubted production reliability and called it a wrapper around the lego ACME client. Conservative 3/5.",
-      "fr": "Outil GUI d'émission et de déploiement ACME très populaire (9,3 k étoiles, v0.4.38 le 2026-11-16), à surveiller parce qu'il est pré-1.0 avec des versions hebdomadaires, non audité, et que le seul commentaire indépendant trouvé (sept. 2025) doutait de la fiabilité en production et le décrivait comme une enveloppe autour du client ACME lego. Note prudente de 3/5."
+      "fr": "Outil GUI d'émission et de déploiement ACME très populaire (9,3 k étoiles, v0.4.38 le 2026-11-16), à surveiller parce qu'il est pré-1.0 avec des versions hebdomadaires, non audité, et que le seul commentaire indépendant trouvé (sept. 2025) doutait de la fiabilité en production et le décrivait comme une surcouche du client ACME lego. Note prudente de 3/5."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -5245,7 +5245,7 @@ const ENRICHMENT = {
     "editor_score": 2,
     "editor_reasoning": {
       "en": "Active, well-liked solo project (1.2k stars, v1.4.1 on 2026-10-26 with the year inferred from GitHub's display rule) that fills the small mTLS client certificate gap, on the watchlist because it is unaudited, solo, has no ACME support and is aimed at home and small scale. Conservative 2/5.",
-      "fr": "Projet solo actif et apprécié (1,2 k étoiles, v1.4.1 le 2026-10-26, année inférée selon la règle d'affichage de GitHub) qui comble le petit créneau des certificats clients mTLS, à surveiller parce qu'il est non audité, solo, sans support ACME et destiné à la maison et aux petites échelles. Note prudente de 2/5."
+      "fr": "Projet solo actif et apprécié (1,2 k étoiles, v1.4.1 le 2026-10-26, année inférée selon la règle d'affichage de GitHub) qui comble le petit créneau des certificats clients mTLS, à surveiller parce qu'il est non audité, solo, sans support ACME et destiné à un usage domestique et à petite échelle. Note prudente de 2/5."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -5322,7 +5322,7 @@ const ENRICHMENT = {
       "fr": [
         "Mainteneur solo et non audité",
         "Aucun serveur ACME",
-        "Portée maison et petite échelle",
+        "Portée domestique et petite échelle",
         "Commentaires de la communauté partagés : un commentateur doutait des outils en conteneur et du soin du développeur"
       ]
     },
@@ -5339,7 +5339,7 @@ const ENRICHMENT = {
     "editor_score": 3,
     "editor_reasoning": {
       "en": "Only open Apache-2.0 enterprise style CLM found (public development since 2021 as CZERTAINLY, 12 listed maintainers, CNCF sandbox application filed 2026-11-28), on the watchlist because activity and adoption are unverified: no release or commit date was read, no GitHub releases are listed, and the main repo has 26 stars. No audit, rename pending trademark approval. Conservative 3/5.",
-      "fr": "Seule plateforme CLM de type entreprise sous Apache-2.0 trouvée (développement public depuis 2021 sous le nom CZERTAINLY, 12 mainteneurs listés, candidature au CNCF sandbox déposée le 2026-11-28), à surveiller parce que l'activité et l'adoption ne sont pas vérifiées : aucune date de version ou de commit lue, aucune version listée sur GitHub et 26 étoiles sur le dépôt principal. Aucun audit, renommage en attente d'approbation de la marque. Note prudente de 3/5."
+      "fr": "Seule plateforme CLM de type entreprise sous Apache-2.0 trouvée (développement public depuis 2021 sous le nom CZERTAINLY, 12 mainteneurs listés, candidature au CNCF sandbox déposée le 2026-11-28), à surveiller parce que l'activité et l'adoption ne sont pas vérifiées : aucune date de version ou de commit lue, aucune version listée sur GitHub et 26 étoiles sur le dépôt principal. Aucun audit, renommage en attente d'approbation de la marque de commerce. Note prudente de 3/5."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -5416,8 +5416,8 @@ const ENRICHMENT = {
       "fr": [
         "Activité des 90 derniers jours non confirmée; aucune version listée sur GitHub",
         "Aucun audit par un tiers (Trivy et CodeQL seulement)",
-        "Peu d'étoiles (26); renommage en attente d'approbation de la marque",
-        "Natif Kubernetes, lourd à exploiter; adopteurs non nommés"
+        "Peu d'étoiles (26); renommage en attente d'approbation de la marque de commerce",
+        "Natif Kubernetes, lourd à exploiter; adoptants non nommés"
       ]
     },
     "score_watch": {
@@ -5756,7 +5756,7 @@ const ENRICHMENT = {
     "source_availability": "Full source on GitHub (Apache-2.0)",
     "score_tooltip": {
       "en": "2/5: strong access limits and client-side AES-256-GCM, but 13 stars, a solo unaudited maintainer and breaking major versions.",
-      "fr": "2/5 : fortes restrictions d'accès et AES-256-GCM côté client, mais 13 étoiles, mainteneur solo sans audit et versions majeures avec ruptures."
+      "fr": "2/5 : fortes restrictions d'accès et AES-256-GCM côté client, mais 13 étoiles, mainteneur solo sans audit et versions majeures qui brisent la compatibilité."
     },
     "score_earned": {
       "en": [
@@ -5884,7 +5884,7 @@ const ENRICHMENT = {
     "editor_score": 3,
     "editor_reasoning": {
       "en": "Most feature-complete and most starred (31.9k) open source PAM, active within 6 weeks (v5.1.1 on 20 Oct 2026, year inferred). Capped at 3: no independent audit found, EE gated features create an open-core split, frequent 2026 hardening fixes, a China-based vendor to review for supply chain policy, a heavy stack and a young v5 major version.",
-      "fr": "PAM libre le plus complet et le plus populaire (31,9 k étoiles), actif depuis moins de 6 semaines (v5.1.1 le 20 oct. 2026, année déduite). Plafonné à 3 : aucun audit indépendant trouvé, fonctions EE qui créent un modèle open-core, nombreux correctifs de durcissement en 2026, fournisseur basé en Chine à évaluer selon votre politique de chaîne d'approvisionnement, pile lourde et version majeure 5 récente."
+      "fr": "PAM libre le plus complet et le plus populaire (31,9 k étoiles), actif dans les 6 dernières semaines (v5.1.1 le 20 oct. 2026, année déduite). Plafonné à 3 : aucun audit indépendant trouvé, fonctions EE qui créent un modèle open-core, nombreux correctifs de durcissement en 2026, fournisseur basé en Chine à évaluer selon votre politique de chaîne d'approvisionnement, pile lourde et version majeure 5 récente."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -6248,7 +6248,7 @@ const ENRICHMENT = {
     "editor_score": 4,
     "editor_reasoning": {
       "en": "Only credible, actively released open source IGA with certification campaigns, role mining and lifecycle, plus a published third-party pentest (Radically Open Security, 2024-05-21: 3 High, 7 Elevated, 8 Low). Held at 4: recent own advisories (#27 Critical privilege escalation via audit log, #29 Groovy not disabled by default in 4.11.0 containers), Groovy as an RCE-prone core feature, gated features, a heavy footprint and narrower connectors than commercial suites.",
-      "fr": "Seul IGA libre crédible et publié activement, avec campagnes de certification, exploration de rôles et gestion du cycle de vie, plus un test d'intrusion tiers publié (Radically Open Security, 2024-05-21 : 3 critiques, 7 élevées, 8 faibles). Maintenu à 4 : avis récents (#27 élévation de privilèges critique via le journal d'audit, #29 Groovy non désactivé par défaut dans les conteneurs 4.11.0), Groovy comme fonction centrale à risque d'exécution de code, fonctions réservées aux abonnés, empreinte lourde et connecteurs moins nombreux que les suites commerciales."
+      "fr": "Seul IGA libre crédible et publié activement, avec campagnes de certification, exploration de rôles et gestion du cycle de vie, plus un test d'intrusion tiers publié (Radically Open Security, 2024-05-21 : 3 hautes, 7 élevées, 8 faibles). Maintenu à 4 : avis récents du projet (#27 élévation de privilèges critique via le journal d'audit, #29 Groovy non désactivé par défaut dans les conteneurs 4.11.0), Groovy comme fonction centrale à risque d'exécution de code, fonctions réservées aux abonnés, empreinte lourde et connecteurs moins nombreux que les suites commerciales."
     },
     "year_founded": null,
     "g2_rating": "n/a",
@@ -6508,7 +6508,7 @@ const ENRICHMENT = {
         "Licence et cadence de publication non vérifiées (page GitHub bloquée)",
         "Aucun audit de sécurité indépendant trouvé",
         "Petite communauté hors de l'Espagne et de l'Amérique latine; popularité non trouvée",
-        "Open-core : options entreprise réservées"
+        "Open-core : options d'entreprise réservées"
       ]
     },
     "score_watch": {
