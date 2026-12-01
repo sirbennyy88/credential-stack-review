@@ -844,7 +844,7 @@ function normFree(v) {
 }
 function normSelfHost(v) {
   const s = String(v == null ? "" : v).trim().toLowerCase();
-  if (s.startsWith("yes") || s.startsWith("n/a")) return "yes"; // n/a = local file you hold yourself
+  if (s.startsWith("yes") || s.startsWith("n/a") || s.startsWith("partial")) return "yes"; // n/a = local file you hold yourself
   return "no";
 }
 function normCanada(v) {

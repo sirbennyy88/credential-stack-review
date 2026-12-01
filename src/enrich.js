@@ -35,7 +35,7 @@ const ENRICHMENT = {
     languages: 50,
     browser_count: 9,
     compliance_count: 6,
-    reviews_count: 71,
+    reviews_count: 77,
     zero_knowledge_arch: "n/a",
     kdf_algorithm: "n/a",
     post_quantum_ready: "no",
@@ -117,11 +117,11 @@ const ENRICHMENT = {
     apps_compat: "Bitwarden official apps",
     mfa_methods: "TOTP, FIDO2 hardware, email, Duo",
     cli_tool: "bw", public_api: "yes (REST)",
-    audit_log_retention: "1 year",
+    audit_log_retention: "Retained indefinitely (web app and API view up to 367 days at a time)",
     vault_item_types: "Logins, cards, identities, notes, SSH keys",
     travel_mode: false, free_families_perk: "Enterprise tier only, free Families plan per employee",
     emergency_access: true, offline_access: true,
-    siem_integration: "Yes (Sentinel, Splunk via event webhook)",
+    siem_integration: "Yes (Elastic, Microsoft Sentinel, Panther, Rapid7, Sumo Logic, Splunk, plus Generic HEC push; Teams and Enterprise)",
     ad_direct: "Directory Connector (LDAP/AD/Okta/G Suite/Azure AD)",
     webhooks: true, watchtower: true, oidc: false, cm_encryption: false,
     data_export: "JSON encrypted, JSON, CSV",
@@ -470,7 +470,7 @@ const ENRICHMENT = {
     dark_web_monitoring: "BreachWatch (dark web)",
     ad_policy_enforcement: "no",
     itsm_integration: "ServiceNow, Jira, Splunk, Sentinel",
-    languages: 21, browser_count: 5, compliance_count: 4, reviews_count: 273,
+    languages: 21, browser_count: 5, compliance_count: 4, reviews_count: 285,
     zero_knowledge_arch: "n/a",
     kdf_algorithm: "n/a",
     post_quantum_ready: "no",
@@ -574,7 +574,7 @@ const ENRICHMENT = {
     dark_web_monitoring: "no",
     ad_policy_enforcement: "no",
     itsm_integration: "via M365",
-    languages: 30, browser_count: 7, compliance_count: 2, reviews_count: 0,
+    languages: 30, browser_count: 7, compliance_count: 3, reviews_count: 0,
     zero_knowledge_arch: "n/a",
     kdf_algorithm: "n/a",
     post_quantum_ready: "no",
@@ -753,7 +753,7 @@ const ENRICHMENT = {
   },
   padloc: {
     editor_score: 2, editor_reasoning: { en: "Smaller community, less battle-tested. Modern UI but niche.", fr: "TODO_FR" },
-    year_founded: 2019, g2_rating: "n/a",
+    year_founded: 2015, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "$0 SH; cloud Team $3.49 USD/u/mo ($34.90/yr), Business $6.99 USD/u/mo",
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -816,7 +816,7 @@ const ENRICHMENT = {
     score_watch: { en: [], fr: [] },
   },
   psono_ce: {
-    editor_score: 3, editor_reasoning: { en: "Audited code, 10-user cap on CE. Sound option for tiny shops with no SSO need.", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Audited code. CE is free and open source but lacks SSO and audit logging; the vendor says its Enterprise Edition is free for up to 10 users. Sound option for tiny shops.", fr: "TODO_FR" },
     year_founded: 2017, g2_rating: "4.7/5",
     cost_5u: 0, cost_30u: null, cost_infra_5u: 60, cost_infra_30u: 60,
     cost_note: "Free up to 10 users; N/A at 30 without Enterprise",
@@ -946,7 +946,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   lastpass_business: {
-    editor_score: 1, editor_reasoning: { en: "⛔ Disqualified: 2022 breach exposed encrypted vaults. Do not select.", fr: "TODO_FR" },
+    editor_score: 1, editor_reasoning: { en: "⛔ Disqualified: 2022 breach exposed encrypted vaults. June 2026: second customer-data exposure via vendor Klue (contact, support-case and CRM data from Salesforce; vaults not affected). Do not select.", fr: "TODO_FR" },
     year_founded: 2008, g2_rating: "4.5/5",
     cost_5u: 598, cost_30u: 3590, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1080,7 +1080,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   cyberark_workforce: {
-    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader 7 years but overkill for civilian (non-government) deployments. 3-4x cost of Bitwarden Enterprise for features you don't need.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader 7 years but overkill for civilian (non-government) deployments. 3-4x cost of Bitwarden Enterprise for features you don't need. Acquired by Palo Alto Networks (completed Feb 11, 2026). On May 12, 2026 Palo Alto Networks launched the Idira identity security platform, which it describes as built on CyberArk's legacy.", fr: "TODO_FR" },
     year_founded: 1999, g2_rating: "4.5/5",
     cost_5u: 1282, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -1147,7 +1147,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   beyondtrust_ps: {
-    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Bundles remote support. Overkill at 30u.", fr: "TODO_FR" },
+    editor_score: 2, editor_reasoning: { en: "Gartner PAM Leader. Bundles remote support. Overkill at 30u. Vendor track record: Dec 2024 stolen Remote Support SaaS API key used to breach 17 customers (incl. US Treasury); Feb 2026 CVE-2026-1731 pre-auth RCE in Remote Support / PRA, exploited (CISA KEV).", fr: "TODO_FR" },
     year_founded: 1985, g2_rating: "4.5/5",
     cost_5u: 1282, cost_30u: 7693, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -3405,7 +3405,7 @@ const ENRICHMENT = {
   // ============ L3 ============
   entra_free: {
     editor_score: 5, editor_reasoning: { en: "Free with any M365. Sufficient for a 5-user SMB basics. SSPR limited to cloud users (no AD writeback).", fr: "TODO_FR" },
-    year_founded: 2008, g2_rating: "4.5/5",
+    year_founded: 2013, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with any M365 subscription",
     mobile_ios: "Microsoft Authenticator", mobile_android: "Microsoft Authenticator",
@@ -3581,7 +3581,7 @@ const ENRICHMENT = {
     editor_score: 4, editor_reasoning: { en: "All-in-one IdP + MDM + light PWM. SMB consolidation play.", fr: "TODO_FR" },
     year_founded: 2012, g2_rating: "4.6/5",
     cost_5u: 940, cost_30u: 5642, cost_infra_5u: 0, cost_infra_30u: 0,
-    cost_note: "Free ≤10 users",
+    cost_note: "Device Management listed at $9/user/mo billed annually ($11 billed monthly); Platform Essentials capped at 300 users",
     mobile_ios: "JumpCloud Protect", mobile_android: "JumpCloud Protect",
     mobile_bio: "via Protect",
     apps_compat: "JumpCloud Protect + web",
@@ -3717,7 +3717,7 @@ const ENRICHMENT = {
   // ============ L4 ============
   entra_sspr: {
     editor_score: 5, editor_reasoning: { en: "Already paid for via M365. The default. AD writeback requires P1.", fr: "TODO_FR" },
-    year_founded: 2010, g2_rating: "4.5/5",
+    year_founded: 2014, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Reset included with M365 Business Standard/Premium or Entra P1/P2; AD writeback needs Business Premium or P1 ($7 USD/u/mo)",
     mobile_ios: "Microsoft Authenticator", mobile_android: "Microsoft Authenticator",
@@ -3853,7 +3853,7 @@ const ENRICHMENT = {
   },
   fastpass_sspr: {
     editor_score: 3, editor_reasoning: { en: "Functional, smaller player.", fr: "TODO_FR" },
-    year_founded: 2010, g2_rating: "n/a",
+    year_founded: 2000, g2_rating: "n/a",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -3886,7 +3886,7 @@ const ENRICHMENT = {
   },
   avatier_pwm: {
     editor_score: 3, editor_reasoning: { en: "Full IGA suite. Voice recognition unique. Quote-based.", fr: "TODO_FR" },
-    year_founded: 1997, g2_rating: "4.1/5",
+    year_founded: 1997, g2_rating: "4.6/5 (31)",
     cost_5u: null, cost_30u: null, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Quote-based",
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
@@ -3916,6 +3916,7 @@ const ENRICHMENT = {
     dynamic_secrets: "n/a",
     session_recording: "no",
     pam_capable: "no",
+    product_url: "https://www.avatier.com/products/identity-management/password-management/resources/enterprise-password-manager/",
   },
   // ============ L5 ============
   onetimesecret: {
@@ -4133,7 +4134,7 @@ const ENRICHMENT = {
     hibp_integration: "no",
     dark_web_monitoring: "no",
     ad_policy_enforcement: "n/a",
-    itsm_integration: "Slack (Paid)",
+    itsm_integration: "no",
     languages: 5, browser_count: 0, compliance_count: 1, reviews_count: 0,
     zero_knowledge_arch: "n/a",
     kdf_algorithm: "n/a",
@@ -4147,7 +4148,7 @@ const ENRICHMENT = {
     pam_capable: "no",
   },
   privnote: {
-    editor_score: 3, editor_reasoning: { en: "Veteran. Recipients know the brand. Server-side encryption (limited).", fr: "TODO_FR" },
+    editor_score: 3, editor_reasoning: { en: "Veteran. Recipients know the brand. Notes are encrypted in the browser per the vendor, not independently verified.", fr: "TODO_FR" },
     year_founded: 2008, g2_rating: "n/a",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -4691,7 +4692,7 @@ const V9_ENRICHMENT = {
     editor_reasoning: { en: "First true enterprise passkey for Entra ID. FIDO2 phishing-resistant. Non-syncable enterprise passkeys distinguish from consumer wallets. Premium positioning.", fr: "TODO_FR" },
     year_founded: 2014, g2_rating: "4.5/5",
     cost_5u: 0, cost_30u: 6155, cost_infra_5u: 0, cost_infra_30u: 0,
-    cost_note: "Enterprise quote-based. ~$10-15 USD/u/mo typical.",
+    cost_note: "Quote-based. The vendor lists tiered per-user plans; the per-user figure here is an estimate.",
     mobile_ios: true, mobile_android: true, mobile_bio: "both",
     apps_compat: "HYPR Authenticate + browser",
     mfa_methods: "FIDO2 passkey, push",
@@ -4932,7 +4933,7 @@ const V9_ENRICHMENT = {
     itsm_integration: "yes",
     languages: 20,
     browser_count: 5,
-    compliance_count: 5,
+    compliance_count: 8,
     reviews_count: 180,
     zero_knowledge_arch: "yes",
     kdf_algorithm: "PBKDF2-HMAC-SHA512 100k+",
@@ -5073,7 +5074,7 @@ const V9_ENRICHMENT = {
   ejbca_ce: {
     editor_score: 4,
     editor_reasoning: { en: "Industry-grade open-source PKI. Used by governments and large enterprises. Java/JVM stack, heavier than step-ca. Replace AD CS on Linux.", fr: "TODO_FR" },
-    year_founded: 2001, g2_rating: "4.5/5",
+    year_founded: 2001, g2_rating: "4.5/5 (40) (listing is Keyfactor EJBCA, covers Enterprise and CE)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 200, cost_infra_30u: 200,
     cost_note: "OSS LGPL free. EJBCA Enterprise (Keyfactor) quoted.",
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -5141,7 +5142,7 @@ const V9_ENRICHMENT = {
   vault_pki: {
     editor_score: 4,
     editor_reasoning: { en: "Optimized for dynamic, ephemeral certificates. BSL license (not truly OSS since 2023) adds procurement complexity. OpenBao fork is fully OSS alternative.", fr: "TODO_FR" },
-    year_founded: 2015, g2_rating: "4.5/5",
+    year_founded: 2015, g2_rating: "4.4/5 (69) (HashiCorp Vault overall; no PKI-specific listing)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 100, cost_infra_30u: 100,
     cost_note: "Community free (BSL). Enterprise quoted.",
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -5174,8 +5175,8 @@ const V9_ENRICHMENT = {
   },
   ad_cs: {
     editor_score: 2,
-    editor_reasoning: { en: "Free with Windows Server. Awful UX (MMC 2003-era). Notoriously vulnerable to misconfiguration (ESC1-ESC11 attack chain). Reference baseline before evaluating commercial CLM.", fr: "TODO_FR" },
-    year_founded: 2003, g2_rating: "3.8/5",
+    editor_reasoning: { en: "Free with Windows Server. Awful UX (MMC 2003-era). Notoriously vulnerable to misconfiguration (ESC1-ESC16 attack chains). Reference baseline before evaluating commercial CLM.", fr: "TODO_FR" },
+    year_founded: 2003, g2_rating: "3.4/5 (12)",
     cost_5u: 0, cost_30u: 0, cost_infra_5u: 0, cost_infra_30u: 0,
     cost_note: "Free with Windows Server license.",
     mobile_ios: false, mobile_android: false, mobile_bio: "n/a",
@@ -5273,6 +5274,7 @@ const V9_ENRICHMENT = {
     dynamic_secrets: "yes",
     session_recording: "no",
     pam_capable: "no",
+    product_url: "https://www.appviewx.com/products/avx-one-clm-2024-12/",
   },
   sectigo_certificate_manager: {
     editor_score: 5,
@@ -5651,7 +5653,7 @@ const V10_URL_ENRICHMENT = {
   score_watch: { en: [], fr: [] } },
   bw_teams_cloud: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/products/business/" },
   bw_enterprise_cloud: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/products/business/" },
-  bw_sh_teams: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/help/install-on-premise-linux/" },
+  bw_sh_teams: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/help/self-host-an-organization/" },
   bw_sh_enterprise: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/help/install-on-premise-linux/" },
   bw_lite: { vendor_url: "https://bitwarden.com", product_url: "https://bitwarden.com/help/install-and-deploy-lite/", score_tooltip: {
   en: "3/5: official Bitwarden self-host in one container; you handle backups and updates, and it is for personal use only, not business.",
@@ -5900,7 +5902,7 @@ const V10_URL_ENRICHMENT = {
     ]
   },
   score_watch: { en: [], fr: [] } },
-  nordpass_business: { vendor_url: "https://nordpass.com", product_url: "https://nordpass.com/business/" },
+  nordpass_business: { vendor_url: "https://nordpass.com", product_url: "https://nordpass.com/business-password-manager/" },
   nordpass_enterprise: { vendor_url: "https://nordpass.com", product_url: "https://nordpass.com/business/" },
   devolutions_hub_business: { vendor_url: "https://devolutions.net", product_url: "https://devolutions.net/password-hub/", use_case_ref_url: "https://devolutions.net/about/" },
   devolutions_hub_personal: { vendor_url: "https://devolutions.net", product_url: "https://devolutions.net/password-hub/" },
@@ -6062,8 +6064,8 @@ const V10_URL_ENRICHMENT = {
   hemmelig: { vendor_url: "https://hemmelig.app", product_url: "https://github.com/HemmeligOrg/Hemmelig.app" },
   privatebin: { vendor_url: "https://privatebin.info", product_url: "https://github.com/PrivateBin/PrivateBin" },
   venafi_tls_protect: { vendor_url: "https://www.paloaltonetworks.com", product_url: "https://www.paloaltonetworks.com/network-security/next-gen-trust-security/certificate-manager", gartner_url: "https://www.gartner.com/reviews/market/machine-identity-management/vendor/venafi" },
-  digicert_certcentral: { vendor_url: "https://www.digicert.com", product_url: "https://www.digicert.com/tls-ssl/certcentral" },
-  sectigo_certificate_manager: { vendor_url: "https://www.sectigo.com", product_url: "https://www.sectigo.com/enterprise-solutions/sectigo-certificate-manager" },
+  digicert_certcentral: { vendor_url: "https://www.digicert.com", product_url: "https://www.digicert.com/tls-ssl/certcentral-tls-ssl-manager.html" },
+  sectigo_certificate_manager: { vendor_url: "https://www.sectigo.com", product_url: "https://www.sectigo.com/resource-library/sectigo-certificate-manager-brief" },
   entrust_cm: { vendor_url: "https://www.entrust.com", product_url: "https://www.entrust.com/products/certificate-solutions/certificate-management" },
   keyfactor_command: { vendor_url: "https://www.keyfactor.com", product_url: "https://www.keyfactor.com/products/keyfactor-command/", gartner_url: "https://www.gartner.com/reviews/market/machine-identity-management/vendor/keyfactor" },
   globalsign_atlas: { vendor_url: "https://www.globalsign.com", product_url: "https://www.globalsign.com/en/atlas" },
@@ -6372,7 +6374,7 @@ Object.assign(ENRICHMENT, {
 // L7/L8/L9 URL enrichment
 Object.assign(V10_URL_ENRICHMENT || {}, {
   // L7 PAM
-  cyberark_pam_self_hosted: { vendor_url: "https://www.cyberark.com", product_url: "https://www.cyberark.com/products/privileged-access-manager/", gartner_url: "https://www.gartner.com/reviews/market/privileged-access-management/vendor/cyberark" },
+  cyberark_pam_self_hosted: { vendor_url: "https://www.paloaltonetworks.com/idira", product_url: "https://www.cyberark.com/products/privileged-access-manager/", gartner_url: "https://www.gartner.com/reviews/market/privileged-access-management/vendor/cyberark" },
   cyberark_privilege_cloud_pam: { vendor_url: "https://www.cyberark.com", product_url: "https://www.cyberark.com/products/privilege-cloud/" },
   beyondtrust_pra: { vendor_url: "https://www.beyondtrust.com", product_url: "https://www.beyondtrust.com/products/privileged-remote-access", gartner_url: "https://www.gartner.com/reviews/market/privileged-access-management/vendor/beyondtrust" },
   delinea_secret_server_pam: { vendor_url: "https://delinea.com", product_url: "https://delinea.com/products/secret-server" },
@@ -6380,10 +6382,10 @@ Object.assign(V10_URL_ENRICHMENT || {}, {
   teleport: { vendor_url: "https://goteleport.com", product_url: "https://goteleport.com/pricing/" },
   strongdm: { vendor_url: "https://delinea.com/strongdm", product_url: "https://delinea.com/products/delinea-platform-bundles" },
   okta_privileged_access: { vendor_url: "https://www.okta.com", product_url: "https://www.okta.com/products/privileged-access/" },
-  saviynt_pam: { vendor_url: "https://saviynt.com", product_url: "https://saviynt.com/solutions/privileged-access-management" },
+  saviynt_pam: { vendor_url: "https://saviynt.com", product_url: "https://saviynt.com/products/privileged-access-management-software-solutions" },
   delinea_secret_server_cloud: { vendor_url: "https://delinea.com", product_url: "https://delinea.com/products/delinea-platform-bundles" },
   jumpcloud_pam: { vendor_url: "https://jumpcloud.com", product_url: "https://jumpcloud.com/platform/just-in-time" },
-  one_identity_safeguard: { vendor_url: "https://www.oneidentity.com", product_url: "https://www.oneidentity.com/products/safeguard/" },
+  one_identity_safeguard: { vendor_url: "https://www.oneidentity.com", product_url: "https://www.oneidentity.com/products/one-identity-safeguard-for-privileged-passwords/" },
 
   // L8 IGA
   sailpoint_identity_security_cloud: { vendor_url: "https://www.sailpoint.com", product_url: "https://www.sailpoint.com/products/identity-security-cloud/", gartner_url: "https://www.gartner.com/reviews/market/identity-governance-administration/vendor/sailpoint-technologies" },
@@ -6393,12 +6395,12 @@ Object.assign(V10_URL_ENRICHMENT || {}, {
   okta_identity_governance: { vendor_url: "https://www.okta.com", product_url: "https://www.okta.com/products/identity-governance/" },
   omada_identity: { vendor_url: "https://omadaidentity.com", product_url: "https://omadaidentity.com/products/identity-cloud/" },
   ibm_security_verify_governance: { vendor_url: "https://www.ibm.com", product_url: "https://www.ibm.com/products/verify-identity-governance" },
-  oracle_identity_governance: { vendor_url: "https://www.oracle.com", product_url: "https://www.oracle.com/security/identity-management/identity-governance/" },
+  oracle_identity_governance: { vendor_url: "https://www.oracle.com", product_url: "https://www.oracle.com/security/identity-management/governance/" },
 
   // L9 CIAM
   auth0_ciam: { vendor_url: "https://auth0.com", product_url: "https://auth0.com/pricing", gartner_url: "https://www.gartner.com/reviews/market/access-management/vendor/auth0" },
   okta_customer_identity: { vendor_url: "https://www.okta.com", product_url: "https://www.okta.com/products/customer-identity/" },
-  ping_one_ciam: { vendor_url: "https://www.pingidentity.com", product_url: "https://www.pingidentity.com/en/platform/capabilities/customer-identity-and-access-management.html" },
+  ping_one_ciam: { vendor_url: "https://www.pingidentity.com", product_url: "https://www.pingidentity.com/en/platform/pingone-for-customers" },
   stytch_ciam: { vendor_url: "https://stytch.com", product_url: "https://stytch.com/pricing" },
   frontegg_ciam: { vendor_url: "https://frontegg.com", product_url: "https://frontegg.com/pricing" },
   firebase_auth: { vendor_url: "https://firebase.google.com", product_url: "https://firebase.google.com/products/auth" },
@@ -6492,14 +6494,14 @@ PRODUCTS.forEach(p => {
 Object.assign(ENRICHMENT, {
   lets_encrypt: {
     editor_score: 5,
-    editor_reasoning: { en: "Powers ~54% of public web TLS. Free, automated, ACME-native. Use for every public-facing HTTPS endpoint. Cannot be beaten on cost or availability.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Used by about 65% of all websites (W3Techs, Nov 2026). Free, automated, ACME-native. Use for every public-facing HTTPS endpoint. Cannot be beaten on cost or availability.", fr: "TODO_FR" },
     year_founded: 2015, g2_rating: "n/a (non-profit service)",
     languages: 5, browser_count: 5, compliance_count: 2, reviews_count: 0,
     idp_type: "Public CA (ACME)"
   },
   google_trust_services: {
     editor_score: 4,
-    editor_reasoning: { en: "Google-run public CA. 16.7% market share. Free for GCP customers. Multi-CA strategy: pair with Let's Encrypt for diversification.", fr: "TODO_FR" },
+    editor_reasoning: { en: "Google-run public CA. Free for GCP customers. Multi-CA strategy: pair with Let's Encrypt for diversification.", fr: "TODO_FR" },
     year_founded: 2017, g2_rating: "4.3/5",
     languages: 30, browser_count: 5, compliance_count: 4, reviews_count: 35,
     idp_type: "Public CA (Google)"
@@ -6507,7 +6509,7 @@ Object.assign(ENRICHMENT, {
   zerossl: {
     editor_score: 4,
     editor_reasoning: { en: "HID Global's free ACME CA (acquired Jan 2024). Strong alternative to Let's Encrypt, especially when Let's Encrypt rate limits hit.", fr: "TODO_FR" },
-    year_founded: 2018, g2_rating: "4.4/5",
+    year_founded: 2018, g2_rating: "4.4/5 (83)",
     languages: 15, browser_count: 5, compliance_count: 2, reviews_count: 70,
     idp_type: "Public CA (ACME, free tier)"
   },
