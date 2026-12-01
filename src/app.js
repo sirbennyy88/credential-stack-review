@@ -245,13 +245,20 @@ const GLOSSARY = {
 // Wrap known glossary terms with hover tooltips. Use sparingly, only in long-form text.
 function gloss(text) {
   if (!text) return '';
-  let result = String(text);
-  for (const [term, definition] of Object.entries(GLOSSARY)) {
-    // Match whole words only, case-sensitive
-    const regex = new RegExp(`\\b(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b(?![^<]*</span>)`, 'g');
-    result = result.replace(regex, `<abbr class="gloss" title="${definition.replace(/"/g, '&quot;')}">$1</abbr>`);
-  }
-  return result;
+  // v19.1: single pass over text nodes only, so a tooltip's own text is never re-scanned
+  const terms = Object.keys(GLOSSARY).sort((x, y) => y.length - x.length);
+  const re = new RegExp('\\b(' + terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'g');
+  const parts = String(text).split(/(<[^>]+>)/);
+  let skip = 0;
+  return parts.map(part => {
+    if (part.startsWith('<')) {
+      if (/^<(abbr|code|pre|a)\b/i.test(part)) skip++;
+      else if (/^<\/(abbr|code|pre|a)>/i.test(part)) skip = Math.max(0, skip - 1);
+      return part;
+    }
+    if (skip) return part;
+    return part.replace(re, (m) => `<abbr class="gloss" title="${GLOSSARY[m].replace(/"/g, '&quot;')}">${m}</abbr>`);
+  }).join('');
 }
 
 function esc(s) {
@@ -2563,3 +2570,11 @@ document.addEventListener("DOMContentLoaded", () => {
 // v10 May 25: parseTwemoji() is now a no-op. Flag rendering uses CSS text badges (.flag-badge).
 // Keeping the function name to avoid breaking existing call sites.
 function parseTwemoji(_root) { /* no-op, flags now use CSS, not emoji */ }
+
+// v19.1: open the collapsed Advanced self-hosting block when linked to
+document.addEventListener("click", e => {
+  const l = e.target.closest && e.target.closest('a[href="#advanced-selfhost"]');
+  if (!l) return;
+  const d = document.querySelector("details.advanced-selfhost");
+  if (d) { d.open = true; const sec = d.closest(".section"); if (sec) sec.classList.remove("collapsed"); setTimeout(() => d.scrollIntoView({ behavior: "smooth", block: "start" }), 50); e.preventDefault(); }
+});

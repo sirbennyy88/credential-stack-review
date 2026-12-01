@@ -317,6 +317,8 @@ Your password manager protects your credentials. **Identity monitoring is a diff
 
 ## <a name="the-5-picks"></a>The 5 picks · Quick comparison · 12 options at a glance
 
+> 🛠️ **Tech-savvy and want to self-host?** Jump to [Advanced users only: self-hosting](#advanced-selfhost) (Vaultwarden, Bitwarden Lite, KeePassXC, Passbolt, Psono, AliasVault and a 10-point hardening checklist). **Want every personal and family option, including built-in browser managers?** See the [full 29-row table](#all-personal-options).
+
 <div class="personal-matrix-wrap" markdown="1">
 
 | Pick | Cost | Best for | Stars | Zero-knowledge | Audited | Mobile UX | Family share | Self-host | Open source |
@@ -341,10 +343,54 @@ Your password manager protects your credentials. **Identity monitoring is a diff
 > 🚨 **My take on LastPass:** Honestly? **I stopped feeling secure with LastPass after the 2022 breach disclosures and switched away.** That's a personal call, not a recommendation that you should do the same. LastPass is still a real product with real users, and the technical mitigations they put in place since 2023 are genuine. I'm not going to tell you it's "bad" or that you're wrong for using it. **I just don't use it anymore.** If you want to read the full story and make your own call, here's what I'd point you to:
 >
 > - 📰 **The breach timeline**: [Cybersecurity Dive, LastPass cyberattack timeline](https://www.cybersecuritydive.com/news/lastpass-cyberattack-timeline/643958/) (detailed, neutral) or [Wikipedia, 2022 LastPass data breach](https://en.wikipedia.org/wiki/2022_LastPass_data_breach) (encyclopedic, well-sourced).
-> - 🏢 **LastPass's official response** and what they've done since: [blog.lastpass.com: Security Incident Update & Recommended Actions (March 2023)](https://blog.lastpass.com/posts/security-incident-update-recommended-actions). Read this *with* the news coverage above, get both sides before deciding.
+> - 🏢 **LastPass's official response** and what they've done since: [blog.lastpass.com: Security Incident Update & Recommended Actions (March 2023)](https://blog.lastpass.com/posts/security-incident-update-recommended-actions). Read this together with the news coverage above, get both sides before deciding.
 >
 > Reasonable people disagree on LastPass. Make your own call with the facts.
 
+### <a name="all-personal-options"></a>All personal and family options (29 rows, same scores as the full table)
+
+The 12-row table above is the short list. This one lists every personal, family, built-in and self-hosted option in the review, with the same star scores as the full comparison table. Cost is the representative yearly price in CAD (family plans are the whole-household price). Built-in browser and OS managers are capped at 3 stars because they offer no audit trail, no emergency access and uneven protection against malware.
+
+<div class="personal-matrix-wrap" markdown="1">
+
+| Option | Cost | Stars | Zero-knowledge | Open source | Self-host | Main watch-out |
+|---|---|---|---|---|---|---|
+| Bitwarden Free Personal | Free | ⭐⭐⭐⭐ | ⚠️ | ✅ | ❌ | No family sharing on the free plan |
+| Bitwarden Premium Individual | 28$/yr | ⭐⭐⭐⭐⭐ | ⚠️ | ✅ | ❌ | Single user; Families is better value for 2+ |
+| Bitwarden Families (6 users) | 68$/yr | ⭐⭐⭐⭐⭐ | ✅ | ✅ | ❌ | Editor's pick for most households |
+| 1Password Individual / Family | 68$/yr | ⭐⭐⭐⭐ | ⚠️ | ❌ | ❌ | Score lowered to 4 in v19 after a security incident; see its reasoning in the full table |
+| Proton Pass Free | Free | ⭐⭐⭐⭐ | ✅ | ✅ | ❌ | Free tier is limited; see the full table for what is gated |
+| Proton Pass Plus | 51$/yr | ⭐⭐⭐⭐ | ✅ | ✅ | ❌ | Newer vault; Switzerland-hosted |
+| Proton Pass Family (6 users) | 85$/yr | ⭐⭐⭐⭐ | ✅ | ✅ | ❌ | No self-host option |
+| Keeper Personal | 57$/yr | ⭐⭐⭐⭐ | ⚠️ | ❌ | ❌ | Higher price; closed source |
+| Enpass Personal (Premium / Family) | 34$/yr | ⭐⭐⭐⭐ | ✅ | ❌ | 📁 local file | You supply the cloud sync (iCloud, OneDrive, etc.) |
+| NordPass Free / Premium (individual) | 32$/yr | ⭐⭐⭐ | ✅ | ❌ | ❌ | Closed source; free tier is limited |
+| NordPass Family (6 users) | 63$/yr | ⭐⭐⭐ | ✅ | ❌ | ❌ | Closed source |
+| Dashlane Premium (individual) | 93$/yr | ⭐⭐⭐ | ✅ | ✅ | ❌ | Pricier than most peers; closed source |
+| Dashlane Friends & Family (10 users) | 139$/yr | ⭐⭐⭐ | ✅ | ✅ | ❌ | Pricier than Bitwarden Families |
+| RoboForm Free / Premium (individual) | 17$/yr | ⭐⭐⭐ | ✅ | ❌ | ❌ | Dated UX; some fields unverified |
+| RoboForm Family (5 users) | 27$/yr | ⭐⭐⭐ | ✅ | ❌ | ❌ | Dated UX; some fields unverified |
+| Apple Passwords / iCloud Keychain | Free | ⭐⭐⭐ | ✅ | ❌ | ❌ | Strongest built-in; best for all-Apple households |
+| Google Password Manager (Chrome + Android) | Free | ⭐⭐ | ❌ | ✅ | ❌ | Google holds the key unless on-device encryption is on; infostealers target the Windows copy |
+| Microsoft Edge Password Manager (Microsoft Password Manager) | Free | ⭐⭐ | ❌ | ❌ | ❌ | Local key protection can be bypassed by malware on Windows |
+| Firefox Password Manager | Free | ⭐⭐ | ✅ | ✅ | ❌ | No Primary Password by default: profile files are readable |
+| Samsung Pass (Samsung Wallet) | Free | ⭐⭐ | ⚠️ | ❌ | ❌ | Samsung devices only; encryption claims not independently documented |
+| LastPass Free / Premium / Families | 51$/yr | ⭐ | ⚠️ | ❌ | ❌ | 2022 breach; listed for completeness |
+| Vaultwarden | Free | ⭐⭐⭐⭐⭐ | ⚠️ | ✅ | ✅ | Advanced users only: you patch it (about 30 advisories in 2026) |
+| Bitwarden Lite (formerly Unified) | 60$/yr | ⭐⭐⭐ | ⚠️ | ✅ | ✅ | Advanced users only; personal use per Bitwarden |
+| KeePassXC + cloud sync | Free | ⭐⭐⭐⭐ | ⚠️ | ✅ | 📁 local file | Advanced: you manage sync and backups |
+| KeePass 2.x (classic) | Free | ⭐⭐⭐ | ⚠️ | ✅ | 📁 local file | Classic Windows app; dated UX |
+| KeePassium (KeePass client, iOS/macOS) | 25$/yr | ⭐⭐⭐⭐ | ✅ | ✅ | 📁 local file | Apple only; premium for some features |
+| KeePassDX (KeePass client, Android) | Free | ⭐⭐⭐⭐ | ✅ | ✅ | 📁 local file | Android only |
+| Strongbox (KeePass client, iOS/macOS) | 35$/yr | ⭐⭐⭐ | ✅ | ✅ | 📁 local file | Apple only; 2025 ownership change |
+| AliasVault (beta) | Free | ⭐⭐⭐ | ✅ | ✅ | ✅ | Beta: pre-1.0, no independent audit |
+
+</div>
+
+> ⚠️ **Built-in browser managers:** passwords are encrypted, not in clear text, but the key often sits where malware running as you can reach it. Fine as a starting point for personal use (Apple is the strongest). Not appropriate for company credentials.
+
+
+<a name="advanced-selfhost"></a>
 <details class="advanced-selfhost" markdown="1">
 <summary><strong>Advanced users only: self-hosting</strong> (tap to open)</summary>
 
@@ -360,35 +406,35 @@ This section is for tech-savvy people and homelab users who already run a server
 
 ### Vaultwarden
 
-> **What it is:** an unofficial, community-built Bitwarden-compatible server written in Rust. You use the official Bitwarden apps and browser extensions and point them at your own URL.
-> **Who it's for:** a homelab user or a small family group that wants Bitwarden clients without Bitwarden-hosted servers.
-> **Effort:** 3/5 · **Cost:** 0$ to 5$/month (hosting only) · **License:** AGPL
+> **What it is:** an unofficial, community-built Bitwarden-compatible server written in Rust. You use the official Bitwarden apps and browser extensions and point them at your own URL.  
+> **Who it's for:** a homelab user or a small family group that wants Bitwarden clients without Bitwarden-hosted servers.  
+> **Effort:** 3/5 · **Cost:** 0$ to 5$/month (hosting only) · **License:** AGPL  
 > **Main risk:** the patch load. We count about 30 security advisories between February and October 2026 in the project's release notes (17 of them since May, with the latest fixes in 1.37.4 on October 5, including one rated High that affected organization member revocation). That is not a reason to avoid it, it is a reason to treat updates as mandatory. An internet-facing instance that is three releases behind is a liability.
 
 Good to know: all Bitwarden client features are unlocked, there is no vendor support, no SOC 2 and no SCIM. It is a community project, not a Bitwarden product, and Bitwarden does not support it.
 
 ### Bitwarden Lite
 
-> **What it is:** Bitwarden's own single-container self-host option (image `ghcr.io/bitwarden/lite`, formerly called "Unified"). Same official server code, one container, with SQLite, PostgreSQL, MySQL/MariaDB or MSSQL as the database.
-> **Who it's for:** someone who wants the official Bitwarden server code and vendor-maintained releases at home. Bitwarden states it is for personal and homelab use, **not for business**.
-> **Effort:** 3/5 · **Cost:** 0$ to 5$/month (hosting only); Premium features need a paid license (about 2$/month)
+> **What it is:** Bitwarden's own single-container self-host option (image `ghcr.io/bitwarden/lite`, formerly called "Unified"). Same official server code, one container, with SQLite, PostgreSQL, MySQL/MariaDB or MSSQL as the database.  
+> **Who it's for:** someone who wants the official Bitwarden server code and vendor-maintained releases at home. Bitwarden states it is for personal and homelab use, **not for business**.  
+> **Effort:** 3/5 · **Cost:** 0$ to 5$/month (hosting only); Premium features need a paid license (about 2$/month)  
 > **Main risk:** you still patch it yourself, and a server advisory in July 2026 required self-hosters to be on release 2026.6.2 or later (see [CCCS AV26-683](https://cyber.gc.ca/en/alerts-advisories/bitwarden-security-advisory-av26-683)). Single container means no high availability: if the host dies, you restore from backup.
 
 Why pick it over Vaultwarden: you get the vendor's own server code and docs. Why not: it is heavier than Vaultwarden, and organization features are not part of this edition.
 
 ### KeePassXC + Syncthing
 
-> **What it is:** no server at all. KeePassXC keeps an encrypted `.kdbx` file on your computer, and Syncthing copies it peer to peer between your devices. Mobile companions open the same file: **KeePassium** (iOS and macOS, free tier covers passkeys and sync), **KeePassDX** (Android, fully free), or **Strongbox** (iOS and macOS, free tier edits databases; note the 2025 ownership change and slower updates since).
-> **Who it's for:** a single person who wants no server, no vendor and no attack surface exposed to the internet.
-> **Effort:** 2/5 · **Cost:** 0$ (KeePassium Premium about 25$/year, Strongbox Pro about 35$/year, both optional)
+> **What it is:** no server at all. KeePassXC keeps an encrypted `.kdbx` file on your computer, and Syncthing copies it peer to peer between your devices. Mobile companions open the same file: **KeePassium** (iOS and macOS, free tier covers passkeys and sync), **KeePassDX** (Android, fully free), or **Strongbox** (iOS and macOS, free tier edits databases; note the 2025 ownership change and slower updates since).  
+> **Who it's for:** a single person who wants no server, no vendor and no attack surface exposed to the internet.  
+> **Effort:** 2/5 · **Cost:** 0$ (KeePassium Premium about 25$/year, Strongbox Pro about 35$/year, both optional)  
 > **Main risk:** sync conflicts and recovery. Two devices editing at once can create conflicted copies, and if every device is lost with no backup, the vault is gone. There is no family sharing and no emergency access.
 
 ### Passbolt CE and Psono CE
 
-> **What they are:** team-oriented, self-hosted password managers with shared folders. Passbolt CE (Luxembourg) uses OpenPGP and has browser extensions for Chrome, Firefox, Edge, Brave and Safari. Psono CE (Germany, esaqa GmbH) has web, mobile and browser clients.
-> **Who they're for:** a family or a small homelab group that needs shared credentials with per-person access, and is comfortable running a multi-component stack.
-> **Effort:** 4/5 · **Cost:** 5$ to 15$/month (hosting; Passbolt also needs a working SMTP service)
-> **Main risk:** operational weight. More moving parts than Vaultwarden, thinner community, and fewer polished mobile apps. Passbolt CE has no SSO, SCIM or advanced audit logs, and its passkey support is limited to MFA (no passkey storage). Psono CE has no SAML, OIDC, LDAP or audit logging (those are in its Enterprise Edition, which is free for up to 10 users per the vendor).
+> **What they are:** team-oriented, self-hosted password managers with shared folders. Passbolt CE (Luxembourg) uses OpenPGP and has browser extensions for Chrome, Firefox, Edge, Brave and Safari. Psono CE (Germany, esaqa GmbH) has web, mobile and browser clients.  
+> **Who they're for:** a family or a small homelab group that needs shared credentials with per-person access, and is comfortable running a multi-component stack.  
+> **Effort:** 4/5 · **Cost:** 5$ to 15$/month (hosting; Passbolt also needs a working SMTP service)  
+> **Main risk:** operational weight. More moving parts than Vaultwarden, thinner community, and fewer polished mobile apps. Passbolt CE has no SSO, SCIM or advanced audit logs, and its passkey support is limited to MFA (no passkey storage). Psono CE has no single sign-on (SAML or OpenID Connect), LDAP directory sync or audit logging (those are in its Enterprise Edition, which is free for up to 10 users per the vendor).
 
 <details>
 <summary>📌 <strong>Which one for a family?</strong></summary>
@@ -399,9 +445,9 @@ For most families, neither. Bitwarden Families is cheaper than the time you will
 
 ### AliasVault (watchlist only)
 
-> **What it is:** a newer self-hostable vault that bundles passwords with an email alias service. 16,000+ cloud users and monthly releases in 2026, but still **pre-1.0 (0.31 as of October 2026) and without an independent security audit**.
-> **Who it's for:** homelabbers who want to experiment. **Do not make it the sole custodian of critical credentials.**
-> **Effort:** 4/5 (the built-in mail server needs port 25 and DNS work) · **Cost:** 0$ to 10$/month
+> **What it is:** a newer self-hostable vault that bundles passwords with an email alias service. 16,000+ cloud users and monthly releases in 2026, but still **pre-1.0 (0.31 as of October 2026) and without an independent security audit**.  
+> **Who it's for:** homelabbers who want to experiment. **Do not make it the sole custodian of critical credentials.**  
+> **Effort:** 4/5 (the built-in mail server needs port 25 and DNS work) · **Cost:** 0$ to 10$/month  
 > **Main risk:** unaudited, pre-1.0, single maintainer-led project, no emergency access yet. Revisit when 1.0 and the audit land.
 
 ---
